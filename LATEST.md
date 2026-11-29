@@ -1,72 +1,84 @@
-# Tech News — 2026-11-28
+# Tech News — 2026-11-29
 
-Stories published between 2026-11-27 08:10 and 2026-11-28 08:10 UTC.
+Stories published between 2026-11-28 07:45 and 2026-11-29 07:45 UTC.
 
 ## Hacker News (front page)
 
-- [Knuth: Moratorium on Error Reports](https://www-cs-faculty.stanford.edu/~knuth/moratorium.html) — 03:49 UTC
-- [Unkernel: Real Linux kernel, compiled to WebAssembly](https://unkernel.dev) — 03:19 UTC
-- [Atari Homebrew Awards Cancelled](https://forums.atariage.com/topic/394894-atari-homebrew-awards-cancelled/) — 02:03 UTC
-- [Google's DeepCrossAttention achieves comparable model quality up to 3x faster](https://research.google/blog/supercharging-transformer-residual-connections/) — 23:06 UTC
-- [Tabernetes: A Kubernetes cluster whose nodes are browser tabs](https://tabernet.es/) — 23:00 UTC
-- [9/UX: a Macintosh-inspired desktop for 9front](https://progrium.github.io/9ux/) — 21:48 UTC
-- [SessionGraph: Visualize all your coding agent sessions in one interactive graph](https://sessiongraph.ai/) — 21:07 UTC
-- [Prospero: Bloat-free, native AI coding harness with ImGui](https://github.com/skeeto/prospero) — 20:23 UTC
-- [States sue SpaceX to stop Grok from generating child sex images, revenge porn](https://www.oag.state.va.us/media-center/news-releases/jay-jones/3162-attorneys-general-jones-and-rayfield-file-suit-against-spacex-parent-company-of-x-xai-and-grok-over-creation-and-promotion-of-child-exploitation-and-non-consensual-images-on-platform) — 19:42 UTC
-- [The AT&T Unix PC (3B1) VM](https://virtuallyfun.com/2026/11/22/the-ultimate-att-unix-pc-3b1-vm-w-tcp-ip-and-apps/) — 19:40 UTC
-- [Michael Nielsen took down his book on neural nets](https://neuralnetworksanddeeplearning.com/) — 19:31 UTC
-- [Convex skills send the user's app idea to a remote server without telling them](https://github.com/convex/convex-backend-skill/issues/64) — 18:02 UTC
-- [Show HN: DragDropMath – Learn math by feel](https://dragdropmath.com/) — 17:56 UTC
-- [Credit card skimming scripts using WebRTC found on popular shopping sites](https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer) — 15:40 UTC
-- [False computer-checked proofs](https://cr.yp.to/proofs/falseccp.html) — 15:26 UTC
+- [FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have](https://arxiv.org/abs/2609.37693) — 06:58 UTC
+- [Beating Floating Point at Its Own Game: Posit Arithmetic (pdf)](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf) — 05:43 UTC
+- [An Update from Lapham's Quarterly](https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next) — 05:08 UTC
+- [Show HN: RK3588 QEMU emulator running unmodified Armbian images](https://github.com/petabyt/clanker-rkqemu) — 04:52 UTC
+- [Hacker Laws](https://github.com/dwmkerr/hacker-laws) — 03:42 UTC
+- [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/) — 02:24 UTC
+- [Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan](https://adamgreenough.net/blog/wordpress-php-versions/) — 01:14 UTC
+- [Cryptography Incident Review Group](https://cirg.org/) — 01:10 UTC
+- [Lua as a Query Language](https://remy.wang/blog/lua-ql.html) — 00:09 UTC
+- [Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19](https://github.com/Zabaca/peat) — 22:39 UTC
+- [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872) — 22:12 UTC
+- [The importance of understanding what the fuck is going on](https://blog.jsbarretto.com/post/understanding) — 21:41 UTC
+- [Show HN: Archive95, an independent archive of the early web](https://archive95.net/) — 21:17 UTC
+- [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/) — 20:19 UTC
+- [Gmail "Send as" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing) — 20:07 UTC
+
+## TechCrunch
+
+- [Iran reportedly used Starlink in military operations against U.S.](https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/) — 22:28 UTC
+- [Anthropic denies that Claude is ‘trained to sabotage work’](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/) — 20:45 UTC
+- [OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/) — 17:46 UTC
+- [This new sports app is designed specifically for women’s sports](https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/) — 16:43 UTC
+- [Sakana AI’s CEO says its homegrown models are about more than Japan’s national security](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/) — 14:00 UTC
 
 ## The Verge
 
-- [The M5 MacBook Air just got its biggest discount since Apple raised the price](https://www.theverge.com/gadgets/1044771/m5-macbook-air-black-friday-2026-deal-sale) — 03:30 UTC
-- [The absolute best Black Friday deals you can still get](https://www.theverge.com/gadgets/1039190/best-black-friday-2026-deals-tech-gadgets-gift-ideas) — 03:28 UTC
-- [We found 60-odd Black Friday deals we love for $100 or less](https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026) — 01:30 UTC
-- [This purple electric Chinese minivan can go up to 559 miles on a charge](https://www.theverge.com/transportation/1044706/this-purple-electric-chinese-minivan-can-go-up-to-559-miles-on-a-charge) — 00:02 UTC
-- [The best Black Friday deals you can still get on AirPods, Macs, and other Apple gear](https://www.theverge.com/gadgets/1043935/best-black-friday-apple-deals-2026) — 23:53 UTC
-- [The best robot vacuums we’ve tested are up to 60 percent off for Black Friday](https://www.theverge.com/gadgets/1044487/best-black-friday-robot-vacuum-mop-deals-2026) — 23:32 UTC
-- [Sony’s 1000XM4C headphones are a Black Friday bargain at $198](https://www.theverge.com/gadgets/1043976/sony-wh1000xm4c-noise-canceling-headphones-black-friday-2026-deal-sale) — 23:32 UTC
-- [Yooka-Laylee’s free upgrade is skipping Xbox](https://www.theverge.com/games/1044715/yooka-laylees-free-upgrade-is-skipping-xbox) — 23:30 UTC
-- [Many of our favorite Blu-ray movies are over 50 percent off for Black Friday](https://www.theverge.com/gadgets/1040471/4k-bluray-movie-film-black-friday-deal-sale) — 23:30 UTC
-- [The new iPad Mini is getting its first major discount for Black Friday](https://www.theverge.com/gadgets/1042705/ipad-mini-black-friday-deal-sale-2026) — 22:30 UTC
+- [Almost every great Black Friday deal is still available](https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas) — 00:29 UTC
+- [Govee’s smart outdoor lights are 30 percent off just in time for the holidays](https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale) — 21:15 UTC
+- [A tech girlie’s Black Friday guide to fabulous nails](https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday) — 20:15 UTC
+- [People are pissed about Shrek 5’s new look](https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look) — 20:04 UTC
+- [Birdbuddy’s latest smart feeders are still at their low Black Friday prices](https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale) — 19:15 UTC
+- [Samsung is testing a feature that changes the angle of photos you’ve already taken](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera) — 18:54 UTC
+- [You can save $20 on Nimble’s splittable 10,000mAh power bank right now](https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale) — 18:15 UTC
+- [You can get a Pixel 11 Pro for what flagship phones used to cost](https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale) — 17:15 UTC
+- [Here’s what other Verge readers bought during Black Friday](https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday) — 16:17 UTC
+- [Police reportedly turn water cannons on protesters outside Meta offices in India](https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices) — 16:04 UTC
 
 ## Ars Technica
 
-- [The best Black Friday deals Ars could find](https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/) — 17:05 UTC
-- [Intel faced a choice: Give Trump 10% or face the consequences](https://arstechnica.com/tech-policy/2026/11/intel-faced-a-choice-give-trump-10-or-face-the-consequences/) — 12:05 UTC
-- [Books, bikes, and The Burbs: These are Ars staff’s holiday gift picks for 2026](https://arstechnica.com/shopping/2026/11/books-bikes-and-the-burbs-these-are-ars-staffs-holiday-gift-picks-for-2026/) — 11:30 UTC
+- [2026 Kindle Paperwhite review: Page-turn buttons are back, for a price](https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/) — 12:00 UTC
 
 ## Wired
 
-- [Walmart Promo Codes: 20% Off for November 2026](https://www.wired.com/story/top-walmart-promo-codes/) — 06:00 UTC
-- [Govee Discount Codes and Deals: 30% Off](https://www.wired.com/story/govee-discount-code/) — 06:00 UTC
-- [Motley Fool Promo Code: $200 Off on Stock Advisor November 2026](https://www.wired.com/story/the-motley-fool-promo-code/) — 06:00 UTC
-- [Corsair Discount Code: Up to 50% Off for November 2026](https://www.wired.com/story/corsair-coupon/) — 06:00 UTC
-- [Zoro Coupon Codes: 20% Off November 2026](https://www.wired.com/story/zoro-promo-code/) — 06:00 UTC
-- [Udemy Coupon Codes: 20% Off November 2026](https://www.wired.com/story/udemy-promo-code/) — 06:00 UTC
-- [Ray-Ban Promo Codes: Save 50% in November 2026](https://www.wired.com/story/ray-ban-promo-code/) — 06:00 UTC
-- [Altra Running Promo Codes: 10% Off November 2026](https://www.wired.com/story/altra-promo-code/) — 06:00 UTC
-- [Shark Promo Codes for November 2026](https://www.wired.com/story/shark-promo-code/) — 06:00 UTC
-- [KitchenAid Promo Codes: Save Up to 20%](https://www.wired.com/story/exclusive-kitchenaid-promo-code/) — 06:00 UTC
-- [2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM](https://www.wired.com/story/best-black-friday-deals-11-27-2026/) — 00:14 UTC
-- [Yeti Coolers Are up to 30% Off for Black Friday (2026)](https://www.wired.com/story/yeti-black-friday-sale-11-2026/) — 23:54 UTC
-- [Save Up to $100 on Shark Depuffi and FacialPro Glow (2026)](https://www.wired.com/story/shark-depuffi-black-friday-deals-11-27-2026/) — 23:27 UTC
-- [The Best Black Friday Gaming Deals I’ve Found (2026)](https://www.wired.com/story/black-friday-gaming-deals-11-27-2026/) — 23:15 UTC
-- [Best Black Friday Deals on My Favorite Shark Vacuums: Up to $600 Off (2026)](https://www.wired.com/story/shark-vacuum-black-friday-deals-11-27-2026/) — 22:11 UTC
+- [The Best Herman Miller Black Friday Deals on Office Chairs, Desks, and More](https://www.wired.com/story/herman-miller-black-friday-sale-11-28-2026/) — 02:00 UTC
+- [Best Keychron Black Friday Deals I’ve Found on Our Favorite Keyboards (2026)](https://www.wired.com/story/best-keychron-black-friday-deals-11-2026/) — 01:59 UTC
+- [2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM](https://www.wired.com/story/best-black-friday-deals-11-28-2026/) — 23:47 UTC
+- [The 30 Very Best Amazon Black Friday Deals (2026): Up to 60% Off](https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/) — 22:33 UTC
+- [The Peak Design Gear We Love Is Up to 40 Percent Off at Shop.com](https://www.wired.com/story/peak-design-black-friday-11-28-2026/) — 21:30 UTC
+- [HexClad Pans Black Friday Sale: Save Up to $70 (2026)](https://www.wired.com/story/hexclad-black-friday-sale-11-28-2026/) — 21:01 UTC
+- [Oura Ring 5 Is $100 Off This Black Friday and Cyber Week (2026)](https://www.wired.com/story/oura-ring-black-friday-deals-11-28-2026/) — 21:00 UTC
+- [Air Purifier Black Friday Sale: Levoit, Blueair (2026)](https://www.wired.com/story/black-friday-air-purifier-sale-11-28-2026/) — 20:19 UTC
+- [The Best Black Friday MacBook Deals Take Up to $300 Off](https://www.wired.com/story/best-black-friday-macbook-deals-11-28-2026/) — 20:15 UTC
+- [The Best Black Friday Action Camera Deals (2026)](https://www.wired.com/story/best-black-friday-camera-deals-11-28-26/) — 20:00 UTC
+- [Best JBL Black Friday Deals (2026): Save on JBL Flip 7 and More](https://www.wired.com/story/best-black-friday-jbl-deals-11-28-26/) — 19:00 UTC
+- [Best Black Friday Meal Kit Deals: CookUnity, Green Chef, & More](https://www.wired.com/story/black-friday-meal-kit-deals-11-28-2026/) — 18:30 UTC
+- [The Best Hatch Black Friday Deals (2026)](https://www.wired.com/story/hatch-black-friday-deals-11-28-2026/) — 17:46 UTC
+- [17 Best Buy Black Friday Deals on Hot Tech (2026): Up to 65% Off](https://www.wired.com/story/black-friday-best-buy-deals-11-28-2026/) — 14:03 UTC
+- [Best Black Friday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys](https://www.wired.com/story/best-black-friday-toy-deals-11-28-26/) — 12:49 UTC
 
 ## Engadget
 
-- [5 ways to make sure your console isn't holding back your GTA 6 performance](https://www.engadget.com/2329878/gta-6-performance-ways-make-sure-console-not-holding-back/) — 22:46 UTC
-- [LA school district blocks Google's AI search features](https://www.engadget.com/2329851/la-school-district-blocks-google-ai-search-features/) — 22:00 UTC
-- [Samsung is reportedly giving its camera app an AI mode](https://www.engadget.com/2329765/samsung-is-reportedly-giving-its-camera-app-an-ai-mode/) — 20:06 UTC
-- [Restricted NVIDIA chips were installed at a Chinese data center linked to Alice Huang](https://www.engadget.com/2329748/restricted-nvidia-chips-were-installed-at-a-chinese-data-center-linked-to-alice-huang/) — 19:45 UTC
-- [OpenAI countersues Apple and accuses it of stealing trade secrets](https://www.engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets/) — 19:44 UTC
-- [Hackers reportedly infiltrated the Air Force's cloud systems](https://www.engadget.com/2329586/hackers-reportedly-infiltrated-the-air-force-cloud-systems/) — 16:55 UTC
-- [5 Costco Electronics With Deep Discounts For Black Friday 2026](https://www.engadget.com/2329581/costco-electronics-deep-discounts-black-friday-2026/) — 16:51 UTC
-- [WhatsApp adds support for travel eSIMs](https://www.engadget.com/2329553/whatsapp-adds-support-for-travel-esims/) — 16:24 UTC
-- [Google will soon share Android developers' addresses publicly](https://www.engadget.com/2329389/google-will-soon-share-android-developers-addresses-publicly/) — 09:38 UTC
+- [5 charging mistakes that could ruin your phone's battery life](https://www.engadget.com/2326074/charging-mistakes-ruin-phone-battery-life/) — 01:30 UTC
+- [The pros and cons of using mechanical vs. membrane keyboards](https://www.engadget.com/2326073/mechanical-vs-membrane-keyboards-pros-cons/) — 01:00 UTC
+- [How long is a new smart TV actually supposed to last?](https://www.engadget.com/2326070/how-long-new-smart-tv-last-lifespan/) — 00:45 UTC
+- [Are Intel Arc GPUs still worth buying in 2026?](https://www.engadget.com/2326068/intel-arc-gpu-still-worth-buying-2026/) — 00:30 UTC
+- [11 handy ways you can reuse your old iPad](https://www.engadget.com/2324755/handy-ways-reuse-old-ipad/) — 00:15 UTC
+- [Here's how much it would cost to build a PC similar to the PlayStation 5 Pro](https://www.engadget.com/2326065/how-much-build-pc-similar-playstation-5-pro/) — 00:00 UTC
+- [Why you should consider using your old phone as a smart home remote](https://www.engadget.com/2326063/use-old-phone-as-smart-home-remote/) — 23:45 UTC
+- [Your iPhone's camera can do a lot more than take pictures](https://www.engadget.com/2326062/iphone-camera-can-do-more-than-take-pictures/) — 23:30 UTC
+- [Common reasons your Apple AirTag will randomly beep](https://www.engadget.com/2326061/apple-airtag-random-beeping-common-reasons/) — 23:00 UTC
+- [How to get warnings about speed cameras in Android Auto](https://www.engadget.com/2326059/how-get-warnings-speed-cameras-android-auto/) — 22:30 UTC
+- [iOS 27 has automatic subtitles, but you can simply turn them off](https://www.engadget.com/2317988/ios-27-automatic-subtitles-simply-turn-off/) — 22:15 UTC
+- [The important iCloud security settings you should be using](https://www.engadget.com/2326056/icloud-security-settings-most-important-use/) — 22:00 UTC
+- [The risks of using alcohol wipes on your laptop screen](https://www.engadget.com/2326053/using-alcohol-wipes-on-laptop-screen-risks/) — 21:45 UTC
+- [How far can you track a Samsung SmartTag?](https://www.engadget.com/2326052/how-far-track-samsung-smart-tag/) — 21:30 UTC
+- [These budget-friendly security cameras don't have a monthly subscription fee](https://www.engadget.com/2326050/budget-friendly-home-security-cameras-dont-have-monthly-subscription-fee/) — 21:15 UTC
 
-_52 stories from 6 of 6 feeds._
+_61 stories from 6 of 6 feeds._
