@@ -1,84 +1,72 @@
-# Tech News — 2026-11-29
+# Tech News — 2026-11-30
 
-Stories published between 2026-11-28 07:45 and 2026-11-29 07:45 UTC.
+Stories published between 2026-11-29 08:40 and 2026-11-30 08:40 UTC.
 
 ## Hacker News (front page)
 
-- [FP64 Is All You Want, INT8 Is All You Need, FP4/6/8 Is All You Have](https://arxiv.org/abs/2609.37693) — 06:58 UTC
-- [Beating Floating Point at Its Own Game: Posit Arithmetic (pdf)](http://www.johngustafson.net/pdfs/BeatingFloatingPoint.pdf) — 05:43 UTC
-- [An Update from Lapham's Quarterly](https://laphamsquarterly.substack.com/p/three-years-on-help-us-with-the-next) — 05:08 UTC
-- [Show HN: RK3588 QEMU emulator running unmodified Armbian images](https://github.com/petabyt/clanker-rkqemu) — 04:52 UTC
-- [Hacker Laws](https://github.com/dwmkerr/hacker-laws) — 03:42 UTC
-- [Attention Kmart shoppers – music played over the store PA](https://www.attentionshoppers.net/) — 02:24 UTC
-- [Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan](https://adamgreenough.net/blog/wordpress-php-versions/) — 01:14 UTC
-- [Cryptography Incident Review Group](https://cirg.org/) — 01:10 UTC
-- [Lua as a Query Language](https://remy.wang/blog/lua-ql.html) — 00:09 UTC
-- [Show HN: Peat, a fork of Neon's serverless Postgres, on Postgres 18 and 19](https://github.com/Zabaca/peat) — 22:39 UTC
-- [PocketBase has moved off GitHub](https://github.com/pocketbase/pocketbase/issues/7872) — 22:12 UTC
-- [The importance of understanding what the fuck is going on](https://blog.jsbarretto.com/post/understanding) — 21:41 UTC
-- [Show HN: Archive95, an independent archive of the early web](https://archive95.net/) — 21:17 UTC
-- [Show HN: I made a tiny live replica of SFO](https://tinysfo.com/) — 20:19 UTC
-- [Gmail "Send as" ends January 2027](https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing) — 20:07 UTC
+- [Emulator for Symbolics XL-1200 Lisp machine](https://unya.github.io/xl1200-emu/) — 04:17 UTC
+- [Sudoku's Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/) — 03:49 UTC
+- [Lessons from Charlie Munger's Harvard School Commencement Speech](https://www.umr.io/blog/charlie-munger-harvard-speech) — 01:40 UTC
+- [Looped Models are Fast Multi-Token Predictors](https://arxiv.org/abs/2611.33896) — 01:08 UTC
+- [Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4](https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4) — 00:53 UTC
+- [Ozempic indirectly boosts fertility, causing surprise pregnancies](https://health.clevelandclinic.org/ozempic-babies) — 23:42 UTC
+- [Claude and I found a dwarf planet candidate](https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate) — 23:39 UTC
+- [Cyanobacterium can adapt to simulated Martian conditions](https://bioengineer.org/simulated-martian-conditions-reshape-cyanobacterial-growth-and-lipid-metabolism-for-space-missions/) — 23:36 UTC
+- [Self-hosted software development factory](https://kudmitry.com/articles/self-hosted-software-development-factory/) — 23:36 UTC
+- [Post-quantum encryption adoption](https://radar.cloudflare.com/post-quantum) — 23:31 UTC
+- [Banned from Google?](https://bannedfromgoogle.com/) — 23:02 UTC
+- [Anthropic has made a major breakthrough in theoretical cryptanalysis](https://twitter.com/AndrewCurran_/status/2127127873802911864) — 19:54 UTC
+- [Why I can't sell you a €1 email inbox](https://www.jannis.io/why-i-cant-sell-you-a-eur1-email-inbox/) — 18:35 UTC
+- [Underrated reasons to be thankful VI](https://dynomight.net/thanks-6/) — 18:03 UTC
+- [Microplastics in household dust](https://idw-online.de/en/news881452) — 17:48 UTC
 
 ## TechCrunch
 
-- [Iran reportedly used Starlink in military operations against U.S.](https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/) — 22:28 UTC
-- [Anthropic denies that Claude is ‘trained to sabotage work’](https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/) — 20:45 UTC
-- [OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’](https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/) — 17:46 UTC
-- [This new sports app is designed specifically for women’s sports](https://techcrunch.com/2026/11/28/this-new-sports-app-is-designed-specifically-for-womens-sports/) — 16:43 UTC
-- [Sakana AI’s CEO says its homegrown models are about more than Japan’s national security](https://techcrunch.com/2026/11/28/sakana-ais-ceo-says-its-homegrown-models-are-about-more-than-japans-national-security/) — 14:00 UTC
+- [India’s Astrobase raises $75M to build SpaceX-style reusable rockets](https://techcrunch.com/2026/11/29/indias-astrobase-raises-75m-to-build-spacex-style-reusable-rockets/) — 00:00 UTC
+- [From smart contact lenses to smart bandages, tech is getting closer to the human body](https://techcrunch.com/2026/11/29/from-smart-contact-lenses-to-smart-bandages-tech-is-getting-closer-to-the-human-body/) — 21:54 UTC
+- [Whatever you do with AI, don’t use it to secretly record your dates](https://techcrunch.com/2026/11/29/whatever-you-do-with-ai-dont-use-it-to-secretly-record-your-dates/) — 21:29 UTC
+- [Is the newsletter business slowing down?](https://techcrunch.com/2026/11/29/is-the-newsletter-business-slowing-down/) — 20:20 UTC
+- [SpaceX denies that Starlink was used by Iranian military against U.S.](https://techcrunch.com/2026/11/29/iran-reportedly-used-starlink-in-military-operations-against-u-s/) — 19:46 UTC
+- [Trump-backed crypto token takes another dive](https://techcrunch.com/2026/11/29/trump-backed-crypto-token-takes-another-dive/) — 18:38 UTC
+- [QuietOn 4 noise cancellation buds work well in India’s loud surroundings, but I have one big gripe](https://techcrunch.com/2026/11/29/quieton-4-noise-cancellation-buds-work-well-in-indias-loud-surroundings-but-i-have-one-big-gripe/) — 18:00 UTC
+- [The Cadillac Vistiq is a luxuriously good deal, but maybe not for long](https://techcrunch.com/2026/11/29/the-cadillac-vistiq-is-a-luxuriously-good-deal-but-maybe-not-for-long/) — 17:35 UTC
+- [TechCrunch Mobility: Uber and Nuro enter Waymo’s turf](https://techcrunch.com/2026/11/29/techcrunch-mobility-uber-and-nuro-enter-waymos-turf/) — 17:06 UTC
+- [Rocket, an Indian rival to Lovable and Replit, is shutting down](https://techcrunch.com/2026/11/29/rocket-an-indian-rival-to-lovable-and-replit-is-shutting-down/) — 15:36 UTC
+- [The best gadgets to gift the readers in your life this holiday season](https://techcrunch.com/2026/11/29/the-6-best-gifts-for-book-lovers-this-holiday-season/) — 15:04 UTC
 
 ## The Verge
 
-- [Almost every great Black Friday deal is still available](https://www.theverge.com/gadgets/1045110/best-black-friday-still-happening-2026-deals-tech-gadgets-gift-ideas) — 00:29 UTC
-- [Govee’s smart outdoor lights are 30 percent off just in time for the holidays](https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale) — 21:15 UTC
-- [A tech girlie’s Black Friday guide to fabulous nails](https://www.theverge.com/gadgets/1045324/tech-girlies-press-on-nail-sets-accessories-black-friday) — 20:15 UTC
-- [People are pissed about Shrek 5’s new look](https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look) — 20:04 UTC
-- [Birdbuddy’s latest smart feeders are still at their low Black Friday prices](https://www.theverge.com/gadgets/1042303/birdbuddy-nook-home-smart-bird-feeders-black-friday-2026-deal-sale) — 19:15 UTC
-- [Samsung is testing a feature that changes the angle of photos you’ve already taken](https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera) — 18:54 UTC
-- [You can save $20 on Nimble’s splittable 10,000mAh power bank right now](https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale) — 18:15 UTC
-- [You can get a Pixel 11 Pro for what flagship phones used to cost](https://www.theverge.com/gadgets/1042667/google-pixel-11-pro-xl-10a-black-friday-2026-deal-sale) — 17:15 UTC
-- [Here’s what other Verge readers bought during Black Friday](https://www.theverge.com/gadgets/1045251/what-verge-readers-bought-black-friday) — 16:17 UTC
-- [Police reportedly turn water cannons on protesters outside Meta offices in India](https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices) — 16:04 UTC
+- [The best Cyber Monday deals you can already shop](https://www.theverge.com/gadgets/1045423/best-early-cyber-monday-2026-deals-tech-gadgets-gift-ideas) — 22:21 UTC
+- [Jensen Huang scheduled to testify before Congress this week](https://www.theverge.com/ai-artificial-intelligence/1046023/jensen-huang-scheduled-to-testify-before-congress-this-week) — 21:43 UTC
+- [Lip Critic’s Theft World is a thrilling blast of electro-punk](https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review) — 21:01 UTC
+- [My Frame TV died on Black Friday, so I bought a Hisense instead](https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday) — 20:30 UTC
+- [RuneScape breached, dev says change your password ASAP](https://www.theverge.com/tech/1045947/runescape-breach) — 20:02 UTC
+- [Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday](https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale) — 20:00 UTC
+- [These are some of our favorite Cyber Monday deals under $100](https://www.theverge.com/gadgets/1043445/black-friday-best-cheap-tech-deals-under-100-2026) — 19:48 UTC
+- [These Cyber Monday deals help take some of the sting out of buying a laptop](https://www.theverge.com/gadgets/1042512/best-black-friday-laptop-notebook-deals-2026) — 17:53 UTC
+- [Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Cyber Monday](https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026) — 17:46 UTC
+- [These early Cyber Monday gaming laptop deals offer the most GPU for the least money](https://www.theverge.com/gadgets/1045627/black-friday-cyber-monday-gaming-laptop-deals-nvidia-rtx-hp-asus-acer) — 17:17 UTC
 
 ## Ars Technica
 
-- [2026 Kindle Paperwhite review: Page-turn buttons are back, for a price](https://arstechnica.com/gadgets/2026/11/2026-kindle-paperwhite-review-page-turn-buttons-are-back-for-a-price/) — 12:00 UTC
+- [Review: VisionQuest is a satisfying end to WandaVision trilogy](https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/) — 18:23 UTC
 
 ## Wired
 
-- [The Best Herman Miller Black Friday Deals on Office Chairs, Desks, and More](https://www.wired.com/story/herman-miller-black-friday-sale-11-28-2026/) — 02:00 UTC
-- [Best Keychron Black Friday Deals I’ve Found on Our Favorite Keyboards (2026)](https://www.wired.com/story/best-keychron-black-friday-deals-11-2026/) — 01:59 UTC
-- [2026’s Best Black Friday Deals: We’ve Been Tracking Since 4 AM](https://www.wired.com/story/best-black-friday-deals-11-28-2026/) — 23:47 UTC
-- [The 30 Very Best Amazon Black Friday Deals (2026): Up to 60% Off](https://www.wired.com/story/amazon-black-friday-deals-11-28-2026/) — 22:33 UTC
-- [The Peak Design Gear We Love Is Up to 40 Percent Off at Shop.com](https://www.wired.com/story/peak-design-black-friday-11-28-2026/) — 21:30 UTC
-- [HexClad Pans Black Friday Sale: Save Up to $70 (2026)](https://www.wired.com/story/hexclad-black-friday-sale-11-28-2026/) — 21:01 UTC
-- [Oura Ring 5 Is $100 Off This Black Friday and Cyber Week (2026)](https://www.wired.com/story/oura-ring-black-friday-deals-11-28-2026/) — 21:00 UTC
-- [Air Purifier Black Friday Sale: Levoit, Blueair (2026)](https://www.wired.com/story/black-friday-air-purifier-sale-11-28-2026/) — 20:19 UTC
-- [The Best Black Friday MacBook Deals Take Up to $300 Off](https://www.wired.com/story/best-black-friday-macbook-deals-11-28-2026/) — 20:15 UTC
-- [The Best Black Friday Action Camera Deals (2026)](https://www.wired.com/story/best-black-friday-camera-deals-11-28-26/) — 20:00 UTC
-- [Best JBL Black Friday Deals (2026): Save on JBL Flip 7 and More](https://www.wired.com/story/best-black-friday-jbl-deals-11-28-26/) — 19:00 UTC
-- [Best Black Friday Meal Kit Deals: CookUnity, Green Chef, & More](https://www.wired.com/story/black-friday-meal-kit-deals-11-28-2026/) — 18:30 UTC
-- [The Best Hatch Black Friday Deals (2026)](https://www.wired.com/story/hatch-black-friday-deals-11-28-2026/) — 17:46 UTC
-- [17 Best Buy Black Friday Deals on Hot Tech (2026): Up to 65% Off](https://www.wired.com/story/black-friday-best-buy-deals-11-28-2026/) — 14:03 UTC
-- [Best Black Friday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys](https://www.wired.com/story/best-black-friday-toy-deals-11-28-26/) — 12:49 UTC
+- [Best Kindle and E-Reader Cyber Monday Deals (2026): Up to $180 Off](https://www.wired.com/story/best-kindle-ereader-cyber-monday-deals-11-30-2026/) — 08:30 UTC
+- [The New Amazon Kindle is On Sale for Cyber Monday (2026)](https://www.wired.com/story/amazon-kindle-2026-cyber-monday-sale/) — 08:29 UTC
+- [Cyber Monday Deals, Curated Live by Our Experts (2026)](https://www.wired.com/live/cyber-monday-live-2026/) — 08:25 UTC
+- [An Actual End-to-End Encrypted AI Chatbot Has Arrived—Sort Of](https://www.wired.com/story/bel-zero-end-to-end-encrypted-llm-research-preview/) — 08:00 UTC
+- [‘Like Being Friends With Your Drug Dealer’: Inside AA for AI](https://www.wired.com/story/like-being-friends-with-your-drug-dealer-inside-aa-for-ai/) — 07:00 UTC
+- [The Best Cyber Monday MacBook Deals Take Up to $300 Off](https://www.wired.com/story/best-cyber-monday-macbook-deals-11-29-2026/) — 02:13 UTC
+- [Apple Cyber Monday Deals (2026): AirPods, iPads, MacBooks, and More](https://www.wired.com/story/cyber-monday-apple-deals-11-29-2026/) — 00:58 UTC
+- [194 Best Last Minute Black Friday Deals (2026) to Shop Before They Disappear](https://www.wired.com/story/best-black-friday-deals-11-29-2026/) — 00:17 UTC
+- [Last Call for Black Friday iPad Deals (2026): Save Up to $100](https://www.wired.com/story/best-black-friday-ipad-deals-11-29-2026/) — 21:44 UTC
+- [The 8 Best Black Friday Deals on Expert-Tested Laptops (2026): Up to $470 Off](https://www.wired.com/story/black-friday-laptop-deals-11-29-2026/) — 19:58 UTC
+- [I Found the 55 Best Black Friday Tech Deals, Up to 50% Off (2026)](https://www.wired.com/story/best-black-friday-tech-deals-11-29-26/) — 18:40 UTC
+- [The 31+ Very Best Amazon Black Friday Deals (2026): Up to 50% Off](https://www.wired.com/story/amazon-black-friday-deals-11-29-2026/) — 16:12 UTC
+- [I Found the Best Black Friday Streaming Deals (2026): Apple TV, Disney, HBO Max](https://www.wired.com/story/black-friday-streaming-deals-11-29-2026/) — 14:47 UTC
+- [I Found the Best Black Friday Deals on Phones (2026): iPhone, Pixel, and Moto Up to 50% Off](https://www.wired.com/story/best-black-friday-phone-deals-11-29-26/) — 13:15 UTC
+- [Best Black Friday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys](https://www.wired.com/story/best-black-friday-toy-deals-11-29-26/) — 13:10 UTC
 
-## Engadget
-
-- [5 charging mistakes that could ruin your phone's battery life](https://www.engadget.com/2326074/charging-mistakes-ruin-phone-battery-life/) — 01:30 UTC
-- [The pros and cons of using mechanical vs. membrane keyboards](https://www.engadget.com/2326073/mechanical-vs-membrane-keyboards-pros-cons/) — 01:00 UTC
-- [How long is a new smart TV actually supposed to last?](https://www.engadget.com/2326070/how-long-new-smart-tv-last-lifespan/) — 00:45 UTC
-- [Are Intel Arc GPUs still worth buying in 2026?](https://www.engadget.com/2326068/intel-arc-gpu-still-worth-buying-2026/) — 00:30 UTC
-- [11 handy ways you can reuse your old iPad](https://www.engadget.com/2324755/handy-ways-reuse-old-ipad/) — 00:15 UTC
-- [Here's how much it would cost to build a PC similar to the PlayStation 5 Pro](https://www.engadget.com/2326065/how-much-build-pc-similar-playstation-5-pro/) — 00:00 UTC
-- [Why you should consider using your old phone as a smart home remote](https://www.engadget.com/2326063/use-old-phone-as-smart-home-remote/) — 23:45 UTC
-- [Your iPhone's camera can do a lot more than take pictures](https://www.engadget.com/2326062/iphone-camera-can-do-more-than-take-pictures/) — 23:30 UTC
-- [Common reasons your Apple AirTag will randomly beep](https://www.engadget.com/2326061/apple-airtag-random-beeping-common-reasons/) — 23:00 UTC
-- [How to get warnings about speed cameras in Android Auto](https://www.engadget.com/2326059/how-get-warnings-speed-cameras-android-auto/) — 22:30 UTC
-- [iOS 27 has automatic subtitles, but you can simply turn them off](https://www.engadget.com/2317988/ios-27-automatic-subtitles-simply-turn-off/) — 22:15 UTC
-- [The important iCloud security settings you should be using](https://www.engadget.com/2326056/icloud-security-settings-most-important-use/) — 22:00 UTC
-- [The risks of using alcohol wipes on your laptop screen](https://www.engadget.com/2326053/using-alcohol-wipes-on-laptop-screen-risks/) — 21:45 UTC
-- [How far can you track a Samsung SmartTag?](https://www.engadget.com/2326052/how-far-track-samsung-smart-tag/) — 21:30 UTC
-- [These budget-friendly security cameras don't have a monthly subscription fee](https://www.engadget.com/2326050/budget-friendly-home-security-cameras-dont-have-monthly-subscription-fee/) — 21:15 UTC
-
-_61 stories from 6 of 6 feeds._
+_52 stories from 6 of 6 feeds._
