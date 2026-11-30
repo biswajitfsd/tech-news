@@ -1,6 +1,6 @@
 # Tech News — 2026-11-30
 
-Stories published between 2026-11-29 09:12 and 2026-11-30 09:12 UTC.
+Stories published between 2026-11-29 09:14 and 2026-11-30 09:14 UTC.
 
 ## Hacker News
 
@@ -87,7 +87,7 @@ Stories published between 2026-11-29 09:12 and 2026-11-30 09:12 UTC.
 
 ## Wired
 
-- [Best Black Friday Robot Vacuum Deals from Roborock (2026): Up to 60% Off](https://www.wired.com/story/cyber-monday-robot-vacuum-deals-11-30-2026/) — 09:07 UTC
+- [Best Cyber Monday Robot Vacuum Deals from Roborock (2026): Up to 60% Off](https://www.wired.com/story/cyber-monday-robot-vacuum-deals-11-30-2026/) — 09:07 UTC
   A few of the best robot vacuums I’ve tested from the brand are at their lowest prices ever.
 - [193 Best Cyber Monday Deals (2026) to Shop Before They Disappear](https://www.wired.com/story/best-cyber-monday-deals-11-30-2026/) — 08:48 UTC
   It's not too late to shop the best Cyber Monday deals for 2026 on WIRED-tested favorites—vetted for price hikes and fake deals.
