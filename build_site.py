@@ -175,6 +175,12 @@ JS = """
 """
 
 
+import hashlib  # noqa: E402
+
+# Content hash so browsers and the Pages CDN never serve a stale stylesheet/script.
+VER = hashlib.sha1((CSS + JS).encode()).hexdigest()[:8]
+
+
 def page(title: str, body: str, prefix: str = "", desc: str = "") -> str:
     return f"""<!doctype html>
 <html lang="en"><head><meta charset="utf-8">
@@ -186,11 +192,11 @@ def page(title: str, body: str, prefix: str = "", desc: str = "") -> str:
 <title>{e(title)}</title>
 <link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link rel="stylesheet" href="{FONTS}">
-<link rel="stylesheet" href="{prefix}style.css"></head>
+<link rel="stylesheet" href="{prefix}style.css?v={VER}"></head>
 <body><a class="skip" href="#content">Skip to stories</a><main>
 {body}
 <footer>Compiled automatically every morning from Hacker News, TechCrunch, The Verge, Ars Technica, Wired and Engadget.</footer>
-</main><script src="{prefix}app.js"></script></body></html>
+</main><script src="{prefix}app.js?v={VER}"></script></body></html>
 """
 
 
