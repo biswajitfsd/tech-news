@@ -1,16 +1,16 @@
 # Tech News — 2026-11-30
 
-Stories published between 2026-11-29 09:08 and 2026-11-30 09:08 UTC.
+Stories published between 2026-11-29 09:11 and 2026-11-30 09:11 UTC.
 
 ## Hacker News
 
+- [AWS Launches Quick Docs, Sheets and Slides](https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work) — 09:02 UTC
+  New productivity tools, industry-specific capabilities, hybrid AI on HP AI PCs, and more make AWS Quick the place where people and agents get work done together.
 - [Emulator for Symbolics XL-1200 Lisp machine](https://unya.github.io/xl1200-emu/) — 04:17 UTC
 - [Sudoku's Hidden Rule](https://cyrusjavan.com/posts/solving-with-uniqueness/) — 03:49 UTC
   The sudoku folk are not one without controversy. There is an unstated rule that can push us to the solution of a puzzle without necessarily only using the stated basic sudoku rules. Some find the use of an unstated rule…
 - [Lessons from Charlie Munger's Harvard School Commencement Speech](https://www.umr.io/blog/charlie-munger-harvard-speech) — 01:40 UTC
   invert everything. instead of asking what you want, ask yourself what you do not want
-- [Looped Models are Fast Multi-Token Predictors](https://arxiv.org/abs/2611.33896) — 01:08 UTC
-  Looped language models can adapt computation for predicting a token without a proportional rescaling in unique model parameters by adjusting the number of loops. This property has been used for self-speculative…
 - [Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4](https://videocardz.com/newz/nvidia-reportedly-cuts-gaming-gpu-supply-by-another-20-30-for-q4) — 00:53 UTC
   GeForce GPU shortages could worsen through January. NVIDIA has reportedly informed graphics card manufacturers of another 20-30% supply reduction.
 - [Ozempic indirectly boosts fertility, causing surprise pregnancies](https://health.clevelandclinic.org/ozempic-babies) — 23:42 UTC
@@ -87,6 +87,8 @@ Stories published between 2026-11-29 09:08 and 2026-11-30 09:08 UTC.
 
 ## Wired
 
+- [Best Cyber Monday Robot Vacuum Deals from Roborock (2026): Up to 60% Off](https://www.wired.com/story/cyber-monday-robot-vacuum-deals-11-30-2026/) — 09:07 UTC
+  A few of the best robot vacuums I’ve tested from the brand are at their lowest prices ever.
 - [193 Best Cyber Monday Deals (2026) to Shop Before They Disappear](https://www.wired.com/story/best-cyber-monday-deals-11-30-2026/) — 08:48 UTC
   It's not too late to shop the best Cyber Monday deals for 2026 on WIRED-tested favorites—vetted for price hikes and fake deals.
 - [Best Kindle and E-Reader Cyber Monday Deals (2026): Up to $180 Off](https://www.wired.com/story/best-kindle-ereader-cyber-monday-deals-11-30-2026/) — 08:30 UTC
@@ -115,7 +117,5 @@ Stories published between 2026-11-29 09:08 and 2026-11-30 09:08 UTC.
   Streaming apps are offering their biggest subscription deals of the year. Here’s how to take advantage.
 - [I Found the Best Black Friday Deals on Phones (2026): iPhone, Pixel, and Moto Up to 50% Off](https://www.wired.com/story/best-black-friday-phone-deals-11-29-26/) — 13:15 UTC
   If you're due for an upgrade, you need to check out these tempting Black Friday phone deals.
-- [Best Black Friday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys](https://www.wired.com/story/best-black-friday-toy-deals-11-29-26/) — 13:10 UTC
-  Bag some gifts for your kids or unleash your inner child with the best Black Friday toy deals on Lego, STEM toys, and board games.
 
 _52 stories from 6 of 6 feeds._

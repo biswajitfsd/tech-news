@@ -1,11 +1,19 @@
 {
  "date": "2026-11-30",
- "generated": "2026-11-30T09:08:15Z",
- "window_start": "2026-11-29T09:08:15Z",
+ "generated": "2026-11-30T09:11:56Z",
+ "window_start": "2026-11-29T09:11:56Z",
  "sections": [
   {
    "source": "Hacker News",
    "stories": [
+    {
+     "title": "AWS Launches Quick Docs, Sheets and Slides",
+     "link": "https://www.aboutamazon.com/news/aws/aws-quick-ai-for-work",
+     "comments": "https://news.ycombinator.com/item?id=50697450",
+     "date": "2026-11-30T09:02:38Z",
+     "description": "New productivity tools, industry-specific capabilities, hybrid AI on HP AI PCs, and more make AWS Quick the place where people and agents get work done together.",
+     "image": "https://assets.aboutamazon.com/dims4/default/ab8915d/2147483647/strip/true/crop/2000x1000+0+0/resize/1200x600!/quality/90/?url=https%3A%2F%2Fassets.aboutamazon.com%2Fad%2Faf%2Fd0fd6f724e74ad5ee0d9b8308b73%2Faws-quick-amazon-news-hero-2.png"
+    },
     {
      "title": "Emulator for Symbolics XL-1200 Lisp machine",
      "link": "https://unya.github.io/xl1200-emu/",
@@ -29,14 +37,6 @@
      "date": "2026-11-30T01:40:11Z",
      "description": "invert everything. instead of asking what you want, ask yourself what you do not want",
      "image": "https://www.umr.io/static/images/avatar.png"
-    },
-    {
-     "title": "Looped Models are Fast Multi-Token Predictors",
-     "link": "https://arxiv.org/abs/2611.33896",
-     "comments": "https://news.ycombinator.com/item?id=50694426",
-     "date": "2026-11-30T01:08:47Z",
-     "description": "Looped language models can adapt computation for predicting a token without a proportional rescaling in unique model parameters by adjusting the number of loops. This property has been used for self-speculative…",
-     "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
     },
     {
      "title": "Nvidia reportedly cuts gaming GPU supply by another 20-30% for Q4",
@@ -312,7 +312,7 @@
     {
      "title": "Review: VisionQuest is a satisfying end to WandaVision trilogy",
      "link": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/",
-     "comments": "https://arstechnica.com/culture/2026/11/review-visionquest-is-a-satisfying-end-to-wandavision-trilogy/#comments",
+     "comments": "",
      "date": "2026-11-29T18:23:27Z",
      "description": "Clever production design, wry humor, and stellar performances make this a worthy MCU addition.",
      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/visionTOP-1152x648.jpg"
@@ -322,6 +322,14 @@
   {
    "source": "Wired",
    "stories": [
+    {
+     "title": "Best Cyber Monday Robot Vacuum Deals from Roborock (2026): Up to 60% Off",
+     "link": "https://www.wired.com/story/cyber-monday-robot-vacuum-deals-11-30-2026/",
+     "comments": "",
+     "date": "2026-11-30T09:07:46Z",
+     "description": "A few of the best robot vacuums I’ve tested from the brand are at their lowest prices ever.",
+     "image": "https://media.wired.com/photos/6affa2c5fc894cda63c23f38/master/pass/Roborock%E2%80%99s-Early-Black-Friday-Sale-Isn%E2%80%99t-One-to-Miss.jpg"
+    },
     {
      "title": "193 Best Cyber Monday Deals (2026) to Shop Before They Disappear",
      "link": "https://www.wired.com/story/best-cyber-monday-deals-11-30-2026/",
@@ -433,14 +441,6 @@
      "date": "2026-11-29T13:15:04Z",
      "description": "If you're due for an upgrade, you need to check out these tempting Black Friday phone deals.",
      "image": "https://media.wired.com/photos/6afde765a3ba61ac1ff46232/master/pass/The-Best-Early-Black-Friday-Phone-Deals.jpg"
-    },
-    {
-     "title": "Best Black Friday Toy Deals (2026): Up to 50% Off Lego, Board Games, and Toys",
-     "link": "https://www.wired.com/story/best-black-friday-toy-deals-11-29-26/",
-     "comments": "",
-     "date": "2026-11-29T13:10:28Z",
-     "description": "Bag some gifts for your kids or unleash your inner child with the best Black Friday toy deals on Lego, STEM toys, and board games.",
-     "image": "https://media.wired.com/photos/6b0787cf9b9296e3443e5e49/master/pass/The-Best-Black-Friday-Toy-Deals.jpg"
     }
    ]
   }
