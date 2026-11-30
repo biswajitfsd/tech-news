@@ -1,6 +1,6 @@
 # Tech News — 2026-11-30
 
-Stories published between 2026-11-29 08:40 and 2026-11-30 08:40 UTC.
+Stories published between 2026-11-29 08:45 and 2026-11-30 08:45 UTC.
 
 ## Hacker News (front page)
 
