@@ -1,0 +1,710 @@
+{
+ "date": "2026-12-01",
+ "generated": "2026-12-01T16:19:37Z",
+ "window_start": "2026-11-30T16:19:37Z",
+ "sections": [
+  {
+   "source": "Hacker News",
+   "stories": [
+    {
+     "title": "Show HN: GoModel – an open-source AI gateway – LiteLLM alternative",
+     "link": "https://gomodel.enterpilot.io/",
+     "comments": "https://news.ycombinator.com/item?id=50715415",
+     "date": "2026-12-01T14:24:52Z",
+     "description": "Open-source AI gateway written in Go. One OpenAI- and Anthropic-compatible endpoint for 38 providers - aliases, scoped workflows, caching, failover, budgets, audit logs, and usage tracking.",
+     "image": "https://gomodel.enterpilot.io/og-image.png"
+    },
+    {
+     "title": "Micromorts – visualizing your chances of dying doing everyday activities",
+     "link": "https://hugo0.com/micromorts",
+     "comments": "https://news.ycombinator.com/item?id=50715275",
+     "date": "2026-12-01T14:13:59Z",
+     "description": "The risk of death from flights, jobs, sports and surgery, from the Shinkansen to Russian roulette, in micromorts. Every number is sourced, and the data is open.",
+     "image": "https://hugo0.com/micromorts/og.jpg?v=ea1c735b51"
+    },
+    {
+     "title": "Advent of Code 2026",
+     "link": "https://adventofcode.com/2026",
+     "comments": "https://news.ycombinator.com/item?id=50714945",
+     "date": "2026-12-01T13:47:57Z",
+     "description": "",
+     "image": ""
+    },
+    {
+     "title": "Fake Meta Ads Manager apps passed App Store review; two ran as Apple's top ad",
+     "link": "https://husseinsaleh.com/2026/12/01/fake-meta-ads-manager-apps-pass-app-store-review-apple-ads/",
+     "comments": "https://news.ycombinator.com/item?id=50714812",
+     "date": "2026-12-01T13:36:15Z",
+     "description": "Fake apps pass Apple's App Review as harmless tools, then a remote switch turns them into Meta Ads Manager. 19 apps in 12 days, two paid Apple Ads above the real app.",
+     "image": "https://husseinsaleh.com/wp-content/uploads/2026/12/fake-ads-manager-cover.webp"
+    },
+    {
+     "title": "Squashfs: Fix a lot of AI issues and AI style issues",
+     "link": "https://lkml.iu.edu/hypermail/linux/kernel/2611.2/22806.html",
+     "comments": "https://news.ycombinator.com/item?id=50713966",
+     "date": "2026-12-01T12:13:00Z",
+     "description": "Re: [PATCH v3 00/23] Squashfs: fix a lot of AI issues and AI style issues",
+     "image": ""
+    },
+    {
+     "title": "Baggins End",
+     "link": "https://www.bagginsend.net/",
+     "comments": "https://news.ycombinator.com/item?id=50713737",
+     "date": "2026-12-01T11:48:09Z",
+     "description": "",
+     "image": ""
+    },
+    {
+     "title": "Show HN: A GUI for polishing the text your coding agent writes",
+     "link": "https://draftmux.raine.dev/",
+     "comments": "https://news.ycombinator.com/item?id=50713581",
+     "date": "2026-12-01T11:29:50Z",
+     "description": "An editor for iterating on a message with your coding agent. Hand a PR description, issue or Slack update off from Claude Code or pi, polish it beside a live preview, and hand it back.",
+     "image": "https://draftmux.raine.dev/img/social.png"
+    },
+    {
+     "title": "Goals don't work. Rely on your values",
+     "link": "https://adam.ci/train/goals-do-not-work/",
+     "comments": "https://news.ycombinator.com/item?id=50713342",
+     "date": "2026-12-01T11:00:09Z",
+     "description": "Adam Arutyunov’s blog on personal productivity",
+     "image": "https://adam.ci/images/train/og.jpg"
+    },
+    {
+     "title": "Hetzner Inference API",
+     "link": "https://www.hetzner.com/ai/inference-api/",
+     "comments": "https://news.ycombinator.com/item?id=50712416",
+     "date": "2026-12-01T08:51:47Z",
+     "description": "Run open AI models like GLM, Kolibri and BGE M3 through an OpenAI-compatible API, hosted by Hetzner in the EU. Transparent prices per token.",
+     "image": ""
+    },
+    {
+     "title": "Bob's Company",
+     "link": "https://lucumr.pocoo.org/2026/11/28/bob/",
+     "comments": "https://news.ycombinator.com/item?id=50712373",
+     "date": "2026-12-01T08:46:34Z",
+     "description": "AI put an owner back into the driver’s seat.",
+     "image": "https://lucumr.pocoo.org/social/2026-11-28-bob-social.png"
+    },
+    {
+     "title": "Cloudflare Clairic System One Extraction Models Are Now Open-Weight",
+     "link": "https://blog.cloudflare.com/open-clairic/",
+     "comments": "https://news.ycombinator.com/item?id=50710269",
+     "date": "2026-12-01T03:08:58Z",
+     "description": "Clairic graduates from preview, while Clairic-flash joins the repertoire on Workers AI. We’re doing an open-weight release for both extraction models.",
+     "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M7R8FT40SDKKF94QYB97GJJT.01M7R8FTRTG1FSS3A675QSEWY2.png"
+    },
+    {
+     "title": "Post-quantum cryptography is still safe",
+     "link": "https://blog.cloudflare.com/pq-is-still-safe/",
+     "comments": "https://news.ycombinator.com/item?id=50709585",
+     "date": "2026-12-01T01:34:31Z",
+     "description": "Anthropic published new math on the lattice problems behind post-quantum cryptography. The attacks need quantum computers that don't exist, and runtimes longer than the life of the galaxy. Your encrypted data and…",
+     "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8QJXW0E4RW71HTFT8ACHWK7.01M8QJXWCS3RQB5EK0Y3PXPZKR.png"
+    },
+    {
+     "title": "Red heads are linked to a mutation that makes them resistant to anesthesia (2024)",
+     "link": "https://health.clevelandclinic.org/why-do-redheads-need-more-anesthesia",
+     "comments": "https://news.ycombinator.com/item?id=50709211",
+     "date": "2026-12-01T00:50:51Z",
+     "description": "If you’re a natural redhead, you may be more sensitive to pain than other people — and may need more anesthetic, too! We asked an anesthesia researcher why.",
+     "image": "https://assets.clevelandclinic.org/transform/LargeFeatureImage/cf98ccb8-af6b-4b49-93da-6adb4458756a/patient-dental-care-1734712771"
+    },
+    {
+     "title": "Why is the keyboard and telephone numbers in a different order? (2020)",
+     "link": "https://retrocomputing.stackexchange.com/questions/15611",
+     "comments": "https://news.ycombinator.com/item?id=50708988",
+     "date": "2026-12-01T00:27:51Z",
+     "description": "",
+     "image": ""
+    },
+    {
+     "title": "Advent of Puzzles – An advent calendar with 25 logic puzzles",
+     "link": "https://adventofpuzzles.io/",
+     "comments": "https://news.ycombinator.com/item?id=50708657",
+     "date": "2026-12-01T00:01:11Z",
+     "description": "25 classic interactive logic puzzles, one new mechanic every day from December 1 to 25. Play free in your browser.",
+     "image": "https://adventofpuzzles.io/images/og-preview.jpg"
+    }
+   ]
+  },
+  {
+   "source": "TechCrunch",
+   "stories": [
+    {
+     "title": "Google fixes Authenticator bug that locked iPhone users out of their accounts",
+     "link": "https://techcrunch.com/2026/12/01/google-fixes-authenticator-bug-that-locked-iphone-users-out-of-their-accounts/",
+     "comments": "",
+     "date": "2026-12-01T16:15:38Z",
+     "description": "The faulty iOS app update is the latest example of how software failures can disrupt access to critical online services.",
+     "image": "https://techcrunch.com/wp-content/uploads/2023/04/google-authenticator-2023.jpg?resize=1200,675"
+    },
+    {
+     "title": "Google expands its tools for publishers as search traffic dries up",
+     "link": "https://techcrunch.com/2026/12/01/google-expands-its-tools-for-publishers-as-search-traffic-dries-up/",
+     "comments": "",
+     "date": "2026-12-01T16:01:24Z",
+     "description": "Google is expanding its ‘Favorites’ feature and publisher profiles, while introducing more detailed analytics for AI Search traffic.",
+     "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2206888090.jpg?resize=1200,800"
+    },
+    {
+     "title": "Disney+ and Hulu officially merge into one streaming app",
+     "link": "https://techcrunch.com/2026/12/01/disney-and-hulu-officially-merge-into-one-streaming-app/",
+     "comments": "",
+     "date": "2026-12-01T16:00:00Z",
+     "description": "Disney+ and Hulu have officially come together in one app.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/11/Disney-Hulu-merger2026.png?w=1200"
+    },
+    {
+     "title": "Canada may take some public services offline following AI-powered hacks on government departments",
+     "link": "https://techcrunch.com/2026/12/01/canada-may-take-some-public-services-offline-following-ai-powered-hacks-on-government-departments/",
+     "comments": "",
+     "date": "2026-12-01T15:18:24Z",
+     "description": "Canada is the latest country grappling with a spate of AI-driven cyberattacks in recent weeks.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/canada-gov-1237541385.jpg?w=1024"
+    },
+    {
+     "title": "Huang defends China chip strategy, denies national security violations",
+     "link": "https://techcrunch.com/2026/12/01/huang-defends-china-chip-strategy-denies-national-security-violations/",
+     "comments": "",
+     "date": "2026-12-01T15:10:22Z",
+     "description": "Nvidia CEO Jensen Huang defended selling AI chips to China in congressional testimony, denying export control violations and addressing his relationship with a suspected Chinese intelligence asset amid national security…",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2307679601.jpg?w=1024"
+    },
+    {
+     "title": "Threads now lets users propose and vote on new communities, adds recommendations",
+     "link": "https://techcrunch.com/2026/12/01/threads-now-lets-users-propose-and-vote-on-new-communities-adds-recommendations/",
+     "comments": "",
+     "date": "2026-12-01T15:00:00Z",
+     "description": "Threads' latest update arond communities gives users another way to shape their algorithm, rather than relying solely on Meta to determine their interests.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/11/Hero-·-GTM.png?resize=1200,834"
+    },
+    {
+     "title": "Pure raises $13 million to build a modern market for precious metals",
+     "link": "https://techcrunch.com/2026/12/01/pure-raises-13-million-to-build-a-modern-market-for-precious-metals/",
+     "comments": "",
+     "date": "2026-12-01T14:21:59Z",
+     "description": "Pure aims to be an online marketplace for precious metals, similar to what already exists for stocks and prediction markets.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/10/gold-bars-doj.jpg?resize=1200,908"
+    },
+    {
+     "title": "Khosla Ventures files to raise more than $6B across three new funds",
+     "link": "https://techcrunch.com/2026/12/01/khosla-ventures-files-to-raise-more-than-6b-across-three-new-funds/",
+     "comments": "",
+     "date": "2026-12-01T14:20:50Z",
+     "description": "Khosla Ventures is raising three new venture funds, according to SEC filings.",
+     "image": "https://techcrunch.com/wp-content/uploads/2025/10/2243821602.jpg?resize=1200,800"
+    },
+    {
+     "title": "FoodMarble raises $8.9M to use breath tests and AI to decode the gut microbiome",
+     "link": "https://techcrunch.com/2026/12/01/foodmarble-raises-8-9m-to-use-breath-tests-and-ai-to-decode-the-gut-microbiome/",
+     "comments": "",
+     "date": "2026-12-01T14:00:00Z",
+     "description": "The startup offers a connected breath-testing device and app that provide users with at-home insights into how their gut responds to food, along with a clinical device used by healthcare professionals across the U.S.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/01.png?resize=1200,1200"
+    },
+    {
+     "title": "YouTube launches year-end recaps for videos and music",
+     "link": "https://techcrunch.com/2026/12/01/youtube-launches-year-end-recaps-for-videos-and-music/",
+     "comments": "",
+     "date": "2026-12-01T14:00:00Z",
+     "description": "The YouTube Recap features up to 13 cards highlighting users’ viewing habits and interests, including their daily activity patterns and most-watched topics.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/11/YT_Recap26_Product-Highlight_stack_1920x1080.png?resize=1200,675"
+    },
+    {
+     "title": "Yuka becomes a Yelp for consumer goods with its new reviews feature",
+     "link": "https://techcrunch.com/2026/12/01/yuka-becomes-a-yelp-for-consumer-goods-with-its-new-reviews-feature/",
+     "comments": "",
+     "date": "2026-12-01T14:00:00Z",
+     "description": "Yuka's new reviews feature gives users a way to share their opinions and recommendations about the products they buy.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/11/consumer-reviews.png?w=1200"
+    },
+    {
+     "title": "Colossal Biosciences unveils two new dire wolf cubs as part of its de-extinction project",
+     "link": "https://techcrunch.com/2026/12/01/colossal-biosciences-unveils-two-new-dire-wolf-cubs-as-part-of-its-de-extinction-project/",
+     "comments": "",
+     "date": "2026-12-01T13:47:39Z",
+     "description": "These two new wolves come from a different donor cell line than Romulus, Remus, and Khaleesi, the three wolves Colossal genetically engineered to life a few years ago.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Colossal-Biosciences.png?w=1024"
+    },
+    {
+     "title": "Amazon is shutting down its Kindle e-book store in India",
+     "link": "https://techcrunch.com/2026/12/01/amazon-is-shutting-down-its-kindle-e-book-store-in-india/",
+     "comments": "",
+     "date": "2026-12-01T13:04:43Z",
+     "description": "Amazon is also discontinuing its e-book subscriptions, and dropping support for local payment methods.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/kindle-store-india.jpg?resize=1200,800"
+    },
+    {
+     "title": "Whoop’s fitness bands can now detect strength exercises automatically",
+     "link": "https://techcrunch.com/2026/12/01/whoops-fitness-bands-can-now-detect-strength-exercises-automatically/",
+     "comments": "",
+     "date": "2026-12-01T13:00:00Z",
+     "description": "The feature is powered by the company's acquisition of Motra, and will be made available to users in February.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/03/Screenshot-2026-03-31-at-8.39.34-AM.png?resize=1200,692"
+    },
+    {
+     "title": "India leads Soket’s $27M round after VCs balked at its AI model ambitions",
+     "link": "https://techcrunch.com/2026/12/01/india-leads-sokets-27m-round-after-vcs-doubted-its-ai-model-ambitions/",
+     "comments": "",
+     "date": "2026-12-01T08:30:00Z",
+     "description": "Soket AI is already in talks to raise more than $200 million as it aims to develop a trillion-parameter AI model in 2027.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/11/soket-ai-co-founders.jpg?resize=1200,800"
+    }
+   ]
+  },
+  {
+   "source": "The Verge",
+   "stories": [
+    {
+     "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+     "link": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+     "comments": "",
+     "date": "2026-12-01T15:21:28Z",
+     "description": "Nvidia CEO Jensen Huang says he \"did not believe\" Alice Huang was a spy or a Chinese asset during his \"interactions\" with her. Huang shared the opening remarks as part of his testimony on Capitol Hill on Tuesday, where…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307195070.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "Cyber Monday is over, but some great deals haven’t ended yet",
+     "link": "https://www.theverge.com/gadgets/1047572/best-cyber-monday-deal-sale-still-available-2026",
+     "comments": "",
+     "date": "2026-12-01T15:14:16Z",
+     "description": "Just as Black Friday deals materialized days before the annual shopping bonanza, not every deal has disappeared at once following Cyber Monday. However, there are significantly fewer available today, and the deals…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/06/257769_Switch_2_AKrales_0093_fe9169.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "Insta360’s new 8K action cam has autofocus, swappable lenses, and a variable aperture",
+     "link": "https://www.theverge.com/tech/1047893/insta360-ace-pro-3-action-camera-autofocus-lens-mods-variable-aperture",
+     "comments": "",
+     "date": "2026-12-01T15:07:39Z",
+     "description": "Insta360 announced its new Ace Pro 3 action camera in China today with some major upgrades over the Ace Pro 2 that launched two years ago. The Ace Pro 3 carries forward features like an 8K sensor and a 2.5-inch hinged…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/acepro1.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "Nvidia reveals AI servers designed for SpaceX satellites that will launch next year",
+     "link": "https://www.theverge.com/tech/1047999/spacex-nvidia-gpus-ai-data-centers-space",
+     "comments": "",
+     "date": "2026-12-01T14:55:32Z",
+     "description": "Nvidia says it worked with SpaceX to co-design a new Kyber Galaxy AI server setup that can connect 72 Nvidia Rubin GPUs and 36 Vera CPUs in space. They say it fits the same compute density of servers made to operate on…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK083_NVIDIA_2_A.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "GTA VI is so big that I keep discovering new things even after beating it",
+     "link": "https://www.theverge.com/entertainment/1047215/gta-6-size-secrets",
+     "comments": "",
+     "date": "2026-12-01T14:15:00Z",
+     "description": "Over the weekend, I watched an Instagram video of a player robbing a jewelry store in Grand Theft Auto VI armed only with a six-pack of beer. Because it wasn't technically a weapon, the booze didn't immediately alert…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/1a21eff6bfc31-screenshotUrl.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "YouTube’s yearly video Recap lets you look all the way back to 2020",
+     "link": "https://www.theverge.com/streaming/1047902/youtube-video-recap-2026-features",
+     "comments": "",
+     "date": "2026-12-01T14:00:00Z",
+     "description": "YouTube has brought back its annual review of your video-watching habits, and this year it's letting you look back to see how your tastes have changed since 2020. The 2026 YouTube Recap includes a \"scrapbook\" that…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/YouTube-Recap-2026.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "This car really sucks",
+     "link": "https://www.theverge.com/transportation/1046365/mcmurtry-speirling-pure-tesla-roadster-fan-car-suction-downforce",
+     "comments": "",
+     "date": "2026-12-01T12:00:00Z",
+     "description": "Last month, Tesla unveiled its redesigned Roadster sports car with a live demonstration that, if you spend any time online, was pretty hard to miss. The prototype drove up a vertical ramp and launched off the edge…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/McMurtry-Speirling-PURE-dynamic-front-3_4.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "Valve cancels indie game showcase amid a deluge of AI slop",
+     "link": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+     "comments": "",
+     "date": "2026-12-01T11:48:41Z",
+     "description": "Valve has canceled the Steam Next Fest event it had scheduled for February 2027, as it struggles to accommodate a \"substantial increase in games and related content\". In its announcement, Valve said it needs time to…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24062777/STK138_Stream_Kradtke_02.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "Is this working?",
+     "link": "https://www.theverge.com/cs/features/1038425/human-resources-conference-hr",
+     "comments": "",
+     "date": "2026-12-01T11:00:02Z",
+     "description": "Every workplace is sort of a cult. There are rituals. There is mythology. There are figureheads and technological tools that everyone agrees to worship and placate. There are protocols and rules and core values, yet…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/HR_lede.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "Ikea’s new Bluetooth speaker looks like a curvy sculpture wrapped in shiny chrome",
+     "link": "https://www.theverge.com/tech/1046778/ikea-kulturell-bluetooth-speaker-billy-kallax-shelf",
+     "comments": "",
+     "date": "2026-12-01T10:00:00Z",
+     "description": "Ikea's new Kulturell joins an ever growing collection of Bluetooth speakers from the flatpack furniture maker with unorthodox designs. Over the past few years, Ikea has launched speakers integrated into lamps, wrapped…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/ikea2.jpg?quality=90&strip=all&crop=0,0,100,100"
+    }
+   ]
+  },
+  {
+   "source": "Ars Technica",
+   "stories": [
+    {
+     "title": "Is accountability coming for Trump administration's war on science?",
+     "link": "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/",
+     "comments": "https://arstechnica.com/science/2026/12/is-accountability-coming-for-trump-administrations-war-on-science/#comments",
+     "date": "2026-12-01T15:14:44Z",
+     "description": "Ars talks to Rep. Zoe Lofgren, who's in line to chair the House Science Committee.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2280239427-1024x648.jpg"
+    },
+    {
+     "title": "Earth just spent a full week above 2° C of warming for the first time",
+     "link": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/",
+     "comments": "https://arstechnica.com/science/2026/12/earth-just-spent-a-full-week-above-2-c-of-warming-for-the-first-time/#comments",
+     "date": "2026-12-01T14:15:12Z",
+     "description": "A warming planet crosses a troubling new temperature milestone.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2021/09/GettyImages-1235249608-1024x648.jpg"
+    },
+    {
+     "title": "VMware migration reduces Romanoff Renovations' IT costs by 40 percent",
+     "link": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/",
+     "comments": "https://arstechnica.com/information-technology/2026/11/vmware-migration-reduces-romanoff-renovations-it-costs-by-40-percent/#comments",
+     "date": "2026-11-30T23:29:26Z",
+     "description": "\"We made our accounting folks extremely ecstatic.\"",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2270382580-1152x648-1796077367.jpg"
+    },
+    {
+     "title": "February's Steam Next Fest is canceled as Valve is swamped by AI slop",
+     "link": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/",
+     "comments": "https://arstechnica.com/gaming/2026/11/valve-cancels-its-next-steam-next-fest-amid-a-glut-of-ai-aided-demos/#comments",
+     "date": "2026-11-30T22:19:21Z",
+     "description": "Platform review process can't keep up with \"the recent substantial increase in games.\"",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/steamface.png"
+    },
+    {
+     "title": "China’s new export rules may block US access to robotics hardware",
+     "link": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/",
+     "comments": "https://arstechnica.com/gadgets/2026/11/chinas-new-export-rules-may-block-us-access-to-robotics-hardware/#comments",
+     "date": "2026-11-30T22:07:30Z",
+     "description": "US companies like Tesla still depend heavily on China’s robotics supply chain.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Tesla-Optimus-robot-conveyor-belt-1152x648.jpg"
+    },
+    {
+     "title": "Apple launches its first (RED) products in three years",
+     "link": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/",
+     "comments": "https://arstechnica.com/gadgets/2026/11/apple-launches-its-first-red-products-in-three-years/#comments",
+     "date": "2026-11-30T21:27:12Z",
+     "description": "(RED) Apple products return for World AIDS day.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Apple-RED-product-lineup-1152x648.jpg"
+    },
+    {
+     "title": "Amazon takes another shot at productivity software, this time with AI agents",
+     "link": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/",
+     "comments": "https://arstechnica.com/information-technology/2026/11/amazon-takes-another-shot-at-productivity-software-this-time-with-ai-agents/#comments",
+     "date": "2026-11-30T20:13:36Z",
+     "description": "AI agents can make edits, leave comments on documents, spreadsheets, presentations.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/07/AWS-logo-1024x648.jpg"
+    },
+    {
+     "title": "The best Black Friday deals Ars could find, updated for Cyber Monday",
+     "link": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/",
+     "comments": "https://arstechnica.com/shopping/2026/11/the-best-black-friday-deals-ars-could-find/#comments",
+     "date": "2026-11-30T19:45:37Z",
+     "description": "Perhaps some commerce to help all the Turkey Day leftovers go down easier?",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/black_friday_matrix-1152x648-1795796083.jpg"
+    },
+    {
+     "title": "Trump FCC chair shrugs off ABC's court win, vows to keep punishing TV networks",
+     "link": "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/",
+     "comments": "https://arstechnica.com/tech-policy/2026/11/trump-fcc-chair-shrugs-off-abcs-court-win-vows-to-keep-punishing-tv-networks/#comments",
+     "date": "2026-11-30T19:38:05Z",
+     "description": "FCC targeting TV broadcasters \"on dozens of different fronts,\" Brendan Carr says.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/12/brendan-carr-hearing-1152x648-1766003281.jpg"
+    },
+    {
+     "title": "Nvidia pressured to release Trump transcript before Congress grills Jensen Huang",
+     "link": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/",
+     "comments": "https://arstechnica.com/tech-policy/2026/11/nvidia-ceo-faces-congressional-grilling-on-china-spying-megaspeed-trump-ties/#comments",
+     "date": "2026-11-30T18:28:09Z",
+     "description": "Jensen Huang faces lawmakers who suspect he sold out US for Nvidia’s gain.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2299645290-1024x648.jpg"
+    },
+    {
+     "title": "The Star Wars: Starfighter teaser is finally here",
+     "link": "https://arstechnica.com/culture/2026/11/the-star-wars-starfighter-teaser-is-finally-here/",
+     "comments": "https://arstechnica.com/culture/2026/11/the-star-wars-starfighter-teaser-is-finally-here/#comments",
+     "date": "2026-11-30T18:18:28Z",
+     "description": "Gosling plays a cynical rogue with a mysterious past \"on a crash course with destiny.\"",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/starfighter1-1152x648.jpg"
+    },
+    {
+     "title": "Google announces expansion of SMS verification to unlock suspended accounts",
+     "link": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/",
+     "comments": "https://arstechnica.com/google/2026/11/google-announces-expansion-of-sms-verification-to-unlock-suspended-accounts/#comments",
+     "date": "2026-11-30T17:39:34Z",
+     "description": "Someone's account got suspended. Google moved quickly to clear Antigravity's good name.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/05/google-logo-big-g-floating-1152x648.jpg"
+    },
+    {
+     "title": "Anthropic delays AI model training to address safety, \"self improvement\" concerns",
+     "link": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/",
+     "comments": "https://arstechnica.com/ai/2026/11/anthropic-delays-ai-model-training-to-address-safety-self-improvement-concerns/#comments",
+     "date": "2026-11-30T17:22:08Z",
+     "description": "And a new 14-day waiting period is meant to impose a \"speed limit\" on AI \"self-improvement.\"",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305298530-1024x648.jpg"
+    },
+    {
+     "title": "F1 in Qatar: You can tell this track was made for motorbikes",
+     "link": "https://arstechnica.com/cars/2026/11/f1-in-qatar-you-can-tell-this-track-was-made-for-motorbikes/",
+     "comments": "https://arstechnica.com/cars/2026/11/f1-in-qatar-you-can-tell-this-track-was-made-for-motorbikes/#comments",
+     "date": "2026-11-30T16:31:39Z",
+     "description": "George Russell’s yearlong streak of miserable luck continued in Qatar.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2307398283-1152x648.jpg"
+    }
+   ]
+  },
+  {
+   "source": "Wired",
+   "stories": [
+    {
+     "title": "‘Get a Grip!’ David Fincher, Alanis Morissette, and Margaret Atwood Piss Off Their Fans With AI",
+     "link": "https://www.wired.com/story/major-artists-and-creatives-are-pissing-off-fans-with-ai/",
+     "comments": "",
+     "date": "2026-12-01T16:08:37Z",
+     "description": "Admissions from director David Fincher and singer Alanis Morissette that they use the contentious technology are being met with hostility from fans who feel betrayed.",
+     "image": "https://media.wired.com/photos/6b0e162851db91d7e4aa5fdd/master/pass/Losing-Our-Greats-Culture.jpg"
+    },
+    {
+     "title": "YouTube Used AI to Make Your Year-End Recap Extremely Personal",
+     "link": "https://www.wired.com/story/youtube-year-end-recaps-generative-ai/",
+     "comments": "",
+     "date": "2026-12-01T14:00:00Z",
+     "description": "YouTube developers relied heavily on AI to craft narratives out of massive datasets, like uncovering patterns in your viewing history. They also tried to not make it feel creepy.",
+     "image": "https://media.wired.com/photos/6b0e834bd3b8ee10bb22cf39/master/pass/Cover%20-%20YouTube%20Recap.png"
+    },
+    {
+     "title": "If You Only Read One Book About Shitty Men, Make It This",
+     "link": "https://www.wired.com/story/the-big-interview-podcast-jon-ronson/",
+     "comments": "",
+     "date": "2026-12-01T11:30:00Z",
+     "description": "Jon Ronson’s The Castle: Adventures in a World of Unraveling Men isn’t a manosphere book—it’s a glimpse into the inner worlds of men who feel purposeless.",
+     "image": "https://media.wired.com/photos/6b0e1ab523cacc4bf1ca72b8/master/pass/Big-Interview-UV-Jon-Ronson.jpg"
+    },
+    {
+     "title": "Hunter Schafer and Michelle Yeoh Are Sci-Fi’s New Favorite Duo",
+     "link": "https://www.wired.com/story/hunter-schafer-and-michelle-yeoh-blade-runner-2099/",
+     "comments": "",
+     "date": "2026-12-01T11:00:00Z",
+     "description": "In Blade Runner 2099, stars Hunter Schafer and Michelle Yeoh bring new energy to a science fiction classic.",
+     "image": "https://media.wired.com/photos/6b00c5fa35cb0e2956884521/master/pass/Michelle-Hunter-BR2099-4.jpg"
+    },
+    {
+     "title": "The Inside Story of How ‘Blade Runner 2099’ Re-Creates One of Sci-Fi’s Most Iconic Worlds",
+     "link": "https://www.wired.com/story/blade-runner-2099-behind-the-scenes/",
+     "comments": "",
+     "date": "2026-12-01T11:00:00Z",
+     "description": "Ridley Scott and Denis Villeneuve made two movies with very distinct visual styles. Showrunner Silka Luisa wanted Blade Runner 2099 to have a “sunshine noir” look. The secret? No AI.",
+     "image": "https://media.wired.com/photos/6b00a81e4b64152328996629/master/pass/Blade-Runner-BTS-Culture-BLDR_S1_SpinnerRock_UT_240903_ENOCLA_00320-1_V5.jpg"
+    },
+    {
+     "title": "Congress Wants to Know What Jensen Huang Knew, and When",
+     "link": "https://www.wired.com/story/congress-wants-to-know-what-jensen-huang-knew-and-when/",
+     "comments": "",
+     "date": "2026-12-01T10:30:00Z",
+     "description": "At a closed-door deposition on Capitol Hill, House investigators will have their first chance to grill Nvidia’s CEO since a scandal briefly forced him from the company.",
+     "image": "https://media.wired.com/photos/6b0ddc34f39696d0a74eccc8/master/pass/GettyImages-2299098173.jpg"
+    },
+    {
+     "title": "Ikea Flips Out With a New $71 Kulturell Speaker",
+     "link": "https://www.wired.com/story/ikea-flips-out-with-a-new-bendy-kulturell-speaker/",
+     "comments": "",
+     "date": "2026-12-01T09:00:00Z",
+     "description": "The flippable, dimmable (yes, dimmable), 20-watt Kulturell can stand up or lie down and is designed to be stared at.",
+     "image": "https://media.wired.com/photos/6b0e7ffdfbde81b736b2e52c/master/pass/KULTURELL_03.jpg"
+    },
+    {
+     "title": "Uber Eats Promo Codes: $15 Off│December 2026",
+     "link": "https://www.wired.com/story/uber-eats-promo-code/",
+     "comments": "",
+     "date": "2026-12-01T06:00:00Z",
+     "description": "Hunger meets savings. Discover verified Uber Eats promo codes, new user offers, and Uber One discounts to slash your delivery fees and meal costs.",
+     "image": "https://media.wired.com/photos/66ea077283cd4f2fbb17d478/master/pass/WIRED-Coupons-2.jpg"
+    },
+    {
+     "title": "Columbia Promo Codes: 15% Off | December 2026",
+     "link": "https://www.wired.com/story/columbia-promo-code/",
+     "comments": "",
+     "date": "2026-12-01T06:00:00Z",
+     "description": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
+     "image": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png"
+    },
+    {
+     "title": "Norton Coupon Codes: Up to 58% Off",
+     "link": "https://www.wired.com/story/norton-coupon-code/",
+     "comments": "",
+     "date": "2026-12-01T06:00:00Z",
+     "description": "Whether you’re looking to protect your small business or your personal computer, we have the top coupons and deals to help you save at Norton.",
+     "image": "https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg"
+    },
+    {
+     "title": "Valvoline Coupons and Promo Codes for December 2026",
+     "link": "https://www.wired.com/story/valvoline-coupons/",
+     "comments": "",
+     "date": "2026-12-01T06:00:00Z",
+     "description": "We've gathered all the top Valvoline coupons and promo codes for 2026, including deals on full synthetic oil changes and other essential maintenance.",
+     "image": "https://media.wired.com/photos/67b63b93a01a8e23b64ce24a/master/pass/WIRED-Coupons-R2_4.png"
+    },
+    {
+     "title": "Hungryroot Coupon Codes: 30% Off This December 2026",
+     "link": "https://www.wired.com/story/hungryroot-promo-code/",
+     "comments": "",
+     "date": "2026-12-01T06:00:00Z",
+     "description": "Get up to 30% off your first order and free gifts using a Hungryroot promo code today. Discover our best coupons and discounts to let you save on your healthy groceries as a new or returning customer.",
+     "image": "https://media.wired.com/photos/67b63b972c751893c256c1e6/master/pass/WIRED-Coupons-R2_16.png"
+    },
+    {
+     "title": "NZXT Discount Codes: 50% Off in December 2026",
+     "link": "https://www.wired.com/story/nzxt-discount-code/",
+     "comments": "",
+     "date": "2026-12-01T06:00:00Z",
+     "description": "Save 50%, plus up to $250 with NZXT promo codes and discounts.",
+     "image": "https://media.wired.com/photos/67b63b995a505b018b67ed92/master/pass/WIRED-Coupons-R2_10.png"
+    },
+    {
+     "title": "Google Workspace Promo Codes: 14% Off for December 2026",
+     "link": "https://www.wired.com/story/google-workspace-promo-code/",
+     "comments": "",
+     "date": "2026-12-01T06:00:00Z",
+     "description": "Boost your productivity and save with exclusive Google Workspace coupons from WIRED. Get up to 14% off plans for three months, including Starter, Standard, and Plus tiers.",
+     "image": "https://media.wired.com/photos/67b63b967f8fc45af4896200/master/pass/WIRED-Coupons-R2_7.png"
+    },
+    {
+     "title": "Loop Earplugs Discount Codes: 25% Off",
+     "link": "https://www.wired.com/story/loop-earplugs-discount-code/",
+     "comments": "",
+     "date": "2026-12-01T06:00:00Z",
+     "description": "Save on Loop Earplugs, including Quiet 2 and popular gift sets for improved sleep, focus, and comfort.",
+     "image": "https://media.wired.com/photos/67b63b995a505b018b67ed92/master/pass/WIRED-Coupons-R2_10.png"
+    }
+   ]
+  },
+  {
+   "source": "Engadget",
+   "stories": [
+    {
+     "title": "IKEA's latest Bluetooth speaker looks like a question mark without the dot",
+     "link": "https://www.engadget.com/2332198/ikea-kulturell-bluetooth-speaker-looks-like-a-question-mark-without-the-dot/",
+     "comments": "",
+     "date": "2026-12-01T15:53:15Z",
+     "description": "IKEA's 20W Kulturell has a dimmable light and will fit inside Kallax and Billy storage.",
+     "image": "https://www.engadget.com/img/gallery/ikeas-latest-bluetooth-speaker-looks-like-a-question-mark-without-the-dot/l-intro-1796140333.jpg"
+    },
+    {
+     "title": "The underrated iOS setting that lets you exclude apps from Siri and Search",
+     "link": "https://www.engadget.com/2328556/ios-setting-exclude-apps-siri-search/",
+     "comments": "",
+     "date": "2026-12-01T15:45:00Z",
+     "description": "Whether you're dealing with confidential work emails or simply trying to hide holiday gift plans from Siri, here's the setting you need to know about.",
+     "image": "https://www.engadget.com/img/gallery/the-underrated-ios-setting-that-lets-you-exclude-apps-from-siri-and-search/l-intro-1795629129.jpg"
+    },
+    {
+     "title": "Meta's Threads app is going all-in on communities",
+     "link": "https://www.engadget.com/2331771/meta-threads-app-is-going-all-in-on-communities/",
+     "comments": "",
+     "date": "2026-12-01T15:00:00Z",
+     "description": "Now anyone can nominate their weirdly specific niche interest to have its own space on the service.",
+     "image": "https://www.engadget.com/img/gallery/metas-threads-app-is-going-all-in-on-communities/l-intro-1796084410.jpg"
+    },
+    {
+     "title": "Your old laptop LCD screen could be used as a Raspberry Pi display",
+     "link": "https://www.engadget.com/2328475/use-old-laptop-lcd-screen-raspberry-pi-display/",
+     "comments": "",
+     "date": "2026-12-01T14:45:00Z",
+     "description": "Have an old laptop gathering dust? Before you recycle it, learn how to safely extract the LCD screen and turn it into a display for your Raspberry Pi.",
+     "image": "https://www.engadget.com/img/gallery/your-old-laptop-lcd-screen-could-be-used-as-a-raspberry-pi-display/l-intro-1795623969.jpg"
+    },
+    {
+     "title": "Jensen Huang tells US lawmakers he didn't share sensitive information with Alice Huang",
+     "link": "https://www.engadget.com/2332041/nvidia-jensen-huang-tells-us-lawmakers-he-didnt-share-sensitive-information-with-alice-huang/",
+     "comments": "",
+     "date": "2026-12-01T14:42:08Z",
+     "description": "NVIDIA CEO Jensen Huang arrived Tuesday on Capitol Hill to testify before two House Committees.",
+     "image": "https://www.engadget.com/img/gallery/jensen-huang-tells-us-lawmakers-he-didnt-share-sensitive-information-with-alice-huang/l-intro-1796136033.jpg"
+    },
+    {
+     "title": "What the different 5G icons mean on your iPhone",
+     "link": "https://www.engadget.com/2328391/what-different-5g-icons-mean-iphone/",
+     "comments": "",
+     "date": "2026-12-01T14:15:00Z",
+     "description": "The letters after the little \"5G\" in your status bar mostly boil down to carrier and frequency. And there are some that mean you're not on 5G at all.",
+     "image": "https://www.engadget.com/img/gallery/what-the-different-5g-icons-mean-on-your-iphone/l-intro-1795625905.jpg"
+    },
+    {
+     "title": "Boox Note Air6 C review: Good, but it could be better in every way",
+     "link": "https://www.engadget.com/2331982/boox-note-air6-c-review/",
+     "comments": "",
+     "date": "2026-12-01T14:00:00Z",
+     "description": "Boox's newest e-paper slate is feature packed, but lacks joined-up thinking.",
+     "image": "https://www.engadget.com/img/gallery/boox-note-air6-c-review-good-but-it-could-be-better-in-every-way/l-intro-1796132866.jpg"
+    },
+    {
+     "title": "This government rule is the reason several foreign-made EVs are banned in the US",
+     "link": "https://www.engadget.com/2328378/foreign-made-ev-ban-in-united-states-connect-car-rule/",
+     "comments": "",
+     "date": "2026-12-01T13:45:00Z",
+     "description": "Affected automakers can request authorization, but Volvo offshoot Polestar was not granted this and will no longer sell cars in America next year.",
+     "image": "https://www.engadget.com/img/gallery/this-government-rule-is-the-reason-several-foreign-made-evs-are-banned-in-the-us/l-intro-1795627613.jpg"
+    },
+    {
+     "title": "Eight Sleep is replacing older smart bed hubs following a 'mass bricking' incident",
+     "link": "https://www.engadget.com/2331973/eight-sleep-is-replacing-older-smart-bed-hubs-following-a-mass-bricking-incident/",
+     "comments": "",
+     "date": "2026-12-01T13:36:48Z",
+     "description": "Eight Sleep is replacing some of its Pod smart mattress covers that have stopped functioning and bricked.",
+     "image": "https://www.engadget.com/img/gallery/eight-sleep-is-replacing-older-smart-bed-hubs-following-a-mass-bricking-incident/l-intro-1796132142.jpg"
+    },
+    {
+     "title": "5 iOS accessibility features everyone should know about",
+     "link": "https://www.engadget.com/2331283/ios-accessibility-features-everyone-should-know/",
+     "comments": "",
+     "date": "2026-12-01T13:15:00Z",
+     "description": "Apple's accessibility features help in all kinds of scenarios, from travel to a noisy restaurant to an important meeting.",
+     "image": "https://www.engadget.com/img/gallery/5-ios-accessibility-features-everyone-should-know-about/l-intro-1796062269.jpg"
+    },
+    {
+     "title": "Insta360's Toast is a tiny, cute color e-ink photo frame",
+     "link": "https://www.engadget.com/2327703/insta360-toast-color-e-ink-photo-frame/",
+     "comments": "",
+     "date": "2026-12-01T13:00:00Z",
+     "description": "After dabbling with e-ink, Insta360 is launching a tiny photo frame.",
+     "image": "https://www.engadget.com/img/gallery/insta360s-toast-is-a-tiny-cute-color-e-ink-photo-frame/l-intro-1795598653.jpg"
+    },
+    {
+     "title": "NVIDIA's 'Kyber Galaxy' GPUs are designed for Elon Musk's orbiting AI data centers",
+     "link": "https://www.engadget.com/2331927/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/",
+     "comments": "",
+     "date": "2026-12-01T11:34:32Z",
+     "description": "Experts have doubts about Elon Musk's orbital AI data centers, but that hasn't stopped NVIDIA building gear for space-based operations.",
+     "image": "https://www.engadget.com/img/gallery/nvidias-kyber-galaxy-gpus-are-designed-for-elon-musks-orbiting-ai-data-centers/l-intro-1796124724.jpg"
+    },
+    {
+     "title": "Apple claims in court filing that OpenAI stole 481 trade secrets",
+     "link": "https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/",
+     "comments": "",
+     "date": "2026-12-01T10:37:21Z",
+     "description": "Apple and OpenAI's courtroom smackdown gets testier as Apple lays out specific accusations.",
+     "image": "https://www.engadget.com/img/gallery/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/l-intro-1796121227.jpg"
+    },
+    {
+     "title": "Oxford's shortlist for word of the year is as bleak as you'd expect",
+     "link": "https://www.engadget.com/2331893/oxfords-shortlist-for-word-of-the-year-is-as-bleak-as-youd-expect/",
+     "comments": "",
+     "date": "2026-12-01T09:35:07Z",
+     "description": "Slopaganda, believe it or not, isn't a new word.",
+     "image": "https://www.engadget.com/img/gallery/oxfords-shortlist-for-word-of-the-year-is-as-bleak-as-youd-expect/l-intro-1796117593.jpg"
+    },
+    {
+     "title": "You could add hours to your MacBook's battery life with a browser switch",
+     "link": "https://www.engadget.com/2328320/add-hours-macbook-battery-life-safari-switch/",
+     "comments": "",
+     "date": "2026-12-01T01:30:00Z",
+     "description": "Apple has claimed Safari is kinder to your battery than Chrome for years now.",
+     "image": "https://www.engadget.com/img/gallery/you-can-add-hours-to-your-macbooks-battery-life-with-a-browser-switch/l-intro-1795627825.jpg"
+    }
+   ]
+  }
+ ],
+ "failed_feeds": []
+}
