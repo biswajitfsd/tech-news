@@ -3,7 +3,13 @@
 on:
   schedule:
     - cron: "30 0 * * *"   # every day at 00:30 UTC (06:00 IST)
+    - cron: "30 12 * * *"  # backup at 12:30 UTC: runs only if today's edition is missing
   workflow_dispatch:        # allow manual runs from the Actions tab / gh CLI
+    inputs:
+      only_if_missing:
+        description: "Skip if today's edition already exists (acts like the backup run)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write   # commit the digest
@@ -15,7 +21,32 @@ concurrency:
   cancel-in-progress: false
 
 jobs:
+  # Decides whether to run. The main schedule and normal manual runs always run;
+  # the backup schedule (or only_if_missing) skips when today's digest exists.
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    outputs:
+      run: ${{ steps.check.outputs.run }}
+    steps:
+      - uses: actions/checkout@v5
+
+      - name: Check for today's edition
+        id: check
+        env:
+          BACKUP: ${{ github.event.schedule == '30 12 * * *' || inputs.only_if_missing == true }}
+        run: |
+          today="news/$(date -u +%F).json"
+          if [ "$BACKUP" = "true" ] && [ -f "$today" ]; then
+            echo "$today already exists; backup run not needed."
+            echo "run=false" >> "$GITHUB_OUTPUT"
+          else
+            echo "run=true" >> "$GITHUB_OUTPUT"
+          fi
+
   digest:
+    needs: gate
+    if: needs.gate.outputs.run == 'true'
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
