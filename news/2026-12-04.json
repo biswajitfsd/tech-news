@@ -1,13 +1,29 @@
 {
  "date": "2026-12-04",
- "generated": "2026-12-04T01:16:17Z",
- "window_start": "2026-12-03T01:16:17Z",
+ "generated": "2026-12-04T03:34:13Z",
+ "window_start": "2026-12-03T03:34:13Z",
  "sections": [
   {
    "source": "Hacker News",
    "stories": [
     {
-     "title": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
+     "title": "Qwen4-35B-A3B",
+     "link": "https://huggingface.co/Qwen/Qwen4-35B-A3B",
+     "comments": "https://news.ycombinator.com/item?id=50755448",
+     "date": "2026-12-04T02:12:12Z",
+     "description": "Image-Text-to-Text model with 57B parameters. Download, explore files and run it on Hugging Face.",
+     "image": "https://cdn-thumbnails.huggingface.co/social-thumbnails/models/Qwen/Qwen4-35B-A3B.png"
+    },
+    {
+     "title": "Certificate Transparency Search: All CT Logs, Free JSON API",
+     "link": "https://ctlogs.dev/",
+     "comments": "https://news.ycombinator.com/item?id=50754944",
+     "date": "2026-12-04T01:05:36Z",
+     "description": "Search billions of TLS certificates from every public Certificate Transparency log — by domain, organization, serial or SHA-256. Free JSON API.",
+     "image": ""
+    },
+    {
+     "title": "I quit big tech to build with AI",
      "link": "https://drawsolve.com/blog/building-with-ai",
      "comments": "https://news.ycombinator.com/item?id=50754860",
      "date": "2026-12-04T00:55:48Z",
@@ -31,6 +47,14 @@
      "image": "https://claude.com/resources/articles/introducing-personal-finance-in-claude/opengraph-image/og"
     },
     {
+     "title": "Jensen Huang’s defiant approach during appearance before Senate committee",
+     "link": "https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031",
+     "comments": "https://news.ycombinator.com/item?id=50753804",
+     "date": "2026-12-03T23:09:47Z",
+     "description": "",
+     "image": ""
+    },
+    {
      "title": "How I Stopped Dreading 9000-Line PRs and Remain the Engineer",
      "link": "https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer",
      "comments": "https://news.ycombinator.com/item?id=50752914",
@@ -52,7 +76,7 @@
      "comments": "https://news.ycombinator.com/item?id=50752625",
      "date": "2026-12-03T21:20:34Z",
      "description": "Honeypots that hack the hacking agent back. Contribute to NebuSec/ArtexPot development by creating an account on GitHub.",
-     "image": "https://opengraph.githubassets.com/af1fe8cb3db938117d27c768954a1aad96040e3a4279e3f831aa74bd76bfcea4/NebuSec/ArtexPot"
+     "image": "https://opengraph.githubassets.com/8593c83f7ebc803dd47c7e0cfda7675d2e808f50059dba1806d3445bb8db247e/NebuSec/ArtexPot"
     },
     {
      "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
@@ -101,30 +125,6 @@
      "date": "2026-12-03T17:32:51Z",
      "description": "We're proud to announce Prelude 9B, the first official model from the OpenEuroLLM consortium.",
      "image": "https://openeurollm.eu/opengraph-image.jpg"
-    },
-    {
-     "title": "Rex is now available to everyone",
-     "link": "https://www.superlogical.com/updates/rex-available-to-everyone",
-     "comments": "https://news.ycombinator.com/item?id=50749139",
-     "date": "2026-12-03T17:20:53Z",
-     "description": "We're opening Rex up to everyone and removing the waitlist. No invite or account needed.",
-     "image": "https://www.superlogical.com/updates/rex-available-to-everyone/og.webp"
-    },
-    {
-     "title": "Laravel for COBOL",
-     "link": "https://github.com/pihedy/laravel-cobol",
-     "comments": "https://news.ycombinator.com/item?id=50748433",
-     "date": "2026-12-03T16:37:44Z",
-     "description": "Contribute to pihedy/laravel-cobol development by creating an account on GitHub.",
-     "image": "https://opengraph.githubassets.com/b719991be7cff382218559fc496fa80b119bd32aff762e3dce0b2dcfa878e1c3/pihedy/laravel-cobol"
-    },
-    {
-     "title": "How Far Behind Are Open-Weight Models?",
-     "link": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
-     "comments": "https://news.ycombinator.com/item?id=50748168",
-     "date": "2026-12-03T16:22:57Z",
-     "description": "A comparison of open-weight and proprietary LLMs from 2024 to 2026, measuring in days how long it took open-weight models to reach earlier frontier scores.",
-     "image": "https://sebastianraschka.com/images/blog/2026/how-far-behind-are-open-weight-models/open-weight-model-lag.webp"
     }
    ]
   },
@@ -188,7 +188,7 @@
      "image": "https://techcrunch.com/wp-content/uploads/2026/12/ssn-card-2207996242.jpg?resize=1200,819"
     },
     {
-     "title": "Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’",
+     "title": "Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’",
      "link": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
      "comments": "",
      "date": "2026-12-03T21:58:21Z",
@@ -200,7 +200,7 @@
      "link": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
      "comments": "",
      "date": "2026-12-03T21:43:28Z",
-     "description": "Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
+     "description": "Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
      "image": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004"
     },
     {
@@ -499,20 +499,20 @@
      "image": "https://media.wired.com/photos/6b10dbbdfd99d71bc58f7e1f/master/pass/science_earth_temperature_threshold.jpg"
     },
     {
-     "title": "Motorola Signature 27 Review: Daring and Decadent",
-     "link": "https://www.wired.com/review/motorola-signature-27/",
-     "comments": "",
-     "date": "2026-12-03T14:00:00Z",
-     "description": "Motorola’s first top-spec candybar flagship in years is impressive but expensive.",
-     "image": "https://media.wired.com/photos/6b10dc01b13083be21219660/master/pass/Review--Motorola-Signature-27.jpg"
-    },
-    {
      "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
      "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
      "comments": "",
      "date": "2026-12-03T14:00:00Z",
      "description": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
      "image": "https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/master/pass/IMG_1924.JPG"
+    },
+    {
+     "title": "Motorola Signature 27 Review: Daring and Decadent",
+     "link": "https://www.wired.com/review/motorola-signature-27/",
+     "comments": "",
+     "date": "2026-12-03T14:00:00Z",
+     "description": "Motorola’s first top-spec candybar flagship in years is impressive but expensive.",
+     "image": "https://media.wired.com/photos/6b10dc01b13083be21219660/master/pass/Review--Motorola-Signature-27.jpg"
     },
     {
      "title": "Farts Are Taking Over the Internet",

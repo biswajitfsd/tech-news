@@ -1,15 +1,20 @@
 # Tech News — 2026-12-04
 
-Stories published between 2026-12-03 01:16 and 2026-12-04 01:16 UTC.
+Stories published between 2026-12-03 03:34 and 2026-12-04 03:34 UTC.
 
 ## Hacker News
 
-- [I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong](https://drawsolve.com/blog/building-with-ai) — 00:55 UTC
+- [Qwen4-35B-A3B](https://huggingface.co/Qwen/Qwen4-35B-A3B) — 02:12 UTC
+  Image-Text-to-Text model with 57B parameters. Download, explore files and run it on Hugging Face.
+- [Certificate Transparency Search: All CT Logs, Free JSON API](https://ctlogs.dev/) — 01:05 UTC
+  Search billions of TLS certificates from every public Certificate Transparency log — by domain, organization, serial or SHA-256. Free JSON API.
+- [I quit big tech to build with AI](https://drawsolve.com/blog/building-with-ai) — 00:55 UTC
   I Quit My Big Tech Job to Build with AI. Here's What I Learned.
 - [The post-quantum right answers for December 2026](https://www.latacora.com/blog/post-quantum-right-answers-december-2026/) — 00:33 UTC
   In 2024, we recommended turning on post-quantum key exchange as soon as your stack supported it. If you checked back then, check again. The NSA advisory has everyone talking about post-quantum cryptography again. The…
 - [Personal Finance in Claude](https://claude.com/resources/articles/introducing-personal-finance-in-claude) — 00:23 UTC
   Ask Claude about your money and get straight answers from the accounts you connect.
+- [Jensen Huang’s defiant approach during appearance before Senate committee](https://www.politico.com/news/2026/12/03/jensen-huang-senate-testimony-01192031) — 23:09 UTC
 - [How I Stopped Dreading 9000-Line PRs and Remain the Engineer](https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer) — 21:45 UTC
   The agent reads the diff. I make the calls.
 - [macOS 27.3: New "Accessibility" Permission Warning](https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/) — 21:41 UTC
@@ -28,12 +33,6 @@ Stories published between 2026-12-03 01:16 and 2026-12-04 01:16 UTC.
   Tailscale 1.106 adds post-quantum key exchange to protect against “harvest now, decrypt later” attacks.
 - [Prelude 9B open European model](https://openeurollm.eu/blog/prelude-announcement) — 17:32 UTC
   We're proud to announce Prelude 9B, the first official model from the OpenEuroLLM consortium.
-- [Rex is now available to everyone](https://www.superlogical.com/updates/rex-available-to-everyone) — 17:20 UTC
-  We're opening Rex up to everyone and removing the waitlist. No invite or account needed.
-- [Laravel for COBOL](https://github.com/pihedy/laravel-cobol) — 16:37 UTC
-  Contribute to pihedy/laravel-cobol development by creating an account on GitHub.
-- [How Far Behind Are Open-Weight Models?](https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html) — 16:22 UTC
-  A comparison of open-weight and proprietary LLMs from 2024 to 2026, measuring in days how long it took open-weight models to reach earlier frontier scores.
 
 ## TechCrunch
 
@@ -51,10 +50,10 @@ Stories published between 2026-12-03 01:16 and 2026-12-04 01:16 UTC.
   Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.
 - [US banks are sharing Social Security numbers with advertising giants Reddit and X](https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/) — 22:10 UTC
   One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.
-- [Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’](https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/) — 21:58 UTC
+- [Tesla and SpaceX aren’t merging yet: ‘We cannot guarantee that we will’](https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/) — 21:58 UTC
   Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robin Denholm said.
 - [Cognition reaches $78B valuation just 3 months after hitting $48B](https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/) — 21:43 UTC
-  Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.
+  Every few months in 2026, Cognition has raised a mega-round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.
 - [The most important indicator in AI hasn’t turned red yet](https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/) — 19:59 UTC
   Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.
 - [Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling](https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/) — 19:52 UTC
@@ -134,10 +133,10 @@ Stories published between 2026-12-03 01:16 and 2026-12-04 01:16 UTC.
   Don’t panic. But if you work in tech, you’ll need to accelerate the transition to post-quantum—or rather, “post-AI”—encryption.
 - [The World Just Had Its Hottest Month on Record. That’s Not Even the Bad News](https://www.wired.com/story/november-2026-hottest-month-on-record-yikes/) — 17:43 UTC
   You just lived through the first month 2 degrees Celsius warmer than preindustrial times. But what’s more concerning is the extreme warming of the past few years.
-- [Motorola Signature 27 Review: Daring and Decadent](https://www.wired.com/review/motorola-signature-27/) — 14:00 UTC
-  Motorola’s first top-spec candybar flagship in years is impressive but expensive.
 - [That Dystopian AI Breakup Service Is Actually a Marketing Stunt](https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/) — 14:00 UTC
   Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.
+- [Motorola Signature 27 Review: Daring and Decadent](https://www.wired.com/review/motorola-signature-27/) — 14:00 UTC
+  Motorola’s first top-spec candybar flagship in years is impressive but expensive.
 - [Farts Are Taking Over the Internet](https://www.wired.com/story/farts-are-taking-over-the-internet/) — 14:00 UTC
   Data from adult website Clips4Sale shows fart fetish content has been soaring in popularity—and censorship is partly to blame.
 - [Helix Mattress Cyber Monday Sale (2026): Save on Midnight Luxe](https://www.wired.com/story/helix-cyber-monday-sale-12-3-2026/) — 12:30 UTC
