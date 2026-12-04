@@ -1,0 +1,710 @@
+{
+ "date": "2026-12-04",
+ "generated": "2026-12-04T01:16:17Z",
+ "window_start": "2026-12-03T01:16:17Z",
+ "sections": [
+  {
+   "source": "Hacker News",
+   "stories": [
+    {
+     "title": "I Quit Big Tech to Build with AI – Both the Doomers and Hype Crowd Are Wrong",
+     "link": "https://drawsolve.com/blog/building-with-ai",
+     "comments": "https://news.ycombinator.com/item?id=50754860",
+     "date": "2026-12-04T00:55:48Z",
+     "description": "I Quit My Big Tech Job to Build with AI. Here's What I Learned.",
+     "image": "https://drawsolve.com/static/platform/blog-building-with-ai-cover.png"
+    },
+    {
+     "title": "The post-quantum right answers for December 2026",
+     "link": "https://www.latacora.com/blog/post-quantum-right-answers-december-2026/",
+     "comments": "https://news.ycombinator.com/item?id=50754649",
+     "date": "2026-12-04T00:33:40Z",
+     "description": "In 2024, we recommended turning on post-quantum key exchange as soon as your stack supported it. If you checked back then, check again. The NSA advisory has everyone talking about post-quantum cryptography again. The…",
+     "image": ""
+    },
+    {
+     "title": "Personal Finance in Claude",
+     "link": "https://claude.com/resources/articles/introducing-personal-finance-in-claude",
+     "comments": "https://news.ycombinator.com/item?id=50754549",
+     "date": "2026-12-04T00:23:05Z",
+     "description": "Ask Claude about your money and get straight answers from the accounts you connect.",
+     "image": "https://claude.com/resources/articles/introducing-personal-finance-in-claude/opengraph-image/og"
+    },
+    {
+     "title": "How I Stopped Dreading 9000-Line PRs and Remain the Engineer",
+     "link": "https://technology.doximity.com/articles/how-i-stopped-dreading-9000-line-prs-and-remain-the-engineer",
+     "comments": "https://news.ycombinator.com/item?id=50752914",
+     "date": "2026-12-03T21:45:42Z",
+     "description": "The agent reads the diff. I make the calls.",
+     "image": "https://res.cloudinary.com/dhttas9u5/image/upload/c_fill,dpr_2,fl_progressive,h_800,q_auto,w_1600/2026-12-03-how-i-stopped-dreading-9000-line-prs_t3c8wt.jpg?_a=BACMTiAE"
+    },
+    {
+     "title": "macOS 27.3: New \"Accessibility\" Permission Warning",
+     "link": "https://wojciechkulik.pl/blog/macos-27-3-new-accessibility-permission-warning-is-beyond-ridiculous/",
+     "comments": "https://news.ycombinator.com/item?id=50752861",
+     "date": "2026-12-03T21:41:18Z",
+     "description": "macOS 27.3 introduces a new flow for granting what was formerly known as Accessibility permission.",
+     "image": "https://wojciechkulik.pl/images/covers/accessibility-permission.jpeg"
+    },
+    {
+     "title": "Honeypots that hack the hacking agent back",
+     "link": "https://github.com/NebuSec/ArtexPot",
+     "comments": "https://news.ycombinator.com/item?id=50752625",
+     "date": "2026-12-03T21:20:34Z",
+     "description": "Honeypots that hack the hacking agent back. Contribute to NebuSec/ArtexPot development by creating an account on GitHub.",
+     "image": "https://opengraph.githubassets.com/af1fe8cb3db938117d27c768954a1aad96040e3a4279e3f831aa74bd76bfcea4/NebuSec/ArtexPot"
+    },
+    {
+     "title": "Unmodified 748B DeepSeek-v4.1-Flash on one RTX 4090",
+     "link": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090",
+     "comments": "https://news.ycombinator.com/item?id=50751970",
+     "date": "2026-12-03T20:30:54Z",
+     "description": "The full 748-billion-parameter model at its release precision, served by the Axel Engine on one machine with a single 24 GB RTX 4090 and one CPU socket. We filmed the run and published the receipt.",
+     "image": "https://axel-labs.com/research/deepseek-v4-1-flash-on-one-rtx-4090/share.jpg?v=3"
+    },
+    {
+     "title": "How to hard-fork to save most funds in a quantum emergency (2024)",
+     "link": "https://ethresear.ch/t/how-to-hard-fork-to-save-most-users-funds-in-a-quantum-emergency/18901",
+     "comments": "https://news.ycombinator.com/item?id=50751763",
+     "date": "2026-12-03T20:15:19Z",
+     "description": "Suppose that it is announced tomorrow that quantum computers are available, and bad actors already have access to them and are able to use them to steal users’ funds. Preventing such a scenario is the goal of…",
+     "image": "https://ethresear.ch/uploads/default/original/2X/6/6097a53a28665397488e4a3ae79aa3c6384d6cc3.png"
+    },
+    {
+     "title": "NixOS 26.11",
+     "link": "https://nixos.org/blog/announcements/2026/nixos-2611/",
+     "comments": "https://news.ycombinator.com/item?id=50751083",
+     "date": "2026-12-03T19:24:34Z",
+     "description": "Nix is a tool that takes a unique approach to package management and system configuration. Learn how to make reproducible, declarative and reliable systems.",
+     "image": "https://nixos.org/blog/announcements/2026/nixos-2611/index.webp"
+    },
+    {
+     "title": "Flux 3.1 Image",
+     "link": "https://bfl.ai/blog/flux-3-1",
+     "comments": "https://news.ycombinator.com/item?id=50750293",
+     "date": "2026-12-03T18:30:20Z",
+     "description": "FLUX 3.1 Image is the fastest frontier image model in the world.",
+     "image": "https://bfl.ai/blog/flux-3-1/hero-collage.webp"
+    },
+    {
+     "title": "Post-quantum key exchange in Tailscale v1.106",
+     "link": "https://tailscale.com/blog/pqc-key-exchange",
+     "comments": "https://news.ycombinator.com/item?id=50750276",
+     "date": "2026-12-03T18:29:02Z",
+     "description": "Tailscale 1.106 adds post-quantum key exchange to protect against “harvest now, decrypt later” attacks.",
+     "image": "https://tailscale.com/api/og-image?id=4f245bf4-557c-4ebe-8571-b3d8be246abe"
+    },
+    {
+     "title": "Prelude 9B open European model",
+     "link": "https://openeurollm.eu/blog/prelude-announcement",
+     "comments": "https://news.ycombinator.com/item?id=50749376",
+     "date": "2026-12-03T17:32:51Z",
+     "description": "We're proud to announce Prelude 9B, the first official model from the OpenEuroLLM consortium.",
+     "image": "https://openeurollm.eu/opengraph-image.jpg"
+    },
+    {
+     "title": "Rex is now available to everyone",
+     "link": "https://www.superlogical.com/updates/rex-available-to-everyone",
+     "comments": "https://news.ycombinator.com/item?id=50749139",
+     "date": "2026-12-03T17:20:53Z",
+     "description": "We're opening Rex up to everyone and removing the waitlist. No invite or account needed.",
+     "image": "https://www.superlogical.com/updates/rex-available-to-everyone/og.webp"
+    },
+    {
+     "title": "Laravel for COBOL",
+     "link": "https://github.com/pihedy/laravel-cobol",
+     "comments": "https://news.ycombinator.com/item?id=50748433",
+     "date": "2026-12-03T16:37:44Z",
+     "description": "Contribute to pihedy/laravel-cobol development by creating an account on GitHub.",
+     "image": "https://opengraph.githubassets.com/b719991be7cff382218559fc496fa80b119bd32aff762e3dce0b2dcfa878e1c3/pihedy/laravel-cobol"
+    },
+    {
+     "title": "How Far Behind Are Open-Weight Models?",
+     "link": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+     "comments": "https://news.ycombinator.com/item?id=50748168",
+     "date": "2026-12-03T16:22:57Z",
+     "description": "A comparison of open-weight and proprietary LLMs from 2024 to 2026, measuring in days how long it took open-weight models to reach earlier frontier scores.",
+     "image": "https://sebastianraschka.com/images/blog/2026/how-far-behind-are-open-weight-models/open-weight-model-lag.webp"
+    }
+   ]
+  },
+  {
+   "source": "TechCrunch",
+   "stories": [
+    {
+     "title": "T. Rowe Price raises $880M for late-stage startups",
+     "link": "https://techcrunch.com/2026/12/03/t-rowe-price-raises-880m-for-late-stage-startups/",
+     "comments": "",
+     "date": "2026-12-04T00:38:56Z",
+     "description": "T. Rowe Price, the 89-year-old firm best known for mutual funds, just raised about $880 million to buy into big startups like Anthropic and Databricks before they go public.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Cash.jpg?resize=1200,923"
+    },
+    {
+     "title": "Nvidia CEO Jensen Huang’s credibility takes a beating in the Senate",
+     "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/",
+     "comments": "",
+     "date": "2026-12-04T00:35:52Z",
+     "description": "Senators from both parties challenged Nvidia CEO Jensen Huang’s credibility, pressing him on chip smuggling to China, his relationship with Trump, and his affair with a former Megaspeed executive.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2308080376.jpg?w=1024"
+    },
+    {
+     "title": "Jensen Huang lied to Congress and should be prosecuted, Warren says",
+     "link": "https://techcrunch.com/2026/12/03/jensen-huang-lied-to-congress-and-should-be-prosecuted-warren-says/",
+     "comments": "",
+     "date": "2026-12-04T00:14:12Z",
+     "description": "The Senate Banking Committee's top Democrat said she would talk with colleagues about referring Huang to the Justice Department for possible criminal prosecution.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Elizabeth-Warren-Nvidia-hearings.png?resize=1200,731"
+    },
+    {
+     "title": "Inference startup Baseten raises $3B at $30B valuation",
+     "link": "https://techcrunch.com/2026/12/03/inference-startup-baseten-raises-3b-at-30b-valuation/",
+     "comments": "",
+     "date": "2026-12-03T23:49:46Z",
+     "description": "This latest raise comes just six months after its last mega raise and represents more than double a bump in valuation.",
+     "image": "https://techcrunch.com/wp-content/uploads/2022/05/GettyImages-183583746.jpg?resize=1200,900"
+    },
+    {
+     "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+     "link": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+     "comments": "",
+     "date": "2026-12-03T22:46:02Z",
+     "description": "President Trump signaled that he supported a \"strong, tough, and concise\" probe into Nvidia, whose embattled CEO, Jensen Huang, has been a key Trump ally throughout his administration.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297774940.jpg?resize=1200,832"
+    },
+    {
+     "title": "Vibe-coding startups look to advertising for growth, but spam risks loom",
+     "link": "https://techcrunch.com/2026/12/03/vibe-coding-startups-look-to-advertising-for-growth-but-spam-risks-loom/",
+     "comments": "",
+     "date": "2026-12-03T22:22:38Z",
+     "description": "Google-backed Emergent and Silicon Valley startup Replit are integrating Google Ads into their AI coding platforms to help users attract customers.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/SPAM.jpg?resize=1200,800"
+    },
+    {
+     "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+     "link": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+     "comments": "",
+     "date": "2026-12-03T22:10:01Z",
+     "description": "One bank removed the offending data-collecting code after researchers found that it shared the Social Security number and personal information of bank account applicants with tech and advertising companies.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/ssn-card-2207996242.jpg?resize=1200,819"
+    },
+    {
+     "title": "Tesla and SpaceX aren’t merging yet. ‘We cannot guarantee that we will.’",
+     "link": "https://techcrunch.com/2026/12/03/tesla-and-spacex-arent-merging-yet-we-cannot-guarantee-that-we-will/",
+     "comments": "",
+     "date": "2026-12-03T21:58:21Z",
+     "description": "Tesla and SpaceX aren't close to reaching a deal to merge, Tesla board chair Robin Denholm said.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/elon-musk-tesla-shareholder-meeting-2026.jpg?resize=1200,628"
+    },
+    {
+     "title": "Cognition reaches $78B valuation just 3 months after hitting $48B",
+     "link": "https://techcrunch.com/2026/12/03/cognition-reaches-78b-valuation-just-3-months-after-hitting-48b/",
+     "comments": "",
+     "date": "2026-12-03T21:43:28Z",
+     "description": "Every few months in 2026, Cognition has raised a mega round at a giant leap in valuation. The company says its annualized revenue run rate is now pacing at $1.4 billion.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/05/Scott-wu-headshot-e1780070238342.png?resize=1200,1004"
+    },
+    {
+     "title": "The most important indicator in AI hasn’t turned red yet",
+     "link": "https://techcrunch.com/2026/12/03/the-most-important-indicator-in-ai-hasnt-turned-red-yet/",
+     "comments": "",
+     "date": "2026-12-03T19:59:55Z",
+     "description": "Closely watched GPU rental prices are holding steady as the compute market assesses the state of Nvidia.",
+     "image": "https://techcrunch.com/wp-content/uploads/2025/01/Screenshot-2025-01-06-at-10.13.37PM.png?resize=1200,588"
+    },
+    {
+     "title": "Nvidia CEO Jensen Huang blamed supply chain ‘leakages’ for chip smuggling",
+     "link": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huang-blamed-supply-chain-leakages-for-chip-smuggling/",
+     "comments": "",
+     "date": "2026-12-03T19:52:11Z",
+     "description": "Nvidia CEO Jensen Huang testified in a Senate hearing Thursday that it couldn't reliably track its chips if its customers sold them.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang.png?resize=1200,756"
+    },
+    {
+     "title": "YouTube TV’s base plan price is increasing by $7",
+     "link": "https://techcrunch.com/2026/12/03/youtube-tvs-base-plan-price-is-increasing-by-7/",
+     "comments": "",
+     "date": "2026-12-03T19:10:41Z",
+     "description": "The Google-owned company last raised YouTube TV’s monthly price two years ago, when the cost went from $72.99 to $82.99.",
+     "image": "https://techcrunch.com/wp-content/uploads/2021/12/GettyImages-1184040131.jpg?w=1024"
+    },
+    {
+     "title": "Tesla is revamping service centers for the Cybercab, and existing customers might feel the pain",
+     "link": "https://techcrunch.com/2026/12/03/tesla-is-revamping-service-centers-for-the-cybercab-and-existing-customers-might-feel-the-pain/",
+     "comments": "",
+     "date": "2026-12-03T19:02:41Z",
+     "description": "Tesla is betting that the Cybercab will drive future growth, but that might come at the expense of existing customers.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/10/tesla-cybercab-getty.jpg?resize=1200,834"
+    },
+    {
+     "title": "Google’s newest app is a collaborative game builder, Pillowfort",
+     "link": "https://techcrunch.com/2026/12/03/googles-newest-app-is-a-collaborative-game-builder-pillowfort/",
+     "comments": "",
+     "date": "2026-12-03T18:00:00Z",
+     "description": "Pillowfort will be available to users aged 18 and above at launch.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/06/google-logo.jpg?resize=1200,800"
+    },
+    {
+     "title": "Sorry, folks, you might not be your Spotify Wrapped Audio Twin’s twin",
+     "link": "https://techcrunch.com/2026/12/03/sorry-folks-you-might-not-be-your-spotify-wrapped-audio-twins-twin/",
+     "comments": "",
+     "date": "2026-12-03T17:40:44Z",
+     "description": "This might come as a heartbreak to anyone who thought their long-lost musical soulmate was out there looking for them, too. Turns out, they might be looking for someone else.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2166753274.jpg?resize=1200,800"
+    }
+   ]
+  },
+  {
+   "source": "The Verge",
+   "stories": [
+    {
+     "title": "Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks",
+     "link": "https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence",
+     "comments": "",
+     "date": "2026-12-04T00:06:25Z",
+     "description": "At Tesla's annual meeting in Austin on Thursday, shareholders spent 90 minutes fawning over Elon Musk's sci-fi roadmap - robotaxis, humanoid armies, and an \"abundant\" future - while dutifully ignoring the $3.7 trillion…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK022_ELON_MUSK_CVIRGINIA4_I.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "Silicon Valley, is this your king?",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1050049/jensen-huang-disastrous-performance-congress",
+     "comments": "",
+     "date": "2026-12-03T23:15:00Z",
+     "description": "You know, I was told by a lot of AI-boosters that Jensen Huang was an indispensable genius, that Nvidia - no, the entire AI industry - couldn't possibly do without him, that he was ferociously competent and had…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194812.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "Rumors of the encryption AI apocalypse keep coming",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1049852/encryption-ai-cracked-rumors",
+     "comments": "",
+     "date": "2026-12-03T22:59:14Z",
+     "description": "The warnings have become dire. \"Do not ignore this. Do not underestimate it,\" Cloudflare CEO Matthew Prince wrote on X. \"hearing … it's probably over for [Bitcoin],\" read a popular X post. More advanced encryption…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK453_Privacy_D_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "9 big moments from Jensen Huang’s hearing",
+     "link": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+     "comments": "",
+     "date": "2026-12-03T21:47:18Z",
+     "description": "Nvidia CEO Jensen Huang just spent around three hours before the Senate Banking Committee, where lawmakers grilled him on national security concerns and AI chip smuggling to China. They also questioned him about his…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "Congress to Jensen: Seriously?",
+     "link": "https://www.theverge.com/policy/1049918/jensen-huang-nvidia-senate-banking-hearing",
+     "comments": "",
+     "date": "2026-12-03T21:36:56Z",
+     "description": "In his first public hearing since his affair with a suspected Chinese spy came to light, Nvidia CEO Jensen Huang presented himself as a chastened man. For the last several years, he's led one of the most valuable…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307444562.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "Twitch’s new CEO says gaming prepared him to become an executive",
+     "link": "https://www.theverge.com/tech/1049976/twitch-new-ceo-stephen-gillett-gaming",
+     "comments": "",
+     "date": "2026-12-03T21:33:10Z",
+     "description": "Twitch announced today that its new CEO will be Stephen Gillett, who is currently the CEO of the health tech company Verily. The news comes one day after Dan Clancy, Twitch's current CEO, said he would be stepping down…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2021278602.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "Google’s easy-to-use mesh router is on sale for nearly a third of its usual price",
+     "link": "https://www.theverge.com/gadgets/1049855/google-nest-wifi-pro-mesh-router-cyber-week-deal-sale-2026",
+     "comments": "",
+     "date": "2026-12-03T21:28:07Z",
+     "description": "When it comes to home Wi-Fi, I’m firmly in the camp of “if it ain’t broke, don’t fix it,” but the Google Nest WiFi Pro might convince me to finally upgrade my aging setup. At just $69.99 per unit from Best Buy — down…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24202196/226408_Google_Nest_Wifi_Pro_JTuohy_0001.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "OpenAI slapped with a human rights complaint over its climate pollution",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate",
+     "comments": "",
+     "date": "2026-12-03T20:22:46Z",
+     "description": "OpenAI is failing to prevent \"human rights harms\" brought on by the effects of energy-hungry AI data centers on climate change, a new complaint filed with the United Nations Human Rights Council alleges. The complaint…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK155_OPEN_AI_CVirginia__A.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "Sony is offering preorders for refurbished PS5s — this is where we’re at",
+     "link": "https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders",
+     "comments": "",
+     "date": "2026-12-03T20:13:23Z",
+     "description": "If you’ve been scrambling to buy a PlayStation 5 to gift for the holidays, or just to give yourself to play Grand Theft Auto VI, you know how difficult it’s been to find one. Third-party sellers are happy to gouge the…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25072864/110923_new_Playstation_5_Slim_ADiBenedetto_0001.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "Amazon and Best Buy are running ‘buy two get one free’ video game sales",
+     "link": "https://www.theverge.com/gadgets/1048206/amazon-best-buy-buy-two-get-one-game-deal-sale",
+     "comments": "",
+     "date": "2026-12-03T18:42:42Z",
+     "description": "Other than the $50 off deal happening on the Nintendo Switch 2, gaming console deals were a rarity this Black Friday and Cyber Monday. There were no deals happening for the Sony PlayStation 5 and Xbox Series S and X…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/ss_39f75ae27f9b1a9c8d2d6ed93c672e88dac75943.1920x1080.jpg?quality=90&strip=all&crop=0,0,100,100"
+    }
+   ]
+  },
+  {
+   "source": "Ars Technica",
+   "stories": [
+    {
+     "title": "The NSA's six steps to prepare for post-quantum cryptography",
+     "link": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+     "comments": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/#comments",
+     "date": "2026-12-03T22:46:16Z",
+     "description": "Preparing for quantum-safe encryption means securing today's systems.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NSA_Ops_1_Building-1152x648.jpg"
+    },
+    {
+     "title": "Man dies after eating cheesesteak, deepening mystery of tick-linked allergy",
+     "link": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/",
+     "comments": "https://arstechnica.com/health/2026/12/killed-by-a-cheesesteak-man-dies-from-mysterious-tick-linked-allergy/#comments",
+     "date": "2026-12-03T22:27:30Z",
+     "description": "Researcher still don't know why tick bites sometimes spark deadly allergic reactions.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1230557923-1024x648.jpg"
+    },
+    {
+     "title": "Amazon tightens safety rules after AI toys teach kids about knives and sex",
+     "link": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/",
+     "comments": "https://arstechnica.com/ai/2026/12/amazon-tightens-safety-rules-after-ai-toys-teach-kids-about-knives-and-sex/#comments",
+     "date": "2026-12-03T21:38:30Z",
+     "description": "Chatbot-powered toys need \"pre-approval,\" content filtering before being sold.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aitoys-1152x648.webp"
+    },
+    {
+     "title": "Two intact royal tombs discovered in Guatemalan jungle",
+     "link": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/",
+     "comments": "https://arstechnica.com/science/2026/12/two-intact-royal-tombs-discovered-in-guatemalan-jungle/#comments",
+     "date": "2026-12-03T20:35:00Z",
+     "description": "The find could help resolve a longstanding debate about a crucial period in Maya history.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tombs1-1152x648-1796248048.jpg"
+    },
+    {
+     "title": "The Apollo 11 memorabilia hiding in Rocky for 50 years",
+     "link": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/",
+     "comments": "https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/#comments",
+     "date": "2026-12-03T20:22:32Z",
+     "description": "Happy Rocky Day!",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/news-120326a-lg-1152x648.jpg"
+    },
+    {
+     "title": "Google gives Googlebook OS some much-needed attention in big December update",
+     "link": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/",
+     "comments": "https://arstechnica.com/gadgets/2026/12/first-major-googlebook-update-improves-virtual-desktops-file-management-and-more/#comments",
+     "date": "2026-12-03T20:01:42Z",
+     "description": "Google is addressing several notable pain points in its new laptop OS.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/Googlebooks-8-1152x648.jpg"
+    },
+    {
+     "title": "Ukraine’s robot missions and Russian war casualties both reach record highs",
+     "link": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/",
+     "comments": "https://arstechnica.com/gadgets/2026/12/ukraines-robot-missions-and-russian-war-casualties-both-reach-record-highs/#comments",
+     "date": "2026-12-03T19:50:34Z",
+     "description": "Ukraine quadruples-down on robots as Russia commits more human soldiers.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ukraine-robot-with-baby-1152x648.jpg"
+    },
+    {
+     "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+     "link": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+     "comments": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/#comments",
+     "date": "2026-12-03T19:28:02Z",
+     "description": "Something is definitely afoot, but the NSA's vagueness makes it hard to know what.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-1952157610-1152x648-1753386930.jpg"
+    },
+    {
+     "title": "Republican senator disrupts Ted Cruz attempt to stack FCC with Republicans",
+     "link": "https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/",
+     "comments": "https://arstechnica.com/tech-policy/2026/12/republican-senator-disrupts-ted-cruz-attempt-to-stack-fcc-with-republicans/#comments",
+     "date": "2026-12-03T19:17:46Z",
+     "description": "Sen. Tillis thwarts plan to confirm FCC candidate in package of 100 nominations.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/thom-tillis-1152x648-1796323710.jpg"
+    },
+    {
+     "title": "Microsoft sued by families sick of data center’s 24/7 noise, high-pitched squealing",
+     "link": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/",
+     "comments": "https://arstechnica.com/tech-policy/2026/12/microsoft-sued-by-families-sick-of-data-centers-24-7-noise-high-pitched-squealing/#comments",
+     "date": "2026-12-03T18:39:06Z",
+     "description": "Microsoft-linked New Jersey data center is destroying kids’ lives, lawsuit says.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/09/DataOne-drone-image-via-Sustain-SJ-1152x648.jpg"
+    },
+    {
+     "title": "Ford issues massive recall after exhaust leaks kill two",
+     "link": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/",
+     "comments": "https://arstechnica.com/cars/2026/12/ford-recalls-704000-light-trucks-after-two-deaths-from-carbon-monoxide/#comments",
+     "date": "2026-12-03T15:00:02Z",
+     "description": "Cracks in the catalyst’s intake cone can allow carbon monoxide into the cabin.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2203101891-1024x648.jpg"
+    },
+    {
+     "title": "Flock's cameras are everywhere. Its customers are starting to disappear.",
+     "link": "https://arstechnica.com/tech-policy/2026/12/flock-cuts-28-of-its-workforce-as-surveillance-backlash-grows/",
+     "comments": "https://arstechnica.com/tech-policy/2026/12/flock-cuts-28-of-its-workforce-as-surveillance-backlash-grows/#comments",
+     "date": "2026-12-03T14:50:20Z",
+     "description": "Flock is realizing that mass surveillance has a PR problem.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/flockprotest-1024x648.jpg"
+    },
+    {
+     "title": "Cheaper, better, more efficient? Ford’s next hands-free assist.",
+     "link": "https://arstechnica.com/cars/2026/12/cheaper-better-more-efficient-fords-next-hands-free-assist/",
+     "comments": "https://arstechnica.com/cars/2026/12/cheaper-better-more-efficient-fords-next-hands-free-assist/#comments",
+     "date": "2026-12-03T14:00:19Z",
+     "description": "It will show up first in the sub-$30,000 Fathom, then other gas and electric models.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Ford-ADAS-1152x648.jpg"
+    },
+    {
+     "title": "AMD gives Ryzen 8000 lineup a second run with 7 new variants",
+     "link": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/",
+     "comments": "https://arstechnica.com/gadgets/2026/12/amd-gives-ryzen-8000-lineup-a-second-run-with-seven-new-variants/#comments",
+     "date": "2026-12-03T12:15:38Z",
+     "description": "New chip models match old variants, with 100 MHz trimmed off the clock speed.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/AMD_Ryzen_8000_G-Series-Processors.png"
+    },
+    {
+     "title": "Amazon just broke its own record for the largest launch contract in history",
+     "link": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/",
+     "comments": "https://arstechnica.com/space/2026/12/amazon-just-broke-its-own-record-for-the-largest-launch-contract-in-history/#comments",
+     "date": "2026-12-03T10:31:08Z",
+     "description": "Blue Origin will supplant United Launch Alliance as Amazon Leo's leading launch provider.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Gallery-NG3_VerticalNight2-1152x648-1796284192.jpg"
+    }
+   ]
+  },
+  {
+   "source": "Wired",
+   "stories": [
+    {
+     "title": "Jensen Huang’s Story Keeps Changing",
+     "link": "https://www.wired.com/story/jensen-huangs-story-keeps-changing/",
+     "comments": "",
+     "date": "2026-12-03T22:13:08Z",
+     "description": "The Nvidia CEO spent three hours on Thursday trying to convince US senators that he is neither dishonest nor dangerously naive.",
+     "image": "https://media.wired.com/photos/6b0f3c3f04e6194498e45ac8/master/pass/Model-Behavior-Jensen-Testifies-Business.jpg"
+    },
+    {
+     "title": "Jensen Huang’s ‘I Don’t Recall’ Testimony",
+     "link": "https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-i-dont-recall-testimony/",
+     "comments": "",
+     "date": "2026-12-03T21:35:43Z",
+     "description": "This week on “Uncanny Valley,” we tackle the Nvidia CEO’s congressional hearings, the false rumors that Anthropic broke encryption, and the earthquakes and storms that hit LA.",
+     "image": "https://media.wired.com/photos/6b108f3f871d67668bb3f175/master/pass/Uncanny-Valley-Podcast-Jensen-Testifies-2307764934.jpg"
+    },
+    {
+     "title": "How to Understand the NSA’s and Big Tech’s AI Encryption Warnings",
+     "link": "https://www.wired.com/story/all-hands-on-deck-how-to-understand-the-nsas-and-big-techs-encryption-warnings/",
+     "comments": "",
+     "date": "2026-12-03T19:07:46Z",
+     "description": "Don’t panic. But if you work in tech, you’ll need to accelerate the transition to post-quantum—or rather, “post-AI”—encryption.",
+     "image": "https://media.wired.com/photos/6b11a8f02f786aab48c3da85/master/pass/120326-AIENcryption.jpg"
+    },
+    {
+     "title": "The World Just Had Its Hottest Month on Record. That’s Not Even the Bad News",
+     "link": "https://www.wired.com/story/november-2026-hottest-month-on-record-yikes/",
+     "comments": "",
+     "date": "2026-12-03T17:43:34Z",
+     "description": "You just lived through the first month 2 degrees Celsius warmer than preindustrial times. But what’s more concerning is the extreme warming of the past few years.",
+     "image": "https://media.wired.com/photos/6b10dbbdfd99d71bc58f7e1f/master/pass/science_earth_temperature_threshold.jpg"
+    },
+    {
+     "title": "Motorola Signature 27 Review: Daring and Decadent",
+     "link": "https://www.wired.com/review/motorola-signature-27/",
+     "comments": "",
+     "date": "2026-12-03T14:00:00Z",
+     "description": "Motorola’s first top-spec candybar flagship in years is impressive but expensive.",
+     "image": "https://media.wired.com/photos/6b10dc01b13083be21219660/master/pass/Review--Motorola-Signature-27.jpg"
+    },
+    {
+     "title": "That Dystopian AI Breakup Service Is Actually a Marketing Stunt",
+     "link": "https://www.wired.com/story/that-dystopian-ai-breakup-service-is-actually-a-marketing-stunt/",
+     "comments": "",
+     "date": "2026-12-03T14:00:00Z",
+     "description": "Gentlr promises a “zero rupture” breakup with the help of an AI replica. It’s a fake startup promoting a horror film—but the future it imagines is already here.",
+     "image": "https://media.wired.com/photos/6b1167ec897a7b478d44f9b6/master/pass/IMG_1924.JPG"
+    },
+    {
+     "title": "Farts Are Taking Over the Internet",
+     "link": "https://www.wired.com/story/farts-are-taking-over-the-internet/",
+     "comments": "",
+     "date": "2026-12-03T14:00:00Z",
+     "description": "Data from adult website Clips4Sale shows fart fetish content has been soaring in popularity—and censorship is partly to blame.",
+     "image": "https://media.wired.com/photos/6b108e13386974474b21671c/master/pass/Fart-Content-Culture.jpg"
+    },
+    {
+     "title": "Helix Mattress Cyber Monday Sale (2026): Save on Midnight Luxe",
+     "link": "https://www.wired.com/story/helix-cyber-monday-sale-12-3-2026/",
+     "comments": "",
+     "date": "2026-12-03T12:30:00Z",
+     "description": "Our number-one-ranked mattress, the Helix Sleep Midnight Luxe Hybrid Mattress, is 25 percent off right now.",
+     "image": "https://media.wired.com/photos/6ae49deb5cf673ee98624b17/master/pass/Deal%20Post%20Early%20BFCM%20Mattress%20deals%20102026%20top%20art%20SOURCE%20Helix.jpg"
+    },
+    {
+     "title": "Peloton Tread+ Vision Review: Is It Worth It?",
+     "link": "https://www.wired.com/review/review-peloton-tread-plus-vision/",
+     "comments": "",
+     "date": "2026-12-03T12:02:00Z",
+     "description": "After more than 30 years of running, I thought I knew my pace. Three weeks on Peloton’s highest-tier treadmill made me rethink everything.",
+     "image": "https://media.wired.com/photos/6b10cc8f359a454ea35ebc7f/master/pass/Review--Peloton-Tread+-Vision.jpg"
+    },
+    {
+     "title": "Asus ROG Xbox Ally X20 Anniversary Bundle Review: Gaming Handheld Luxury",
+     "link": "https://www.wired.com/review/asus-rog-xbox-ally-x20-anniversary-bundle/",
+     "comments": "",
+     "date": "2026-12-03T12:00:00Z",
+     "description": "Asus celebrates ROG’s 20th anniversary by improving on its Xbox gaming handheld collab—for a steep price.",
+     "image": "https://media.wired.com/photos/6b10934d578785c4b9df6d4a/master/pass/ROG%20Xbox%20Ally%20X20%20Bundle%20SOURCE%20Asus.jpg"
+    },
+    {
+     "title": "‘Do Not Ignore This’: Tech Giants Sound Urgent Alarm on New Threats to Encryption",
+     "link": "https://www.wired.com/story/openai-and-anthropic-among-those-to-sound-big-alarm-over-global-cyber-security/",
+     "comments": "",
+     "date": "2026-12-03T12:00:00Z",
+     "description": "Amid fresh AI security jitters, Anthropic, OpenAI, and Microsoft are also among those urging an immediate shift to post-quantum encryption—even if the cryptographic apocalypse isn’t quite here yet.",
+     "image": "https://media.wired.com/photos/6b1154bb28b0476d76c8ca70/master/pass/Untitled-1.jpg"
+    },
+    {
+     "title": "17 Best White Elephant Gifts, Plus a Prank Box to Put Them In (2026)",
+     "link": "https://www.wired.com/gallery/best-white-elephant-gifts-2026/",
+     "comments": "",
+     "date": "2026-12-03T11:34:00Z",
+     "description": "Bring the gift everyone will want to win at this year’s holiday party, from a cute jacket for a beer can to magnets they’ll wish they could eat.",
+     "image": "https://media.wired.com/photos/6b10b4cbb13083be21219643/master/pass/Leave-Your-Friends-Fighting-Over-These-White-Elephant-Gifts.jpg"
+    },
+    {
+     "title": "The 8 Best TV Shows to Stream Right Now (December 2026)",
+     "link": "https://www.wired.com/story/the-8-best-shows-to-stream-right-now/",
+     "comments": "",
+     "date": "2026-12-03T11:00:00Z",
+     "description": "Ludwig, The Murder of JonBenét Ramsey, and Cunk on Cinema are just a few of the shows you should be watching right now.",
+     "image": "https://media.wired.com/photos/6b10899f70adc4e4b705c10b/master/pass/Show-Guide-Culture-Black-Mirror-Beyond-The-Sea.jpg"
+    },
+    {
+     "title": "How the Trump Administration Turned USAID Over to a Far-Right Crank",
+     "link": "https://www.wired.com/story/how-the-trump-administration-turned-usaid-over-to-a-far-right-crank/",
+     "comments": "",
+     "date": "2026-12-03T10:30:00Z",
+     "description": "Mike Benz pushed conspiracy theories that helped inspire DOGE to destroy USAID. Then the government hired him. The result? The release of files that have put people at risk all over the world.",
+     "image": "https://media.wired.com/photos/6b0de95e6288ff43dc95ad82/master/pass/113026-usaid-files.jpg"
+    },
+    {
+     "title": "The Jensen Huang Scandal Has Only Gotten Worse",
+     "link": "https://www.wired.com/story/the-jensen-huang-scandal-has-only-gotten-worse-since-his-return/",
+     "comments": "",
+     "date": "2026-12-03T10:00:00Z",
+     "description": "As the Nvidia CEO spends his week testifying before Congress, more information has emerged about his and Nvidia’s alleged entanglements.",
+     "image": "https://media.wired.com/photos/6b105c7d70d2e875a96f97b3/master/pass/Damning-Allegations-Against-Jensen-Business-2307762019.jpg"
+    }
+   ]
+  },
+  {
+   "source": "Engadget",
+   "stories": [
+    {
+     "title": "Sony will now let you pre-order a refurbished PlayStation 5",
+     "link": "https://www.engadget.com/2335689/sony-will-now-let-you-pre-order-a-refurbished-playstation-5/",
+     "comments": "",
+     "date": "2026-12-03T23:54:54Z",
+     "description": "Any version of the six-year-old console is all but impossible to find in stores right now.",
+     "image": "https://www.engadget.com/img/gallery/sony-now-requires-you-to-pre-order-a-refurbished-playstation-5/l-intro-1796341558.jpg"
+    },
+    {
+     "title": "Dune 3 is getting an IMAX projector-shaped popcorn bucket",
+     "link": "https://www.engadget.com/2335582/dune-3-is-getting-an-imax-projector-shaped-popcorn-bucket/",
+     "comments": "",
+     "date": "2026-12-03T21:58:26Z",
+     "description": "If only the real ones were this easy to make.",
+     "image": "https://www.engadget.com/img/gallery/dune-3-is-getting-its-own-imax-projector-shaped-popcorn-bucket/l-intro-1796334430.jpg"
+    },
+    {
+     "title": "6 key takeaways from Jensen Huang's Senate Banking Committee testimony",
+     "link": "https://www.engadget.com/2335404/6-key-takeaways-from-jensen-huangs-senate-banking-committee-testimony/",
+     "comments": "",
+     "date": "2026-12-03T20:22:20Z",
+     "description": "\"I made statements that were truthful.\"",
+     "image": "https://www.engadget.com/img/gallery/6-key-takeaways-from-jensen-huangs-senate-banking-committee-testimony/l-intro-1796329232.jpg"
+    },
+    {
+     "title": "Meta won't rule out a phone-like device for Muse AI",
+     "link": "https://www.engadget.com/2335192/meta-wont-rule-out-a-phone-like-device-for-muse-ai/",
+     "comments": "",
+     "date": "2026-12-03T18:40:11Z",
+     "description": "The company increasingly sees Muse as the center of a constellation of devices.",
+     "image": "https://www.engadget.com/img/gallery/meta-wont-rule-out-a-phone-like-device-for-muse-ai/l-intro-1796323002.jpg"
+    },
+    {
+     "title": "YouTube TV's base plan now costs $90 per month after the latest price hike",
+     "link": "https://www.engadget.com/2335101/youtube-tvs-base-plan-now-costs-90-per-month-after-the-latest-price-hike/",
+     "comments": "",
+     "date": "2026-12-03T17:53:29Z",
+     "description": "The price of the standard plan last went up in December 2024.",
+     "image": "https://www.engadget.com/img/gallery/youtube-tvs-base-plan-now-costs-90-per-month-after-the-latest-price-hike/l-intro-1796320269.jpg"
+    },
+    {
+     "title": "Gaia telescope maps thousands of possible exoplanets and 23 new dormant black holes in the Milky Way",
+     "link": "https://www.engadget.com/2334980/gaia-telescope-maps-thousands-of-possible-exoplanets-and-23-new-dormant-black-holes-in-the-milky-way/",
+     "comments": "",
+     "date": "2026-12-03T16:49:16Z",
+     "description": "The trove of data includes more than 400TB of new information about our galaxy and its surroundings.",
+     "image": "https://www.engadget.com/img/gallery/gaia-telescope-maps-thousands-of-possible-exoplanets-and-23-new-dormant-black-holes-in-the-milky-way/l-intro-1796316498.jpg"
+    },
+    {
+     "title": "Snap Specs review: Standalone AR glasses are neat, all the bugs are not",
+     "link": "https://www.engadget.com/2334218/snap-specs-review/",
+     "comments": "",
+     "date": "2026-12-03T14:00:00Z",
+     "description": "Hand tracking fails are incredibly frustrating on a product that costs over $2,000.",
+     "image": "https://www.engadget.com/img/gallery/snap-specs-review-standalone-ar-glasses-are-neat-all-the-bugs-are-not/l-intro-1796245294.jpg"
+    },
+    {
+     "title": "Motorola Signature 27 review: Technical superiority",
+     "link": "https://www.engadget.com/2334436/motorola-signature-27-review-technical-superiority/",
+     "comments": "",
+     "date": "2026-12-03T14:00:00Z",
+     "description": "Motorola's latest phone is crammed full of next-gen hardware its rivals won't get until next year.",
+     "image": "https://www.engadget.com/img/gallery/motorola-signature-27-review-technical-superiority/l-intro-1796265274.jpg"
+    },
+    {
+     "title": "Plaud One review: AI earbuds (almost) done right",
+     "link": "https://www.engadget.com/2331559/plaud-one-review/",
+     "comments": "",
+     "date": "2026-12-03T14:00:00Z",
+     "description": "Finally, an AI wearable that makes sense.",
+     "image": "https://www.engadget.com/img/gallery/plaud-one-review-ai-earbuds-almost-done-right/l-intro-1796073368.jpg"
+    },
+    {
+     "title": "Character.AI reaches a deal to sell what's left of its brand and business",
+     "link": "https://www.engadget.com/2334587/characterai-reaches-a-deal-to-sell-whats-left-of-its-brand-and-business/",
+     "comments": "",
+     "date": "2026-12-03T12:31:32Z",
+     "description": "After going into bankruptcy, Character.AI has sold itself off to a mystery company called Smirks and Pangs Acquisition LLC.",
+     "image": "https://www.engadget.com/img/gallery/character-ai-has-reached-a-deal-to-sell-whats-left-of-its-brand-and-business/l-intro-1796300983.jpg"
+    },
+    {
+     "title": "US lawmakers say NVIDIA lawyer 'absolutely' contradicted Jensen Huang's testimony",
+     "link": "https://www.engadget.com/2334570/us-lawmakers-say-nvidia-lawyer-absolutely-contradicted-jensen-huangs-testimony/",
+     "comments": "",
+     "date": "2026-12-03T11:37:02Z",
+     "description": "NVIDIA lawyer's revelations will make Jensen Huang's televised testimony today extra spicy.",
+     "image": "https://www.engadget.com/img/gallery/us-lawmakers-say-nvidia-lawyer-absolutely-contradicted-jensen-huangs-testimony/l-intro-1796297746.jpg"
+    },
+    {
+     "title": "Jensen Huang testimony: Live updates from the NVIDIA CEO's Senate hearing",
+     "link": "https://www.engadget.com/2334274/nvidia-ceo-jensen-huang-senate-testimony-live-blog/",
+     "comments": "",
+     "date": "2026-12-03T11:00:00Z",
+     "description": "Huang has already been speaking publicly at NVIDIA's GTC event in Washington, DC this week.",
+     "image": "https://www.engadget.com/img/gallery/jensen-huang-testimony-live-updates-from-the-nvidia-ceos-senate-hearing/l-intro-1796330574.jpg"
+    },
+    {
+     "title": "Nikon's new flagship Z70 DX camera offers 41MP and 8K 60 fps RAW video",
+     "link": "https://www.engadget.com/2334546/nikons-new-flagship-z70-dx-camera-offers-41mp-and-8k-60-fps-raw-video/",
+     "comments": "",
+     "date": "2026-12-03T10:15:29Z",
+     "description": "Nikon has unveiled the Z70, its new flagship APS-C mirrorless camera with a 41-megapixel sensor.",
+     "image": "https://www.engadget.com/img/gallery/nikons-new-flagship-z70-dx-camera-offers-41mp-and-8k-60-fps-raw-video/l-intro-1796292856.jpg"
+    },
+    {
+     "title": "Tech giants advise shift to new encryption methods over impending AI threat",
+     "link": "https://www.engadget.com/2334508/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/",
+     "comments": "",
+     "date": "2026-12-03T08:32:47Z",
+     "description": "Tech companies and US security agencies are sounding a warning about vulnerabilities in current encryption standards.",
+     "image": "https://www.engadget.com/img/gallery/tech-giants-advise-shift-to-new-encryption-methods-over-impending-ai-threat/l-intro-1796287576.jpg"
+    }
+   ]
+  }
+ ],
+ "failed_feeds": []
+}
