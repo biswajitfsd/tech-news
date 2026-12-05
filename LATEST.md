@@ -1,9 +1,16 @@
 # Tech News — 2026-12-05
 
-Stories published between 2026-12-04 04:19 and 2026-12-05 04:19 UTC.
+Stories published between 2026-12-04 08:07 and 2026-12-05 08:07 UTC.
 
 ## Hacker News
 
+- [Google Play Integrity locks out alternative operating systems](https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems) — 06:44 UTC
+  In 2022, Google announced the deprecation of SafetyNet Attestation API and its replacement with Play Integrity API; the former was fully turned down in January 2025.
+- [NSA, NIST, and post-quantum cryptography](https://blog.cr.yp.to/20220805-nsa.html) — 06:29 UTC
+- [Pipedream Cybersecurity Incident](https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE) — 05:43 UTC
+- [BetterSPICE is a free, open-source SPICE circuit simulator](https://bspicesim.com/) — 04:52 UTC
+  Free, open-source SPICE circuit simulator for Windows, Mac, Linux and your browser. Runs while you draw. 4,647 of 4,647 signals match ngspice.
+- [What broke when I enabled PQC for Git and SSH](https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f) — 04:34 UTC
 - [OpenAI: Smooth four-dimensional Poincaré conjecture disproved (pdf)](https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf) — 01:56 UTC
   Contribute to openai/math development by creating an account on GitHub.
 - [Tinybrowser: A browser running directly in the browser](https://tinybrowser.ericc.ch/) — 01:48 UTC
@@ -14,25 +21,16 @@ Stories published between 2026-12-04 04:19 and 2026-12-05 04:19 UTC.
   Notes on mathematics and puzzles.
 - [How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519](https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys) — 22:28 UTC
   Probably the strongest evidence that there exists an expensive break of 256-bit elliptic curves arrived yesterday, Google announced that root and intermediate CA certificates (read: "long-lived") t...
-- [Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls](https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645) — 22:12 UTC
 - [OpenAI's matrix multiplication paper solved a harder problem in computer science](https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/) — 22:01 UTC
   An AI-generated mathematics paper published by OpenAI last week turns out to contain a solution to a much more difficult problem. The discovery suggests that nobody within OpenAI knew or noticed what the model had…
 - [I just heard from a reliable source that ECC P-256 was broken](https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html) — 21:25 UTC
   The NSA just published a press release—”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”: Frontier SI companies have engaged with the U.S. government to responsibly…
-- [Minimax M4 Benchmarks on Artificial Analysis](https://artificialanalysis.ai/models/minimax-m4) — 20:35 UTC
-  MiniMax-M4 by MiniMax scores 47 on the Intelligence Index. See how it compares with other AI models.
-- [C64 3D first person game written in assembly by an LLM](https://github.com/needlestack/lest-c64) — 19:33 UTC
-  LEST: a first-person 3D game for the Commodore 64 (pre-release) - needlestack/lest-c64
 - [Measuring model capabilities for pacing the frontier](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier) — 19:32 UTC
   Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.
 - [Rust (game) is being rewritten in C#](https://rust.facepunch.com/news/skin-deep#RustEngine) — 18:57 UTC
   This month's update brings celebrations for Rust's 13th birthday, as well as Tattoos, Improved Rain, a Tech Tree Reshuffle, Rust Premium, Twitch Rivals, and many bug fixes, optimisations, and quality of life…
 - [Darling: Steam, WebKit and the Road to Mac OS 9](https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/) — 18:28 UTC
   We've made some very nice progress since the last post. Steam now runs under Darling, and so do VLC, Cuphead and Age of Empires II. Our support for Carbon-era applications is growing quickly, Darling has gained its own…
-- [Our next chapter: Thunderbird Technologies Corporation](https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/) — 18:12 UTC
-  MZLA Technologies Corporation is now Thunderbird Technologies Corporation. Here's what that means, why it matters, and where we're headed next.
-- [Claude still falls for old jailbreak exploits](https://spectrum.ieee.org/anthropic-ipo-security) — 18:03 UTC
-  The AI giant appears unresponsive to reports of existing vulnerabilities in its chatbot
 
 ## TechCrunch
 
@@ -113,6 +111,8 @@ Stories published between 2026-12-04 04:19 and 2026-12-05 04:19 UTC.
 
 ## Wired
 
+- [Hungryroot Coupon Codes: 30% Off This December 2026](https://www.wired.com/story/hungryroot-promo-code/) — 06:00 UTC
+  Get up to 30% off your first order and free gifts using a Hungryroot promo code today. Discover our best coupons and discounts to let you save on your healthy groceries as a new or returning customer.
 - [Jensen Huang’s Testimony Was an Embarrassment](https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/) — 16:00 UTC
   The reinstated Nvidia CEO came across as unrepentant, testy, and naive in congressional hearings this week. It’s time for him to go.
 - [Uncrustables Is the Nvidia of Snacks](https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks/) — 15:39 UTC
@@ -129,20 +129,6 @@ Stories published between 2026-12-04 04:19 and 2026-12-05 04:19 UTC.
   Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.
 - [The Geminid Meteor Shower Will Soon Be at Its Peak. Here’s How to Watch It](https://www.wired.com/story/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-watch-it/) — 10:00 UTC
   One of three major annual meteor showers, the Geminids come from an unusual asteroid, and at the peak, stargazers can expect to see up to 60 meteors an hour.
-- [Disney Plus Discount Codes: 52% Off December 2026](https://www.wired.com/story/disney-plus-discounts/) — 06:00 UTC
-  Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.
-- [Surfshark Promo Codes: 87% Off | December 2026](https://www.wired.com/story/surfshark-coupon/) — 06:00 UTC
-  Save up to 87% with a Surfshark coupon code, 3 months of VPN free today, and more from WIRED.
-- [Hoka Coupon Codes: 30% Off in December 2026](https://www.wired.com/story/hoka-coupon-code/) — 06:00 UTC
-  Unlock free expedited shipping or 10% off with today’s Hoka discount codes, plus save up to 30% with the best discounts for December 2026.
-- [Lenovo Coupon Codes: 15% Off in December 2026](https://www.wired.com/story/lenovo-coupon-code/) — 06:00 UTC
-  Whether you’re shopping for a ThinkPad, Yoga laptop, or Legion gaming PC, these Lenovo discount codes and promotions can help you save big on your next tech upgrade.
-- [30% Off Canon Promo Codes | December 2026](https://www.wired.com/story/canon-promo-code/) — 06:00 UTC
-  Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this December 2026.
-- [30% VistaPrint Coupon & Promo Codes | December 2026](https://www.wired.com/story/vistaprint-coupon-code/) — 06:00 UTC
-  From personalized gifts to business essentials, WIRED can help you save with our selection of VistaPrint promo codes.
-- [Verizon Promo Codes: $200 Verizon Gift Cards | December 2026](https://www.wired.com/story/verizon-promo-code/) — 06:00 UTC
-  Ready for an upgrade? Apply our latest promotional codes today and choose a select service plan to score a discount with Verizon.
 
 ## Engadget
 
@@ -167,4 +153,4 @@ Stories published between 2026-12-04 04:19 and 2026-12-05 04:19 UTC.
 - [DoorDash confirms user data was lost in AI-enabled data breach](https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/) — 09:20 UTC
   It's the latest big organization to lose user data thanks to an AI-enabled hack.
 
-_74 stories from 6 of 6 feeds._
+_68 stories from 6 of 6 feeds._

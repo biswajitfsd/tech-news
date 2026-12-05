@@ -1,18 +1,58 @@
 {
  "date": "2026-12-05",
- "generated": "2026-12-05T04:19:15Z",
- "window_start": "2026-12-04T04:19:15Z",
+ "generated": "2026-12-05T08:07:58Z",
+ "window_start": "2026-12-04T08:07:58Z",
  "sections": [
   {
    "source": "Hacker News",
    "stories": [
+    {
+     "title": "Google Play Integrity locks out alternative operating systems",
+     "link": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+     "comments": "https://news.ycombinator.com/item?id=50770970",
+     "date": "2026-12-05T06:44:19Z",
+     "description": "In 2022, Google announced the deprecation of SafetyNet Attestation API and its replacement with Play Integrity API; the former was fully turned down in January 2025.",
+     "image": "https://consumerrights.wiki/images/logo/new_fixed_logo.png"
+    },
+    {
+     "title": "NSA, NIST, and post-quantum cryptography",
+     "link": "https://blog.cr.yp.to/20220805-nsa.html",
+     "comments": "https://news.ycombinator.com/item?id=50770896",
+     "date": "2026-12-05T06:29:36Z",
+     "description": "",
+     "image": ""
+    },
+    {
+     "title": "Pipedream Cybersecurity Incident",
+     "link": "https://status.perplexity.com/incidents/01M915PACNW98P5015NZ4NTQHE",
+     "comments": "https://news.ycombinator.com/item?id=50770684",
+     "date": "2026-12-05T05:43:42Z",
+     "description": "",
+     "image": ""
+    },
+    {
+     "title": "BetterSPICE is a free, open-source SPICE circuit simulator",
+     "link": "https://bspicesim.com/",
+     "comments": "https://news.ycombinator.com/item?id=50770393",
+     "date": "2026-12-05T04:52:49Z",
+     "description": "Free, open-source SPICE circuit simulator for Windows, Mac, Linux and your browser. Runs while you draw. 4,647 of 4,647 signals match ngspice.",
+     "image": "https://bspicesim.com/assets/img/og-home.png"
+    },
+    {
+     "title": "What broke when I enabled PQC for Git and SSH",
+     "link": "https://nordlenord.github.io/my-shared-notes/?id=f86ed9e6f4ac17225617717a5a14255f",
+     "comments": "https://news.ycombinator.com/item?id=50770294",
+     "date": "2026-12-05T04:34:53Z",
+     "description": "",
+     "image": ""
+    },
     {
      "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
      "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
      "comments": "https://news.ycombinator.com/item?id=50769342",
      "date": "2026-12-05T01:56:13Z",
      "description": "Contribute to openai/math development by creating an account on GitHub.",
-     "image": "https://opengraph.githubassets.com/4d8fe198e583fa94e3d5dff09a5e087366336911e4b5a5d4a4cdc2532ac2adec/openai/math"
+     "image": "https://opengraph.githubassets.com/f19a02558223c19e118e9df62233f170aada5adc6612e20373675f6b6a06ec03/openai/math"
     },
     {
      "title": "Tinybrowser: A browser running directly in the browser",
@@ -47,14 +87,6 @@
      "image": "https://github.com/sethmlarson.png"
     },
     {
-     "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
-     "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
-     "comments": "https://news.ycombinator.com/item?id=50767641",
-     "date": "2026-12-04T22:12:40Z",
-     "description": "",
-     "image": ""
-    },
-    {
      "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
      "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
      "comments": "https://news.ycombinator.com/item?id=50767519",
@@ -69,22 +101,6 @@
      "date": "2026-12-04T21:25:29Z",
      "description": "The NSA just published a press release—”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”: Frontier SI companies have engaged with the U.S. government to responsibly…",
      "image": ""
-    },
-    {
-     "title": "Minimax M4 Benchmarks on Artificial Analysis",
-     "link": "https://artificialanalysis.ai/models/minimax-m4",
-     "comments": "https://news.ycombinator.com/item?id=50766453",
-     "date": "2026-12-04T20:35:27Z",
-     "description": "MiniMax-M4 by MiniMax scores 47 on the Intelligence Index. See how it compares with other AI models.",
-     "image": "https://artificialanalysis.ai/en/models/minimax-m4/opengraph-image?d11f2807267f3140"
-    },
-    {
-     "title": "C64 3D first person game written in assembly by an LLM",
-     "link": "https://github.com/needlestack/lest-c64",
-     "comments": "https://news.ycombinator.com/item?id=50765708",
-     "date": "2026-12-04T19:33:25Z",
-     "description": "LEST: a first-person 3D game for the Commodore 64 (pre-release) - needlestack/lest-c64",
-     "image": "https://opengraph.githubassets.com/f4e23e5be957026ef2079828b3707bc7a5cf656c1a25ac68998280562bb048b6/needlestack/lest-c64"
     },
     {
      "title": "Measuring model capabilities for pacing the frontier",
@@ -109,22 +125,6 @@
      "date": "2026-12-04T18:28:08Z",
      "description": "We've made some very nice progress since the last post. Steam now runs under Darling, and so do VLC, Cuphead and Age of Empires II. Our support for Carbon-era applications is growing quickly, Darling has gained its own…",
      "image": ""
-    },
-    {
-     "title": "Our next chapter: Thunderbird Technologies Corporation",
-     "link": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
-     "comments": "https://news.ycombinator.com/item?id=50764602",
-     "date": "2026-12-04T18:12:51Z",
-     "description": "MZLA Technologies Corporation is now Thunderbird Technologies Corporation. Here's what that means, why it matters, and where we're headed next.",
-     "image": "https://blog.thunderbird.net/files/2026/12/blog-banner-company-name-change.jpg"
-    },
-    {
-     "title": "Claude still falls for old jailbreak exploits",
-     "link": "https://spectrum.ieee.org/anthropic-ipo-security",
-     "comments": "https://news.ycombinator.com/item?id=50764475",
-     "date": "2026-12-04T18:03:19Z",
-     "description": "The AI giant appears unresponsive to reports of existing vulnerabilities in its chatbot",
-     "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68770548&width=1200&height=600&coordinates=0%2C250%2C0%2C250"
     }
    ]
   },
@@ -419,6 +419,14 @@
    "source": "Wired",
    "stories": [
     {
+     "title": "Hungryroot Coupon Codes: 30% Off This December 2026",
+     "link": "https://www.wired.com/story/hungryroot-promo-code/",
+     "comments": "",
+     "date": "2026-12-05T06:00:00Z",
+     "description": "Get up to 30% off your first order and free gifts using a Hungryroot promo code today. Discover our best coupons and discounts to let you save on your healthy groceries as a new or returning customer.",
+     "image": "https://media.wired.com/photos/67b63b972c751893c256c1e6/master/pass/WIRED-Coupons-R2_16.png"
+    },
+    {
      "title": "Jensen Huang’s Testimony Was an Embarrassment",
      "link": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/",
      "comments": "",
@@ -481,62 +489,6 @@
      "date": "2026-12-04T10:00:00Z",
      "description": "One of three major annual meteor showers, the Geminids come from an unusual asteroid, and at the peak, stargazers can expect to see up to 60 meteors an hour.",
      "image": "https://media.wired.com/photos/6b1069fc1d11b12ad5ea627b/master/pass/1902962146"
-    },
-    {
-     "title": "Disney Plus Discount Codes: 52% Off December 2026",
-     "link": "https://www.wired.com/story/disney-plus-discounts/",
-     "comments": "",
-     "date": "2026-12-04T06:00:00Z",
-     "description": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
-     "image": "https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg"
-    },
-    {
-     "title": "Surfshark Promo Codes: 87% Off | December 2026",
-     "link": "https://www.wired.com/story/surfshark-coupon/",
-     "comments": "",
-     "date": "2026-12-04T06:00:00Z",
-     "description": "Save up to 87% with a Surfshark coupon code, 3 months of VPN free today, and more from WIRED.",
-     "image": "https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg"
-    },
-    {
-     "title": "Hoka Coupon Codes: 30% Off in December 2026",
-     "link": "https://www.wired.com/story/hoka-coupon-code/",
-     "comments": "",
-     "date": "2026-12-04T06:00:00Z",
-     "description": "Unlock free expedited shipping or 10% off with today’s Hoka discount codes, plus save up to 30% with the best discounts for December 2026.",
-     "image": "https://media.wired.com/photos/66ea076ea8e714f02ce0d63e/master/pass/WIRED-Coupons-15.jpg"
-    },
-    {
-     "title": "Lenovo Coupon Codes: 15% Off in December 2026",
-     "link": "https://www.wired.com/story/lenovo-coupon-code/",
-     "comments": "",
-     "date": "2026-12-04T06:00:00Z",
-     "description": "Whether you’re shopping for a ThinkPad, Yoga laptop, or Legion gaming PC, these Lenovo discount codes and promotions can help you save big on your next tech upgrade.",
-     "image": "https://media.wired.com/photos/67b63b909468ebbf8f0cbc77/master/pass/WIRED-Coupons-R2_8.png"
-    },
-    {
-     "title": "30% Off Canon Promo Codes | December 2026",
-     "link": "https://www.wired.com/story/canon-promo-code/",
-     "comments": "",
-     "date": "2026-12-04T06:00:00Z",
-     "description": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this December 2026.",
-     "image": "https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg"
-    },
-    {
-     "title": "30% VistaPrint Coupon & Promo Codes | December 2026",
-     "link": "https://www.wired.com/story/vistaprint-coupon-code/",
-     "comments": "",
-     "date": "2026-12-04T06:00:00Z",
-     "description": "From personalized gifts to business essentials, WIRED can help you save with our selection of VistaPrint promo codes.",
-     "image": "https://media.wired.com/photos/67b63b919468ebbf8f0cbc7a/master/pass/WIRED-Coupons-R2_9.png"
-    },
-    {
-     "title": "Verizon Promo Codes: $200 Verizon Gift Cards | December 2026",
-     "link": "https://www.wired.com/story/verizon-promo-code/",
-     "comments": "",
-     "date": "2026-12-04T06:00:00Z",
-     "description": "Ready for an upgrade? Apply our latest promotional codes today and choose a select service plan to score a discount with Verizon.",
-     "image": "https://media.wired.com/photos/66ea076e97780c31bf362cf9/master/pass/WIRED-Coupons-14.jpg"
     }
    ]
   },
