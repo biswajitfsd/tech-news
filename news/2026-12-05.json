@@ -1,0 +1,630 @@
+{
+ "date": "2026-12-05",
+ "generated": "2026-12-05T04:19:15Z",
+ "window_start": "2026-12-04T04:19:15Z",
+ "sections": [
+  {
+   "source": "Hacker News",
+   "stories": [
+    {
+     "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+     "link": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+     "comments": "https://news.ycombinator.com/item?id=50769342",
+     "date": "2026-12-05T01:56:13Z",
+     "description": "Contribute to openai/math development by creating an account on GitHub.",
+     "image": "https://opengraph.githubassets.com/4d8fe198e583fa94e3d5dff09a5e087366336911e4b5a5d4a4cdc2532ac2adec/openai/math"
+    },
+    {
+     "title": "Tinybrowser: A browser running directly in the browser",
+     "link": "https://tinybrowser.ericc.ch/",
+     "comments": "https://news.ycombinator.com/item?id=50769304",
+     "date": "2026-12-05T01:48:41Z",
+     "description": "A headless web browser for AI agents and automated tools in a single ~19 MB Rust binary.",
+     "image": "https://tinybrowser.ericc.ch/og.png"
+    },
+    {
+     "title": "Make Me a Million-Bench: a benchmark where AIs build companies in the real world",
+     "link": "https://andonlabs.com/evals/mmm-bench",
+     "comments": "https://news.ycombinator.com/item?id=50769052",
+     "date": "2026-12-05T01:02:50Z",
+     "description": "Introducing MMM-Bench, a benchmark where AIs come up with their own business ideas and compete to make the most profit in the real world.",
+     "image": "https://andonlabs.com/mmm_bench_og.webp"
+    },
+    {
+     "title": "My OpenAI Dot made a discovery without me asking",
+     "link": "https://echo.ls/dots-cwc/",
+     "comments": "https://news.ycombinator.com/item?id=50768834",
+     "date": "2026-12-05T00:32:42Z",
+     "description": "Notes on mathematics and puzzles.",
+     "image": ""
+    },
+    {
+     "title": "How to find and upgrade SSH and PGP keys using P‑256, ED25519, and Curve25519",
+     "link": "https://sethmlarson.dev/how-to-find-and-upgrade-256-bit-curve-keys",
+     "comments": "https://news.ycombinator.com/item?id=50767789",
+     "date": "2026-12-04T22:28:51Z",
+     "description": "Probably the strongest evidence that there exists an expensive break of 256-bit elliptic curves arrived yesterday, Google announced that root and intermediate CA certificates (read: \"long-lived\") t...",
+     "image": "https://github.com/sethmlarson.png"
+    },
+    {
+     "title": "Nvidia Delays Quarterly Report Due to Material Weaknesses in Internal Controls",
+     "link": "https://www.wsj.com/finance/regulation/nvidia-delays-quarterly-report-due-to-material-weaknesses-in-internal-controls-4543b645",
+     "comments": "https://news.ycombinator.com/item?id=50767641",
+     "date": "2026-12-04T22:12:40Z",
+     "description": "",
+     "image": ""
+    },
+    {
+     "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+     "link": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+     "comments": "https://news.ycombinator.com/item?id=50767519",
+     "date": "2026-12-04T22:01:24Z",
+     "description": "An AI-generated mathematics paper published by OpenAI last week turns out to contain a solution to a much more difficult problem. The discovery suggests that nobody within OpenAI knew or noticed what the model had…",
+     "image": "https://www.newscientist.com/wp-content/uploads/2026/12/SEI_322939128.jpg"
+    },
+    {
+     "title": "I just heard from a reliable source that ECC P-256 was broken",
+     "link": "https://www.schneier.com/blog/archives/2026/12/nsa-urging-transition-to-post-quantum-cryptography.html",
+     "comments": "https://news.ycombinator.com/item?id=50767100",
+     "date": "2026-12-04T21:25:29Z",
+     "description": "The NSA just published a press release—”NSA Advises Immediate Transition to Post-Quantum Cryptography to Protect National Security Systems”: Frontier SI companies have engaged with the U.S. government to responsibly…",
+     "image": ""
+    },
+    {
+     "title": "Minimax M4 Benchmarks on Artificial Analysis",
+     "link": "https://artificialanalysis.ai/models/minimax-m4",
+     "comments": "https://news.ycombinator.com/item?id=50766453",
+     "date": "2026-12-04T20:35:27Z",
+     "description": "MiniMax-M4 by MiniMax scores 47 on the Intelligence Index. See how it compares with other AI models.",
+     "image": "https://artificialanalysis.ai/en/models/minimax-m4/opengraph-image?d11f2807267f3140"
+    },
+    {
+     "title": "C64 3D first person game written in assembly by an LLM",
+     "link": "https://github.com/needlestack/lest-c64",
+     "comments": "https://news.ycombinator.com/item?id=50765708",
+     "date": "2026-12-04T19:33:25Z",
+     "description": "LEST: a first-person 3D game for the Commodore 64 (pre-release) - needlestack/lest-c64",
+     "image": "https://opengraph.githubassets.com/f4e23e5be957026ef2079828b3707bc7a5cf656c1a25ac68998280562bb048b6/needlestack/lest-c64"
+    },
+    {
+     "title": "Measuring model capabilities for pacing the frontier",
+     "link": "https://www.anthropic.com/research/measuring-capabilities-pacing-frontier",
+     "comments": "https://news.ycombinator.com/item?id=50765700",
+     "date": "2026-12-04T19:32:35Z",
+     "description": "Jared Kaplan shares Anthropic’s pretraining loss curve, and weighs the advantages and drawbacks of using loss to pace frontier AI.",
+     "image": "https://assets.claude.com/c8b5af0023e406e9fb7799cef1d0662606879353.png"
+    },
+    {
+     "title": "Rust (game) is being rewritten in C#",
+     "link": "https://rust.facepunch.com/news/skin-deep#RustEngine",
+     "comments": "https://news.ycombinator.com/item?id=50765213",
+     "date": "2026-12-04T18:57:46Z",
+     "description": "This month's update brings celebrations for Rust's 13th birthday, as well as Tattoos, Improved Rain, a Tech Tree Reshuffle, Rust Premium, Twitch Rivals, and many bug fixes, optimisations, and quality of life…",
+     "image": "https://files.facepunch.com/lewis/2026/November/skin-deep-hero.jpg"
+    },
+    {
+     "title": "Darling: Steam, WebKit and the Road to Mac OS 9",
+     "link": "https://blog.darlinghq.org/2026/12/03/steam-webkit-and-the-road-to-mac-os-9/",
+     "comments": "https://news.ycombinator.com/item?id=50764816",
+     "date": "2026-12-04T18:28:08Z",
+     "description": "We've made some very nice progress since the last post. Steam now runs under Darling, and so do VLC, Cuphead and Age of Empires II. Our support for Carbon-era applications is growing quickly, Darling has gained its own…",
+     "image": ""
+    },
+    {
+     "title": "Our next chapter: Thunderbird Technologies Corporation",
+     "link": "https://blog.thunderbird.net/2026/12/our-next-chapter-thunderbird-technologies-corporation/",
+     "comments": "https://news.ycombinator.com/item?id=50764602",
+     "date": "2026-12-04T18:12:51Z",
+     "description": "MZLA Technologies Corporation is now Thunderbird Technologies Corporation. Here's what that means, why it matters, and where we're headed next.",
+     "image": "https://blog.thunderbird.net/files/2026/12/blog-banner-company-name-change.jpg"
+    },
+    {
+     "title": "Claude still falls for old jailbreak exploits",
+     "link": "https://spectrum.ieee.org/anthropic-ipo-security",
+     "comments": "https://news.ycombinator.com/item?id=50764475",
+     "date": "2026-12-04T18:03:19Z",
+     "description": "The AI giant appears unresponsive to reports of existing vulnerabilities in its chatbot",
+     "image": "https://spectrum.ieee.org/media-library/image.jpg?id=68770548&width=1200&height=600&coordinates=0%2C250%2C0%2C250"
+    }
+   ]
+  },
+  {
+   "source": "TechCrunch",
+   "stories": [
+    {
+     "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+     "link": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+     "comments": "",
+     "date": "2026-12-05T01:29:08Z",
+     "description": "Explaining why its quarterly report is late, the company pointed to a problem with the \"tone at the top.\"",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-03-at-8.48.32-AM.png?resize=1200,796"
+    },
+    {
+     "title": "OpenAI’s annualized revenue reportedly hovers at $50B",
+     "link": "https://techcrunch.com/2026/12/04/openais-annualized-revenue-reportedly-hovers-at-50b/",
+     "comments": "",
+     "date": "2026-12-05T00:14:47Z",
+     "description": "Revenue was reportedly stagnant for the quarter, but the company also had a billing issue with its two new frontier models, it said, and ad revenue may be improving.",
+     "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2197366846.jpg?resize=1200,800"
+    },
+    {
+     "title": "Yo is back to remind us of a time when the internet was fun",
+     "link": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+     "comments": "",
+     "date": "2026-12-04T22:22:13Z",
+     "description": "Yo, the once-viral one-word messenger from 2014 gets a modern reboot with end-to-end encryption, widgets, and more.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/yo-logo-phone.jpg?resize=1200,800"
+    },
+    {
+     "title": "TSMC adds $100B to Arizona factory because everyone is thirsty for chips",
+     "link": "https://techcrunch.com/2026/12/04/tsmc-adds-100b-to-arizona-factory-because-everyone-is-thirsty-for-chips/",
+     "comments": "",
+     "date": "2026-12-04T22:07:35Z",
+     "description": "You want chips? TSMC is going to pour another $100 billion into its new Arizona chip factory.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/TSMC-Wei-Getty.jpg?resize=1200,788"
+    },
+    {
+     "title": "OpenAI is restricting its independent evaluators, Apollo Research exec says",
+     "link": "https://techcrunch.com/2026/12/04/openai-is-restricting-its-independent-evaluators-apollo-research-exec-says/",
+     "comments": "",
+     "date": "2026-12-04T21:02:42Z",
+     "description": "OpenAI's pilot for hosting independent evaluators in its lab is already running into complaints.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2297239919.jpg?resize=1200,800"
+    },
+    {
+     "title": "India gives global startup investors a clearer tax playbook after Tiger Global setback",
+     "link": "https://techcrunch.com/2026/12/04/india-gives-global-startup-investors-a-clearer-tax-playbook-after-tiger-global-setback/",
+     "comments": "",
+     "date": "2026-12-04T20:51:06Z",
+     "description": "Months of industry lobbying have led to clarity on how overseas investors claim tax treaty benefits in India.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/parliament-house-india-GettyImages-1257871032.jpg?w=1024"
+    },
+    {
+     "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+     "link": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+     "comments": "",
+     "date": "2026-12-04T18:52:15Z",
+     "description": "Jensen Huang went to Capitol Hill to shut down a chip-smuggling story and it had the opposite effect.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jensen_Huang_Stanford_2026-04-30_010_cropped.jpg?resize=901,1200"
+    },
+    {
+     "title": "No, Amazon didn’t lay off Goodreads’ entire engineering team (just some of them)",
+     "link": "https://techcrunch.com/2026/12/04/no-amazon-didnt-lay-off-goodreads-entire-engineering-team-just-some-of-them/",
+     "comments": "",
+     "date": "2026-12-04T14:29:53Z",
+     "description": "The layoffs at the popular book-tracking app have reignited longtime fears that Amazon will eventually abandon Goodreads.",
+     "image": "https://techcrunch.com/wp-content/uploads/2024/12/49688202642_09fd5ccc38_k.jpg?resize=1200,800"
+    },
+    {
+     "title": "Data centers and startups face big changes with new permitting bill",
+     "link": "https://techcrunch.com/2026/12/04/data-centers-and-startups-face-big-changes-with-new-permitting-bill/",
+     "comments": "",
+     "date": "2026-12-04T14:14:01Z",
+     "description": "The newly enacted Bipartisan American Affordability and Jobs Act (BAAJA) promises to dramatically change the permitting landscape for data centers and startups alike.",
+     "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861"
+    },
+    {
+     "title": "The biggest obstacle to runaway AI is paying for compute",
+     "link": "https://techcrunch.com/2026/12/04/the-biggest-obstacle-to-runaway-ai-is-paying-for-compute/",
+     "comments": "",
+     "date": "2026-12-04T13:00:00Z",
+     "description": "A surprisingly mundane obstacle may be keeping AI agents from spreading unchecked: finding and paying for the computing power they need to survive.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/10/ai-agent-bots-GettyImages-2243729307.jpg?resize=1200,800"
+    },
+    {
+     "title": "A former textile factory in Lithuania aims to become Europe’s largest tech campus",
+     "link": "https://techcrunch.com/2026/12/04/a-former-textile-factory-in-lithuania-aims-to-become-europes-largest-tech-campus/",
+     "comments": "",
+     "date": "2026-12-04T08:50:43Z",
+     "description": "Tech Zity Vilnius has officially opened its first two buildings in a former textile factory, as Lithuania's startup scene produces bigger companies in need of room to grow.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Tech-Zity-Vilnius.jpeg?w=1182"
+    }
+   ]
+  },
+  {
+   "source": "The Verge",
+   "stories": [
+    {
+     "title": "Chamberlain is giving itself a permanent license to your data and may use it to train AI",
+     "link": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+     "comments": "",
+     "date": "2026-12-04T23:32:35Z",
+     "description": "Chamberlain Group, the company behind the vast majority of garage door openers in the United States through its LiftMaster, MyQ, and Chamberlain brands, seems to be giving itself the right to reach into your home and do…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "TSMC breaks ground on fifth Arizona chipmaking plant",
+     "link": "https://www.theverge.com/gadgets/1050784/tsmc-us-chipmaking-groundbreaking-3nm",
+     "comments": "",
+     "date": "2026-12-04T22:57:28Z",
+     "description": "Taiwan Semiconductor Manufacturing Company (TSMC) broke ground on its fifth chipmaking facility in Arizona on Friday, CNBC and the Associated Press report. President Donald Trump joined major tech leaders, including…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307530.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "Drugs aren’t good for everyone",
+     "link": "https://www.theverge.com/tldr/1050779/dare-for-adults",
+     "comments": "",
+     "date": "2026-12-04T22:57:14Z",
+     "description": "You know, I had been hoping that someone else would write this, but it's been long enough and the field of journalism has contracted enough that it has occurred to me that I may be one of the few fuck-up party girls…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/gettyimages-2200924488.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "Ex-NASA contractor admits he tried to sell a stolen rover wheel on Facebook",
+     "link": "https://www.theverge.com/science/1050754/nasa-viper-moon-rover-stolen-wheel-facebook",
+     "comments": "",
+     "date": "2026-12-04T21:42:36Z",
+     "description": "Former NASA contractor Christopher Garcia pleaded guilty to theft of government property on Wednesday after stealing a rover wheel worth over $40,000, according to the US Attorney's Office for the Southern District of…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/nasa-viper-test-model-2.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "The Verge’s 2026 holiday gift guide",
+     "link": "https://www.theverge.com/gadgets/1026041/holiday-gift-guide-2026",
+     "comments": "",
+     "date": "2026-12-04T19:27:07Z",
+     "description": "Gift-giving isn't just about grabbing something solid under a determined spending limit. It's an expression of love, a way to show someone how well you really know them. That doesn't mean you have to do it all on your…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268757_2026_gift_guides_UNDER_25_CVirginia_MAIN_STILL0_09b4c3.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+     "link": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+     "comments": "",
+     "date": "2026-12-04T18:45:03Z",
+     "description": "President Donald Trump is sticking by embattled Nvidia CEO Jensen Huang - for now. Friday morning, after Huang's two-day grilling before the Senate Banking Committee, Trump told reporters that he came away from the…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "Apple’s latest entry-level AirPods are on sale for just $99 today",
+     "link": "https://www.theverge.com/gadgets/1050460/apple-airpods-5-earbuds-cyber-week-2026-deal-sale",
+     "comments": "",
+     "date": "2026-12-04T17:53:03Z",
+     "description": "Black Friday has come and gone, and with it, the excellent deal we saw on the AirPods Pro 3. However, if you missed your chance to pick up a set of wireless earbuds during the lengthy shopping holiday, the standard…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/268737_AirPods_5_AKrales_0125.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "Sonos adds iPhone home screen widgets to its iOS app",
+     "link": "https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets",
+     "comments": "",
+     "date": "2026-12-04T16:00:12Z",
+     "description": "After adding support for iOS' Live Activities in August, an update to the Sonos iPhone app earlier this week introduced three home screen widgets providing quick access to playback controls and favorites without having…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/sonos.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "The director of The Incredibles made a slick sci-fi caper for Netflix",
+     "link": "https://www.theverge.com/entertainment/1050313/ray-gunn-review-netflix",
+     "comments": "",
+     "date": "2026-12-04T16:00:00Z",
+     "description": "Few directors have had the impact on animation that Brad Bird has. His first three projects as director were The Iron Giant, The Incredibles, and Ratatouille, all of which left a lasting mark on the field, with a level…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Ray_Gunn_n_01_38_38_00.png?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "Jensen Huang’s testimony does not compute",
+     "link": "https://www.theverge.com/podcast/1050329/jensen-huangs-testimony-does-not-compute",
+     "comments": "",
+     "date": "2026-12-04T15:03:43Z",
+     "description": "Nvidia CEO Jensen Huang spent most of this week in Washington, DC, answering questions from members of Congress. Much of it was in a marathon private session that did not seem to appease lawmakers; the rest of it was a…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/VRG_VST_120426_Site.jpg?quality=90&strip=all&crop=0,0,100,100"
+    }
+   ]
+  },
+  {
+   "source": "Ars Technica",
+   "stories": [
+    {
+     "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+     "link": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+     "comments": "",
+     "date": "2026-12-04T22:52:03Z",
+     "description": "Large companies must offer a real person within 15 minutes or schedule a call.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-1152x648.jpg"
+    },
+    {
+     "title": "Canadian moron enrages LA Fire Department, gets nabbed by ICE after social media stunt",
+     "link": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/",
+     "comments": "https://arstechnica.com/tech-policy/2026/12/canadian-moron-enrages-la-fire-department-gets-nabbed-by-ice-after-social-media-stunt/#comments",
+     "date": "2026-12-04T22:14:15Z",
+     "description": "LA used 100+ people and 2 helicopters in search for man.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/influencer-la-river-1152x648-1796422261.jpg"
+    },
+    {
+     "title": "“Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing",
+     "link": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/",
+     "comments": "https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/#comments",
+     "date": "2026-12-04T21:12:07Z",
+     "description": "Jensen Huang wants to believe Nvidia did nothing wrong.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308082820-1024x648.jpg"
+    },
+    {
+     "title": "Robo-soldier startup imploding after co-founder firing, missed payrolls",
+     "link": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/",
+     "comments": "https://arstechnica.com/ai/2026/12/robo-soldier-startup-imploding-after-co-founder-firing-missed-payrolls/#comments",
+     "date": "2026-12-04T20:37:49Z",
+     "description": "Co-founder’s lawsuit accuses Foundation’s CEO of being a “serial fraudster.”",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Foundation-Future-Industries-founder-and-robot-with-flags-1152x648.jpg"
+    },
+    {
+     "title": "Chrome will stop trusting popular HTTPS certificates in March",
+     "link": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+     "comments": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/#comments",
+     "date": "2026-12-04T20:09:20Z",
+     "description": "Google is suddenly hitting the gas on post-quantum HTTPS.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2021/03/Chrome-Getty-1152x648.jpg"
+    },
+    {
+     "title": "Ars Live: How to make sure AI benefits society",
+     "link": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/",
+     "comments": "https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/#comments",
+     "date": "2026-12-04T19:48:39Z",
+     "description": "Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1296738401-1024x648.jpg"
+    },
+    {
+     "title": "Trump bafflingly wants MMR vaccine split; FDA is bafflingly pursuing it: Report",
+     "link": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/",
+     "comments": "https://arstechnica.com/health/2026/12/report-fda-actually-discussing-trumps-bonkers-idea-to-split-mmr-vaccine/#comments",
+     "date": "2026-12-04T19:39:23Z",
+     "description": "The idea of splitting the MMR into separate shots is based on anti-vaccine misinformation.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/08/GettyImages-2289379931-1152x648.jpg"
+    },
+    {
+     "title": "The European Space Agency is seeking its own human spaceflight program",
+     "link": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/",
+     "comments": "https://arstechnica.com/space/2026/12/the-european-space-agency-is-seeking-its-own-human-spaceflight-program/#comments",
+     "date": "2026-12-04T18:27:06Z",
+     "description": "\"There's a huge uncertainty for Europe if we want to continue exploring space with humans.\"",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2304012313-1152x648.jpg"
+    },
+    {
+     "title": "Robot dogs and drones win DARPA's disaster triage challenge",
+     "link": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/",
+     "comments": "https://arstechnica.com/science/2026/12/robot-dogs-and-drones-win-darpas-disaster-triage-challenge/#comments",
+     "date": "2026-12-04T17:37:42Z",
+     "description": "How a university team mixed people and tech to decide who needs treatment fast.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/dtc-finals-systems-competition-roboscout-cairo-ugv-smoke-high-res-Large-1152x648.jpeg"
+    },
+    {
+     "title": "Research roundup: 6 cool science stories we almost missed",
+     "link": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/",
+     "comments": "https://arstechnica.com/science/2026/12/research-roundup-6-cool-science-stories-we-almost-missed-8/#comments",
+     "date": "2026-12-04T17:10:18Z",
+     "description": "Plus: a bull and a donkey find forbidden love, Iron Age king was really a queen, and more.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/xylophone-1152x648.jpg"
+    },
+    {
+     "title": "Rocket Report: Iran phones a friend for ICBMs; Amazon shores up launch capacity",
+     "link": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/",
+     "comments": "https://arstechnica.com/space/2026/12/rocket-report-iran-phones-a-friend-for-icbms-amazon-shores-up-launch-capacity/#comments",
+     "date": "2026-12-04T16:16:49Z",
+     "description": "Northrop Grumman continues relying on SpaceX to launch its Cygnus cargo ship to the ISS.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/aniil_f9-1152x648-1796399244.jpg"
+    },
+    {
+     "title": "An unprecedented El Niño is making a bad climate situation worse",
+     "link": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/",
+     "comments": "https://arstechnica.com/science/2026/12/record-breaking-el-nino-could-wreak-havoc-well-into-2027/#comments",
+     "date": "2026-12-04T14:59:01Z",
+     "description": "The weather pattern could push nearly 50 million more people into food insecurity.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2017/10/12308593123_9123082aa1_k-1152x648.jpg"
+    },
+    {
+     "title": "Win hardware, collectibles, and more in the 2026 Ars Technica Charity Drive",
+     "link": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/",
+     "comments": "https://arstechnica.com/gaming/2026/12/win-hardware-collectibles-and-more-in-the-2026-ars-technica-charity-drive/#comments",
+     "date": "2026-12-04T12:00:10Z",
+     "description": "Help yourself to prizes by helping us raise money for good causes.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/charity-1152x648.jpg"
+    }
+   ]
+  },
+  {
+   "source": "Wired",
+   "stories": [
+    {
+     "title": "Jensen Huang’s Testimony Was an Embarrassment",
+     "link": "https://www.wired.com/story/jensen-huangs-testimony-was-an-embarrassment/",
+     "comments": "",
+     "date": "2026-12-04T16:00:00Z",
+     "description": "The reinstated Nvidia CEO came across as unrepentant, testy, and naive in congressional hearings this week. It’s time for him to go.",
+     "image": "https://media.wired.com/photos/6b11ead77e9470a00ed37db4/master/pass/Backchannel-Jensen-Testifies-2307466435-Business.jpg"
+    },
+    {
+     "title": "Uncrustables Is the Nvidia of Snacks",
+     "link": "https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks/",
+     "comments": "",
+     "date": "2026-12-04T15:39:27Z",
+     "description": "The popular Smucker’s pocket sandwich got a surprise shoutout during Jensen Huang’s congressional testimony. It makes more sense than you might think.",
+     "image": "https://media.wired.com/photos/6b12d4e46098fa78b7518756/master/pass/GettyImages-2307926243.jpg"
+    },
+    {
+     "title": "Researchers Posed as Insecure Teen Boys on TikTok. They Were Flooded With Looksmaxxing Content",
+     "link": "https://www.wired.com/story/researchers-posed-as-insecure-teen-boys-on-tiktok-they-were-flooded-with-looksmaxxing-content/",
+     "comments": "",
+     "date": "2026-12-04T12:00:00Z",
+     "description": "Thirteen-year-old boys with body anxiety are funneled into “rabbit holes of suicide and self-harm content,” according to a report from the Center for Countering Digital Harm.",
+     "image": "https://media.wired.com/photos/6b120fbd3d7bcd95c5d5fb80/master/pass/Funneled-Into-Looksmaxxing-Culture.jpg"
+    },
+    {
+     "title": "4 Best Alexa Speakers (2026): Echo Dot Max, Echo Show 11",
+     "link": "https://www.wired.com/gallery/best-alexa-and-amazon-echo-speakers/",
+     "comments": "",
+     "date": "2026-12-04T11:36:00Z",
+     "description": "I’ve rounded up the best smart speakers that let you talk to Alexa, from the popular Echo Dot to the new Echo Time.",
+     "image": "https://media.wired.com/photos/6b11a42704aa8330ddc9317c/master/pass/What%E2%80%99s-the-Best-Alexa-Speaker-for-You-.jpg"
+    },
+    {
+     "title": "AI Kids Toys Are Close to Extinction This Christmas",
+     "link": "https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/",
+     "comments": "",
+     "date": "2026-12-04T11:00:00Z",
+     "description": "Delisted on Amazon, soon to be banned in New York and California, and pivoting toward the elderly, AI toy makers don’t have much holiday cheer left.",
+     "image": "https://media.wired.com/photos/6b129ae328b0476d76c8d5c7/master/pass/GettyImages-2244624735.jpg"
+    },
+    {
+     "title": "CMF Speaker S and Speaker M Review: Pint-Sized Fun",
+     "link": "https://www.wired.com/review/cmf-speaker-s-cmf-speaker-m/",
+     "comments": "",
+     "date": "2026-12-04T11:00:00Z",
+     "description": "Nothing’s offshoot brand brings some much-needed color and customization to the sea of same-looking portable Bluetooth speakers.",
+     "image": "https://media.wired.com/photos/6b11a7efa0e3fb143548f1fd/master/pass/Review--CMF-Speaker-S-and-Speaker-M.jpg"
+    },
+    {
+     "title": "AI-Generated Math Is Littered With Problems. Humans Are Trying to Fix It With AI",
+     "link": "https://www.wired.com/story/ai-generated-math-problems-humans-fix-it/",
+     "comments": "",
+     "date": "2026-12-04T10:30:00Z",
+     "description": "Researchers have created a system dubbed HumanLean that can fact-check AI math solutions and ensure they’re easily digestible for humans.",
+     "image": "https://media.wired.com/photos/6b044bb153bb4d55d8bfbeda/master/pass/112326-AI%20Math%20Error.jpg"
+    },
+    {
+     "title": "The Geminid Meteor Shower Will Soon Be at Its Peak. Here’s How to Watch It",
+     "link": "https://www.wired.com/story/the-geminid-meteor-shower-will-soon-be-at-its-peak-heres-how-to-watch-it/",
+     "comments": "",
+     "date": "2026-12-04T10:00:00Z",
+     "description": "One of three major annual meteor showers, the Geminids come from an unusual asteroid, and at the peak, stargazers can expect to see up to 60 meteors an hour.",
+     "image": "https://media.wired.com/photos/6b1069fc1d11b12ad5ea627b/master/pass/1902962146"
+    },
+    {
+     "title": "Disney Plus Discount Codes: 52% Off December 2026",
+     "link": "https://www.wired.com/story/disney-plus-discounts/",
+     "comments": "",
+     "date": "2026-12-04T06:00:00Z",
+     "description": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
+     "image": "https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg"
+    },
+    {
+     "title": "Surfshark Promo Codes: 87% Off | December 2026",
+     "link": "https://www.wired.com/story/surfshark-coupon/",
+     "comments": "",
+     "date": "2026-12-04T06:00:00Z",
+     "description": "Save up to 87% with a Surfshark coupon code, 3 months of VPN free today, and more from WIRED.",
+     "image": "https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg"
+    },
+    {
+     "title": "Hoka Coupon Codes: 30% Off in December 2026",
+     "link": "https://www.wired.com/story/hoka-coupon-code/",
+     "comments": "",
+     "date": "2026-12-04T06:00:00Z",
+     "description": "Unlock free expedited shipping or 10% off with today’s Hoka discount codes, plus save up to 30% with the best discounts for December 2026.",
+     "image": "https://media.wired.com/photos/66ea076ea8e714f02ce0d63e/master/pass/WIRED-Coupons-15.jpg"
+    },
+    {
+     "title": "Lenovo Coupon Codes: 15% Off in December 2026",
+     "link": "https://www.wired.com/story/lenovo-coupon-code/",
+     "comments": "",
+     "date": "2026-12-04T06:00:00Z",
+     "description": "Whether you’re shopping for a ThinkPad, Yoga laptop, or Legion gaming PC, these Lenovo discount codes and promotions can help you save big on your next tech upgrade.",
+     "image": "https://media.wired.com/photos/67b63b909468ebbf8f0cbc77/master/pass/WIRED-Coupons-R2_8.png"
+    },
+    {
+     "title": "30% Off Canon Promo Codes | December 2026",
+     "link": "https://www.wired.com/story/canon-promo-code/",
+     "comments": "",
+     "date": "2026-12-04T06:00:00Z",
+     "description": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this December 2026.",
+     "image": "https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg"
+    },
+    {
+     "title": "30% VistaPrint Coupon & Promo Codes | December 2026",
+     "link": "https://www.wired.com/story/vistaprint-coupon-code/",
+     "comments": "",
+     "date": "2026-12-04T06:00:00Z",
+     "description": "From personalized gifts to business essentials, WIRED can help you save with our selection of VistaPrint promo codes.",
+     "image": "https://media.wired.com/photos/67b63b919468ebbf8f0cbc7a/master/pass/WIRED-Coupons-R2_9.png"
+    },
+    {
+     "title": "Verizon Promo Codes: $200 Verizon Gift Cards | December 2026",
+     "link": "https://www.wired.com/story/verizon-promo-code/",
+     "comments": "",
+     "date": "2026-12-04T06:00:00Z",
+     "description": "Ready for an upgrade? Apply our latest promotional codes today and choose a select service plan to score a discount with Verizon.",
+     "image": "https://media.wired.com/photos/66ea076e97780c31bf362cf9/master/pass/WIRED-Coupons-14.jpg"
+    }
+   ]
+  },
+  {
+   "source": "Engadget",
+   "stories": [
+    {
+     "title": "YouTube is cutting off AI music from subscription revenue",
+     "link": "https://www.engadget.com/2336963/youtube-is-cutting-off-ai-music-from-subscription-revenue/",
+     "comments": "",
+     "date": "2026-12-04T23:38:51Z",
+     "description": "YouTube isn't banning AI music, but it is taking a step down that path.",
+     "image": "https://www.engadget.com/img/gallery/youtube-is-cutting-off-ai-music-from-subscription-revenue/l-intro-1796426973.jpg"
+    },
+    {
+     "title": "Paramount sued for allegedly failing to protect employees from a data breach",
+     "link": "https://www.engadget.com/2336894/paramount-sued-for-allegedly-failing-to-protect-employees-from-a-data-breach/",
+     "comments": "",
+     "date": "2026-12-04T22:16:37Z",
+     "description": "A new class-action lawsuit claims a group called Inception stole 5.9 terabytes of the company's employee data.",
+     "image": "https://www.engadget.com/img/gallery/paramount-sued-for-allegedly-failing-to-protect-employees-from-a-data-breach/l-intro-1796422454.jpg"
+    },
+    {
+     "title": "Commodore (yes that one) just launched an old-school flip phone and a cellular service plan",
+     "link": "https://www.engadget.com/2336387/commodore-yes-that-one-just-launched-an-old-school-flip-phone-and-a-cellular-service-plan/",
+     "comments": "",
+     "date": "2026-12-04T18:31:49Z",
+     "description": "This is the same company behind some of the most iconic, though ancient, PCs of all time.",
+     "image": "https://www.engadget.com/img/gallery/commodore-yes-that-one-just-launched-an-old-school-flip-phone-and-a-cellular-service-plan/l-intro-1796408917.jpg"
+    },
+    {
+     "title": "US teens, and only teens, can have a 'Following' feed as a default on Instagram",
+     "link": "https://www.engadget.com/2336210/us-teens-and-only-teens-can-now-opt-out-of-the-instagram-algorithm/",
+     "comments": "",
+     "date": "2026-12-04T17:04:48Z",
+     "description": "Meta made the change as part of its multibillion-dollar settlement with state attorneys general.",
+     "image": "https://www.engadget.com/img/gallery/us-teens-and-only-teens-can-now-opt-out-of-the-instagram-algorithm/l-intro-1796428616.jpg"
+    },
+    {
+     "title": "NYC bans the fastest class of e-bikes",
+     "link": "https://www.engadget.com/2336160/nyc-bans-the-fastest-class-of-e-bikes/",
+     "comments": "",
+     "date": "2026-12-04T16:41:51Z",
+     "description": "The law will take effect in December 2029 and there will be a trade-in program for food delivery workers who use those models.",
+     "image": "https://www.engadget.com/img/gallery/nyc-bans-the-fastest-class-of-e-bikes/l-intro-1796402461.jpg"
+    },
+    {
+     "title": "Boox Picco just might be the no-frills tiny ereader of my dreams",
+     "link": "https://www.engadget.com/2334595/boox-picco-just-might-be-the-no-frills-tiny-ereader-of-my-dreams/",
+     "comments": "",
+     "date": "2026-12-04T14:30:00Z",
+     "description": "The Boox Picco is an ereader you really can take anywhere.",
+     "image": "https://www.engadget.com/img/gallery/boox-picco-just-might-be-the-no-frills-tiny-ereader-of-my-dreams/l-intro-1796301914.jpg"
+    },
+    {
+     "title": "Samsung Odyssey G8 6K review: When more pixels don't make for a better gaming monitor",
+     "link": "https://www.engadget.com/2335006/samsung-odyssey-g8-6k-review/",
+     "comments": "",
+     "date": "2026-12-04T13:30:00Z",
+     "description": "This version of the Odyssey G8 is the first 6K gaming monitor, but far from the best one today.",
+     "image": "https://www.engadget.com/img/gallery/samsung-odyssey-g8-6k-review-when-more-pixels-dont-make-for-a-better-gaming-monitor/l-intro-1796316678.jpg"
+    },
+    {
+     "title": "Meta opens up WhatsApp group chats to third-party EU message apps",
+     "link": "https://www.engadget.com/2335812/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/",
+     "comments": "",
+     "date": "2026-12-04T11:32:04Z",
+     "description": "Meta is allowing people to join WhatsApp multi-party chats from external apps for the first time.",
+     "image": "https://www.engadget.com/img/gallery/meta-opens-up-whatsapp-group-chats-to-third-party-eu-message-apps/l-intro-1796383578.jpg"
+    },
+    {
+     "title": "NVIDIA CEO Jensen Huang reportedly had high-level US security clearance",
+     "link": "https://www.engadget.com/2335797/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/",
+     "comments": "",
+     "date": "2026-12-04T10:31:34Z",
+     "description": "Jensen Huang was reportedly granted a highly restricted security clearance that gave him access to US nuclear secrets.",
+     "image": "https://www.engadget.com/img/gallery/nvidia-ceo-jensen-huang-reportedly-had-high-level-us-security-clearance/l-intro-1796380217.jpg"
+    },
+    {
+     "title": "DoorDash confirms user data was lost in AI-enabled data breach",
+     "link": "https://www.engadget.com/2335781/doordash-confirms-user-data-was-lost-in-ai-enabled-data-breach/",
+     "comments": "",
+     "date": "2026-12-04T09:20:18Z",
+     "description": "It's the latest big organization to lose user data thanks to an AI-enabled hack.",
+     "image": "https://www.engadget.com/img/gallery/doordash-confirms-ai-assisted-data-breach/l-intro-1796375711.jpg"
+    }
+   ]
+  }
+ ],
+ "failed_feeds": []
+}
