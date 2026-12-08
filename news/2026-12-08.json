@@ -1,11 +1,35 @@
 {
  "date": "2026-12-08",
- "generated": "2026-12-08T02:29:13Z",
- "window_start": "2026-12-07T02:29:13Z",
+ "generated": "2026-12-08T11:03:44Z",
+ "window_start": "2026-12-07T11:03:44Z",
  "sections": [
   {
    "source": "Hacker News",
    "stories": [
+    {
+     "title": "Ten years ago I asked HN for help",
+     "link": "https://news.ycombinator.com/item?id=50805617",
+     "comments": "https://news.ycombinator.com/item?id=50805617",
+     "date": "2026-12-08T08:17:34Z",
+     "description": "",
+     "image": ""
+    },
+    {
+     "title": "Jeveration: A frozen vision-language model –> 512 px image as one decision",
+     "link": "https://carol-lyh.github.io/Jeveration/",
+     "comments": "https://news.ycombinator.com/item?id=50805459",
+     "date": "2026-12-08T07:54:20Z",
+     "description": "A frozen vision-language model returns a whole image as one decision in a single forward pass, 122x faster than Janus-Pro-7B.",
+     "image": "https://carol-lyh.github.io/Jeveration/assets/social-card.jpg"
+    },
+    {
+     "title": "Zeit AI (YC S24) is hiring a product engineer (London)",
+     "link": "https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593",
+     "comments": "https://news.ycombinator.com/item?id=50805124",
+     "date": "2026-12-08T07:00:38Z",
+     "description": "Build agent workflows end to end at Zeit AI (YC S24): own what you ship, work directly with customers, and figure out how agents and people work together. Full-stack TypeScript.",
+     "image": "https://app.ashbyhq.com/api/images/org-theme-logo/a043338c-6ba8-4eab-89f9-81f6a113f2b3/ecffc457-1a93-4b3d-bd25-68f848439c38/b32b374f-4077-49e9-812e-0f10d545b510.png"
+    },
     {
      "title": "Neural Deformable Optimizer: a learned iterative solver for cloth simulation",
      "link": "https://zhoujingyu.com/nedo/",
@@ -13,14 +37,6 @@
      "date": "2026-12-08T02:03:23Z",
      "description": "We introduce Neural Deformable Optimizer (NeDO), a learned iterative solver for cloth simulation. It is capable of iteratively minimizing the incremental potential of implicit Euler, so numerical techniques such as…",
      "image": "https://zhoujingyu.com/_astro/teaser.Crl0aK6m_Z2npFLh.jpeg"
-    },
-    {
-     "title": "Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows",
-     "link": "https://postbirdapp.com/",
-     "comments": "https://news.ycombinator.com/item?id=50803342",
-     "date": "2026-12-08T01:55:52Z",
-     "description": "Cross-platform PostgreSQL GUI client powered by Electrobun & Bun. Lightweight, instant startup, MIT open source.",
-     "image": "https://postbirdapp.com/assets/og-image.png"
     },
     {
      "title": "Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'",
@@ -31,20 +47,12 @@
      "image": "https://techcrunch.com/wp-content/uploads/2026/11/allstate-GettyImages-2291452807-Medium-1.jpeg?w=640"
     },
     {
-     "title": "Sidewalk Archive: How has ordinary life changed since the earliest films?",
-     "link": "https://www.sidewalkarchive.com",
-     "comments": "https://news.ycombinator.com/item?id=50802780",
-     "date": "2026-12-08T00:42:03Z",
-     "description": "How has ordinary life in cities changed since the earliest surviving motion pictures? 620 archival street films, 170 cities across 58 countries, and 4,751 box-verified pedestrians.",
-     "image": "https://www.sidewalkarchive.com/media/og-card.png"
-    },
-    {
-     "title": "Building a theorem prover in pure TypeScript Types and proving Riemann with it",
-     "link": "https://github.com/FrickHazard/typescript-riemann-hypothesis",
-     "comments": "https://news.ycombinator.com/item?id=50802686",
-     "date": "2026-12-08T00:30:19Z",
-     "description": "Proving the Riemann Hypothesis in Typescript type system - FrickHazard/typescript-riemann-hypothesis",
-     "image": "https://opengraph.githubassets.com/5173e9b3ba1385df8e34c5781b821828f21ffc5c3cbac3afa88771fc15445fba/FrickHazard/typescript-riemann-hypothesis"
+     "title": "Finding a zero-day RCE in Zoom's custom video codec",
+     "link": "https://mrbruh.com/zoom/",
+     "comments": "https://news.ycombinator.com/item?id=50803168",
+     "date": "2026-12-08T01:32:55Z",
+     "description": "How I found a still-unpatched buffer overflow in Zoom's in-house H.264 video decoder, and how Zoom closed the report as Informative.",
+     "image": ""
     },
     {
      "title": "Beyond the Theorem Economy",
@@ -53,6 +61,30 @@
      "date": "2026-12-07T23:56:19Z",
      "description": "",
      "image": ""
+    },
+    {
+     "title": "The life and times of \"Colorless green ideas sleep furiously\"",
+     "link": "https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/",
+     "comments": "https://news.ycombinator.com/item?id=50802361",
+     "date": "2026-12-07T23:50:44Z",
+     "description": "",
+     "image": ""
+    },
+    {
+     "title": "Let's Make a Theremin",
+     "link": "https://blog.coredump.cx/p/lets-make-a-theremin",
+     "comments": "https://news.ycombinator.com/item?id=50802312",
+     "date": "2026-12-07T23:45:13Z",
+     "description": "Amaze your guests, confuse your pets, annoy your entire family.",
+     "image": "https://substackcdn.com/image/fetch/$s_!KGQM!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.4947:0.5907:2.02!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F1e78b4f6-2055-4218-888f-ebeb4e653199_2500x2171.jpeg"
+    },
+    {
+     "title": "Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures",
+     "link": "https://twitter.com/__alpoge__/status/2130080183470411888",
+     "comments": "https://news.ycombinator.com/item?id=50802204",
+     "date": "2026-12-07T23:34:06Z",
+     "description": "a couple days after grh an anonymous-for-now colleague and i obtained the following heavily heavily using Claude. 1. abc (over number fields, uniform, optimal to first order, Szpiro, …) 2. effective Roth (subspace, …)…",
+     "image": "https://pbs.twimg.com/profile_images/1824948681877155840/VqVHY3gF_400x400.jpg"
     },
     {
      "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
@@ -93,44 +125,28 @@
      "date": "2026-12-07T18:46:09Z",
      "description": "",
      "image": ""
-    },
-    {
-     "title": "Ask HN: Is Learning a Waste of Time?",
-     "link": "https://news.ycombinator.com/item?id=50797973",
-     "comments": "https://news.ycombinator.com/item?id=50797973",
-     "date": "2026-12-07T17:37:36Z",
-     "description": "",
-     "image": ""
-    },
-    {
-     "title": "Converge (YC S23) is hiring a product engineer (NYC)",
-     "link": "https://www.runconverge.com/careers/product-engineer",
-     "comments": "https://news.ycombinator.com/item?id=50797518",
-     "date": "2026-12-07T17:01:25Z",
-     "description": "Build agents that buy and scale ads for consumer brands. Full-stack product role in NYC, working directly with the founders and customers.",
-     "image": "https://www.runconverge.com/assets/og-image.png"
-    },
-    {
-     "title": "They are vibecoding in the field",
-     "link": "https://fig.blue/posts/they-are-vibecoding-in-the-field/",
-     "comments": "https://news.ycombinator.com/item?id=50797510",
-     "date": "2026-12-07T17:00:54Z",
-     "description": "",
-     "image": ""
-    },
-    {
-     "title": "GitHub needs collective moderation primitives",
-     "link": "https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives",
-     "comments": "https://news.ycombinator.com/item?id=50797440",
-     "date": "2026-12-07T16:54:26Z",
-     "description": "",
-     "image": "https://blog.yossarian.net/assets/me.jpg"
     }
    ]
   },
   {
    "source": "TechCrunch",
    "stories": [
+    {
+     "title": "Inco AI wants to speed up AI inference using, you guessed it, AI agents",
+     "link": "https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/",
+     "comments": "",
+     "date": "2026-12-08T11:00:00Z",
+     "description": "Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting…",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/inco-ai.jpg?resize=1200,800"
+    },
+    {
+     "title": "Move other lithium-ion. Thermal batteries are heating up.",
+     "link": "https://techcrunch.com/2026/12/08/move-other-lithium-ion-thermal-batteries-are-heating-up/",
+     "comments": "",
+     "date": "2026-12-08T11:00:00Z",
+     "description": "EarthEn says its thermal batteries could power industry and data centers alike at a cost that makes them cost competitive with lithium-ion batteries.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/earthen-thermal-battery.jpg?resize=1200,800"
+    },
     {
      "title": "Instinct and DoorDash team up for agent-led deliveries",
      "link": "https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/",
@@ -234,22 +250,6 @@
      "date": "2026-12-07T14:33:53Z",
      "description": "Data breach notification service Have I Been Pwned received a copy of the stolen data, which contained names, home and email addresses, and phone numbers.",
      "image": "https://techcrunch.com/wp-content/uploads/2026/12/doordash-2297313981.jpg?resize=1200,912"
-    },
-    {
-     "title": "LG’s battery business resumes partial production after cyberattack",
-     "link": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
-     "comments": "",
-     "date": "2026-12-07T14:18:44Z",
-     "description": "LG Energy Solution has restarted seven of its 15 manufacturing facilities, after a cyberattack forced a worldwide production shutdown.",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/07/JVFacilityOverhead2_29.jpg?resize=1200,668"
-    },
-    {
-     "title": "Tesla, SpaceX call off merger over disagreements on valuation",
-     "link": "https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/",
-     "comments": "",
-     "date": "2026-12-07T14:09:15Z",
-     "description": "Tesla said it is also dissolving its special committee that was formed to handle the merger.",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/06/gwynne-shotwell-spacex.jpg?resize=1200,801"
     }
    ]
   },
@@ -344,7 +344,7 @@
     {
      "title": "NASA's Roman telescope opens its eyes to an infinitude of galactic wonders",
      "link": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/",
-     "comments": "",
+     "comments": "https://arstechnica.com/space/2026/12/nasas-roman-telescope-opens-its-eyes-to-an-infinitude-of-galactic-wonders/#comments",
      "date": "2026-12-08T02:25:21Z",
      "description": "\"I think you'll just be left in a state of wonder at what is out there.\"",
      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/2000x1244-1152x648-1796695395.jpg"
@@ -451,98 +451,138 @@
    "source": "Wired",
    "stories": [
     {
-     "title": "Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight",
-     "link": "https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/",
+     "title": "Yoto Player and Yoto Mini 4th Gen Review (2026): More Convenient Than Ever",
+     "link": "https://www.wired.com/review/yoto-player-mini-4th-gen/",
      "comments": "",
-     "date": "2026-12-08T00:15:08Z",
-     "description": "In congressional testimony released Monday, Tim Teter offered a more cautious account than Jensen Huang of Nvidia’s efforts to comply with US export controls.",
-     "image": "https://media.wired.com/photos/6b173000b057655168ceca47/master/pass/7-Times-Nvidias-Top-Lawyer-Contradicted-Jensen-Huang-Business-2307294462.jpg"
+     "date": "2026-12-08T11:00:00Z",
+     "description": "Yoto’s fourth-generation speakers make your kids’ favorite audio easier to access than ever, even if you forget the cards at home.",
+     "image": "https://media.wired.com/photos/6b176c39beef23d29880dde6/master/pass/Review--Yoto-Player-and-Yoto-Mini-(4th-Gen).jpg"
     },
     {
-     "title": "The Farmer’s Dog First Impressions (2026): An Express Ticket to the Clean Plate Club",
-     "link": "https://www.wired.com/story/farmers-dog-food-treats-review-impressions/",
+     "title": "The Data Center Industry Promises It’s Going to Do Better",
+     "link": "https://www.wired.com/story/data-center-industry-promises-water-energy/",
      "comments": "",
-     "date": "2026-12-07T22:01:05Z",
-     "description": "My goldendoodle Howie is seldom excited about food. The Farmer’s Dog changed that.",
-     "image": "https://media.wired.com/photos/6b171b10a9841dfc07b9aac6/master/pass/First-Impressions--The-Farmer%E2%80%99s-Dog-Is-a-Ticket-to-Clean-Plate-Club.jpg"
+     "date": "2026-12-08T11:00:00Z",
+     "description": "A major trade group is requiring members to sign pledges on energy and water use as the industry faces growing public pushback.",
+     "image": "https://media.wired.com/photos/6b17e2a19a266a7cd6029eea/master/pass/data%20center%20do%20better.jpg"
     },
     {
-     "title": "NASA’s First Roman Space Telescope Images Usher in New Era of Astronomy",
-     "link": "https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/",
+     "title": "A Soldier Made $400,000 Betting on the Maduro Raid. Now He’s Going on Trial",
+     "link": "https://www.wired.com/story/the-first-prediction-market-insider-trading-trial-starts-today/",
      "comments": "",
-     "date": "2026-12-07T21:50:54Z",
-     "description": "Some astronomers were brought to tears by the new images, which they say show how “extraordinarily beautiful the universe really is.”",
-     "image": "https://media.wired.com/photos/6b171afe79f5cdf39d90326e/master/pass/Roman%20Carina%20Cosmic%20Cliffs%20Close-Up.jpg"
+     "date": "2026-12-08T10:30:00Z",
+     "description": "A jury will decide if special forces soldier Gannon Ken Van Dyke broke insider trading laws by betting on military actions on Polymarket. Whatever the verdict, it’s a landmark trial.",
+     "image": "https://media.wired.com/photos/6b16f75852995c4e19779136/master/pass/First-Prediction-Market-Insider-Trading-Trial-Business-2308159837.jpg"
     },
     {
-     "title": "Trump’s DOJ Has Been Cagey About Its Controversial TikTok Deal for Months",
-     "link": "https://www.wired.com/story/trumps-doj-has-been-cagey-about-its-controversial-tiktok-deal-for-months/",
+     "title": "An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing",
+     "link": "https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/",
      "comments": "",
-     "date": "2026-12-07T19:39:53Z",
-     "description": "The DOJ kept the full details of its deal with TikTok under wraps—even from a federal judge. It only revealed them by quietly updating a press release, WIRED found.",
-     "image": "https://media.wired.com/photos/6b16d4a893c850be093b13ec/master/pass/GettyImages-2306564296.jpg"
+     "date": "2026-12-08T08:53:06Z",
+     "description": "Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.",
+     "image": "https://media.wired.com/photos/6b1742fd2656b6b1127a702a/master/pass/Ex-Anthropic-Safety-Researcher-AI-Startup-Business.jpg"
     },
     {
-     "title": "How a Secret Longevity Project in Bhutan Fell Apart",
-     "link": "https://www.wired.com/story/bhutan-secret-longevity-project-fell-apart/",
+     "title": "Home Depot Promo Codes: 30% Off in December 2026",
+     "link": "https://www.wired.com/story/home-depot-promo-code/",
      "comments": "",
-     "date": "2026-12-07T12:00:00Z",
-     "description": "The Gelephu Frontier was supposed to be a place where startups could enjoy loose regulations and low taxes to test anti-aging treatments, but it never got off the ground.",
-     "image": "https://media.wired.com/photos/6b12d2e516e27269a0832e62/master/pass/112726-Bhutan%20Bitcoin%20City.jpg"
+     "date": "2026-12-08T06:00:00Z",
+     "description": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.",
+     "image": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png"
     },
     {
-     "title": "Astronomers Release the Most Detailed 3D Map of the Milky Way",
-     "link": "https://www.wired.com/story/most-detailed-3d-milky-way-map/",
+     "title": "Ulta Promo Codes: Up to 20% Off in December 2026",
+     "link": "https://www.wired.com/story/ulta-coupon/",
      "comments": "",
-     "date": "2026-12-07T11:30:00Z",
-     "description": "A collection of 1.5 trillion observations provides an unprecedented view of the galaxy, revealing thousands of new exoplanets, dozens of black holes, and millions of stars.",
-     "image": "https://media.wired.com/photos/6b11ef9a976a1b539989647f/master/pass/V%C3%ADa%20L%C3%A1ctea%20Mapa%20ESA%20ok.jpg"
+     "date": "2026-12-08T06:00:00Z",
+     "description": "Shop the latest beauty trends and save big using an Ulta promo code for beauty tech, makeup, and more.",
+     "image": "https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png"
     },
     {
-     "title": "Eli Lilly’s New Obesity Drug Led to More Weight Loss Than Zepbound",
-     "link": "https://www.wired.com/story/eli-lillys-new-obesity-drug-led-to-more-weight-loss-than-zepbound/",
+     "title": "LG Promo Code: 20% Off for December 2026",
+     "link": "https://www.wired.com/story/lg-promo-code/",
      "comments": "",
-     "date": "2026-12-07T11:30:00Z",
-     "description": "The drugmaker plans to submit retatrutide for FDA approval in early 2027.",
-     "image": "https://media.wired.com/photos/6b16747b5a299417ef192526/master/pass/GettyImages-2243677133%20(1).jpg"
+     "date": "2026-12-08T06:00:00Z",
+     "description": "Save 20% with an LG promo code today, plus up to $1,000 off appliances, 40% off bestselling TVs and monitors.",
+     "image": "https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png"
     },
     {
-     "title": "The Potential Case—Sorry, Cases—Against Jensen Huang",
-     "link": "https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/",
+     "title": "Chewy Promo Codes: 50% Off December 2026",
+     "link": "https://www.wired.com/story/chewy-promo-code/",
      "comments": "",
-     "date": "2026-12-07T11:00:00Z",
-     "description": "Revelations in the Nvidia CEO’s congressional testimony, combined with a late SEC filing, add up to an incredible amount of legal exposure for Huang. WIRED digs in.",
-     "image": "https://media.wired.com/photos/6b161987351dff3df30c7a21/master/pass/WIRED-jensen-elena-lacey.jpg"
+     "date": "2026-12-08T06:00:00Z",
+     "description": "Explore Chewy coupon codes for $30 off, $20 off your first order of $49, 50% off pet food, and more December 2026 discounts.",
+     "image": "https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg"
     },
     {
-     "title": "ICE Admits It Paused Training That Top Officials Swore Under Oath Was Happening",
-     "link": "https://www.wired.com/story/ice-admits-it-paused-training-that-top-officials-swore-under-oath-was-happening/",
+     "title": "Dell Coupon Codes: 20% Off for December 2026",
+     "link": "https://www.wired.com/story/dell-coupon-code/",
      "comments": "",
-     "date": "2026-12-07T11:00:00Z",
-     "description": "DHS and ICE officials told Congress that new officers were being trained on the job. ICE now says that program was paused at the time.",
-     "image": "https://media.wired.com/photos/6b13267780b8f5bc425d675a/master/pass/GettyImages-2243659898.jpg"
+     "date": "2026-12-08T06:00:00Z",
+     "description": "Get 20% off with verified Dell promo code, plus today’s coupons for up to $600 off laptops, Alienware monitors, and all things tech.",
+     "image": "https://media.wired.com/photos/66ea076e571d60947a48460b/master/pass/WIRED-Coupons-16.jpg"
     },
     {
-     "title": "The Best Portable CD Players (2026)",
-     "link": "https://www.wired.com/story/best-portable-cd-player/",
+     "title": "50% Off DoorDash Promo Code | December 2026",
+     "link": "https://www.wired.com/story/doordash-promo-code/",
      "comments": "",
-     "date": "2026-12-07T11:00:00Z",
-     "description": "Because it’s never been a better time to go analog.",
-     "image": "https://media.wired.com/photos/6b134ffd556b0d91ff1b8718/master/pass/The-Best-Portable-CD-Players.jpg"
+     "date": "2026-12-08T06:00:00Z",
+     "description": "Explore today’s top DoorDash promo codes for $25 off your first order, free delivery, and 50% off DashPass for students and select users.",
+     "image": "https://media.wired.com/photos/66ea0770c0b39dc87b71207a/master/pass/WIRED-Coupons-10.jpg"
     },
     {
-     "title": "Best Organic Mattresses (2026): Certified Nontoxic, Natural Sleep",
-     "link": "https://www.wired.com/story/the-best-organic-mattresses/",
+     "title": "Paramount+ Coupon Codes and Deals for 2026",
+     "link": "https://www.wired.com/story/paramount-plus-coupon-code/",
      "comments": "",
-     "date": "2026-12-07T10:38:00Z",
-     "description": "These natural, organic mattresses are eco-friendly alternatives to conventional models and just as comfortable.",
-     "image": "https://media.wired.com/photos/6a6d33f7640d970a7cb35f75/master/pass/The-Best-Organic-Mattresses.jpg"
+     "date": "2026-12-08T06:00:00Z",
+     "description": "Save on streaming with the latest Paramount+ promo codes and deals, including 50% off subscriptions, free trials, and more.",
+     "image": "https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png"
+    },
+    {
+     "title": "Peacock Promo Codes: 40% Off December 2026",
+     "link": "https://www.wired.com/story/peacock-promo-code/",
+     "comments": "",
+     "date": "2026-12-08T06:00:00Z",
+     "description": "Stream your favorite shows for up to $80 off in December 2026, and save on subscription plans with the latest Peacock TV coupons from WIRED.",
+     "image": "https://media.wired.com/photos/66ea03340e63ccab6b8add4b/master/pass/WIRED-Coupons-1.jpg"
+    },
+    {
+     "title": "Wayfair Coupons: Up to 80% Off December 2026",
+     "link": "https://www.wired.com/story/wayfair-promo-code/",
+     "comments": "",
+     "date": "2026-12-08T06:00:00Z",
+     "description": "Get 10% off with Wayfair promo code, up to 80% off furniture, and more top coupons.",
+     "image": "https://media.wired.com/photos/67b63b969468ebbf8f0cbc7d/master/pass/WIRED-Coupons-R2_5.png"
+    },
+    {
+     "title": "NordVPN Coupons: 75% Off + 3 Months Free",
+     "link": "https://www.wired.com/story/nordvpn-coupon/",
+     "comments": "",
+     "date": "2026-12-08T06:00:00Z",
+     "description": "Save up to 77% on 2-year plans and get 3 free months with our NordVPN discount codes.",
+     "image": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg"
+    },
+    {
+     "title": "Nike Promo Codes and Discounts: 30% for December 2026",
+     "link": "https://www.wired.com/story/nike-promo-code/",
+     "comments": "",
+     "date": "2026-12-08T06:00:00Z",
+     "description": "Check out our deals for Nike this December 2026, including 15% off select purchases.",
+     "image": "https://media.wired.com/photos/66ea076ea6cbbaa16c12af30/master/pass/WIRED-Coupons-12.jpg"
     }
    ]
   },
   {
    "source": "Engadget",
    "stories": [
+    {
+     "title": "WhatsApp adds 'Scam Alert' feature that can flag fraudulent messages",
+     "link": "https://www.engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/",
+     "comments": "",
+     "date": "2026-12-08T05:00:00Z",
+     "description": "The feature relies on an on-device model to detect potential scams.",
+     "image": "https://www.engadget.com/img/gallery/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/l-intro-1796679321.jpg"
+    },
     {
      "title": "One WhatsApp setting could be slowly filling up your phone",
      "link": "https://www.engadget.com/2335541/whatsapp-auto-download-media-setting-filling-up-phone/",
@@ -654,14 +694,6 @@
      "date": "2026-12-07T18:15:00Z",
      "description": "Wondering if a 144Hz or 240Hz gaming monitor is worth it? See how refresh rates, GPU limits and Windows 11 settings affect your games.",
      "image": "https://www.engadget.com/img/gallery/why-your-gaming-monitors-refresh-rate-matters-and-how-fast-does-it-need-to-be/l-intro-1796323375.jpg"
-    },
-    {
-     "title": "The Light Phone III now has a third-party library of apps and tools",
-     "link": "https://www.engadget.com/2338199/the-light-phone-iii-now-has-a-third-party-library-of-apps-and-tools/",
-     "comments": "",
-     "date": "2026-12-07T17:55:41Z",
-     "description": "This includes an internet radio and NYC subway tracker.",
-     "image": "https://www.engadget.com/img/gallery/the-light-phone-iii-now-has-a-third-party-library-of-apps-and-tools/l-intro-1796666081.jpg"
     }
    ]
   }

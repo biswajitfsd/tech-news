@@ -1,20 +1,26 @@
 # Tech News — 2026-12-08
 
-Stories published between 2026-12-07 02:29 and 2026-12-08 02:29 UTC.
+Stories published between 2026-12-07 11:03 and 2026-12-08 11:03 UTC.
 
 ## Hacker News
 
+- [Ten years ago I asked HN for help](https://news.ycombinator.com/item?id=50805617) — 08:17 UTC
+- [Jeveration: A frozen vision-language model –> 512 px image as one decision](https://carol-lyh.github.io/Jeveration/) — 07:54 UTC
+  A frozen vision-language model returns a whole image as one decision in a single forward pass, 122x faster than Janus-Pro-7B.
+- [Zeit AI (YC S24) is hiring a product engineer (London)](https://jobs.ashbyhq.com/zeit-ai/92c655b7-3369-4a8d-8bff-07c53beda593) — 07:00 UTC
+  Build agent workflows end to end at Zeit AI (YC S24): own what you ship, work directly with customers, and figure out how agents and people work together. Full-stack TypeScript.
 - [Neural Deformable Optimizer: a learned iterative solver for cloth simulation](https://zhoujingyu.com/nedo/) — 02:03 UTC
   We introduce Neural Deformable Optimizer (NeDO), a learned iterative solver for cloth simulation. It is capable of iteratively minimizing the incremental potential of implicit Euler, so numerical techniques such as…
-- [Show HN: Postbird – Lightweight Postgres GUI for Mac, Linux and Windows](https://postbirdapp.com/) — 01:55 UTC
-  Cross-platform PostgreSQL GUI client powered by Electrobun & Bun. Lightweight, instant startup, MIT open source.
 - [Allstate CEO: widespread tech outage was 'necessary' and done 'intentionally'](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/) — 01:43 UTC
   In an internal video obtained by TechCrunch, Allstate’s leadership discussed security threats but stopped short of confirming a cyberattack.
-- [Sidewalk Archive: How has ordinary life changed since the earliest films?](https://www.sidewalkarchive.com) — 00:42 UTC
-  How has ordinary life in cities changed since the earliest surviving motion pictures? 620 archival street films, 170 cities across 58 countries, and 4,751 box-verified pedestrians.
-- [Building a theorem prover in pure TypeScript Types and proving Riemann with it](https://github.com/FrickHazard/typescript-riemann-hypothesis) — 00:30 UTC
-  Proving the Riemann Hypothesis in Typescript type system - FrickHazard/typescript-riemann-hypothesis
+- [Finding a zero-day RCE in Zoom's custom video codec](https://mrbruh.com/zoom/) — 01:32 UTC
+  How I found a still-unpatched buffer overflow in Zoom's in-house H.264 video decoder, and how Zoom closed the report as Informative.
 - [Beyond the Theorem Economy](https://davidbessis.substack.com/p/beyond-the-theorem-economy) — 23:56 UTC
+- [The life and times of "Colorless green ideas sleep furiously"](https://thereader.mitpress.mit.edu/the-life-and-times-of-colorless-green-ideas-sleep-furiously/) — 23:50 UTC
+- [Let's Make a Theremin](https://blog.coredump.cx/p/lets-make-a-theremin) — 23:45 UTC
+  Amaze your guests, confuse your pets, annoy your entire family.
+- [Alpöge claims proofs for ABC, Vojta, and other major number theory conjectures](https://twitter.com/__alpoge__/status/2130080183470411888) — 23:34 UTC
+  a couple days after grh an anonymous-for-now colleague and i obtained the following heavily heavily using Claude. 1. abc (over number fields, uniform, optimal to first order, Szpiro, …) 2. effective Roth (subspace, …)…
 - [21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets](https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/) — 21:20 UTC
   CVE-2026-139281 lets crafted IPv6 packets bypass stateful Linux firewall rules. See affected kernels, distributions, patches, and workarounds.
 - [Unprivileged users can hijack TCP ports on Linux kernels since 4.11](https://www.openwall.com/lists/oss-security/2026/12/07/3) — 21:06 UTC
@@ -23,14 +29,13 @@ Stories published between 2026-12-07 02:29 and 2026-12-08 02:29 UTC.
 - [Show HN: I found a dead Microsoft URL on a $3 shirt and registered it](https://defyallchallenges.com/) — 19:11 UTC
   A URL on the back of a Microsoft Visual Studio conference T-shirt, a $3 thrift store find, and the domain nobody owned.
 - [Thank You HN: Six Years of Mathematics](https://news.ycombinator.com/item?id=50798828) — 18:46 UTC
-- [Ask HN: Is Learning a Waste of Time?](https://news.ycombinator.com/item?id=50797973) — 17:37 UTC
-- [Converge (YC S23) is hiring a product engineer (NYC)](https://www.runconverge.com/careers/product-engineer) — 17:01 UTC
-  Build agents that buy and scale ads for consumer brands. Full-stack product role in NYC, working directly with the founders and customers.
-- [They are vibecoding in the field](https://fig.blue/posts/they-are-vibecoding-in-the-field/) — 17:00 UTC
-- [GitHub needs collective moderation primitives](https://blog.yossarian.net/2026/12/07/github-needs-collective-moderation-primitives) — 16:54 UTC
 
 ## TechCrunch
 
+- [Inco AI wants to speed up AI inference using, you guessed it, AI agents](https://techcrunch.com/2026/12/08/inco-ai-wants-to-speed-up-ai-inference-using-you-guessed-it-ai-agents/) — 11:00 UTC
+  Inco, a six-month-old startup that just raised $45 million, uses AI agents to make other AI run faster and cheaper, but because the chips it needs are expensive and its research is free for anyone to use, it's betting…
+- [Move other lithium-ion. Thermal batteries are heating up.](https://techcrunch.com/2026/12/08/move-other-lithium-ion-thermal-batteries-are-heating-up/) — 11:00 UTC
+  EarthEn says its thermal batteries could power industry and data centers alike at a cost that makes them cost competitive with lithium-ion batteries.
 - [Instinct and DoorDash team up for agent-led deliveries](https://techcrunch.com/2026/12/07/instinct-and-doordash-team-up-for-agent-led-deliveries/) — 23:21 UTC
   Want AI to order a burrito for you? A new partnership between Instinct and DoorDash threatens to bring a new level of automation to food delivery.
 - [Allstate CEO says widespread tech outage was ‘necessary’ and done ‘intentionally’](https://techcrunch.com/2026/12/07/allstate-ceo-says-widespread-tech-outage-was-necessary-and-done-intentionally/) — 21:52 UTC
@@ -57,10 +62,6 @@ Stories published between 2026-12-07 02:29 and 2026-12-08 02:29 UTC.
   Letterboxd, a popular social platform where users can rate and discuss films, will remain free to access with paid subscription options, as it is today.
 - [DoorDash data breach leaks over 273M users’ addresses](https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/) — 14:33 UTC
   Data breach notification service Have I Been Pwned received a copy of the stolen data, which contained names, home and email addresses, and phone numbers.
-- [LG’s battery business resumes partial production after cyberattack](https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/) — 14:18 UTC
-  LG Energy Solution has restarted seven of its 15 manufacturing facilities, after a cyberattack forced a worldwide production shutdown.
-- [Tesla, SpaceX call off merger over disagreements on valuation](https://techcrunch.com/2026/12/07/tesla-spacex-call-off-merger-over-disagreements-on-valuation/) — 14:09 UTC
-  Tesla said it is also dissolving its special committee that was formed to handle the merger.
 
 ## The Verge
 
@@ -116,31 +117,41 @@ Stories published between 2026-12-07 02:29 and 2026-12-08 02:29 UTC.
 
 ## Wired
 
-- [Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight](https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/) — 00:15 UTC
-  In congressional testimony released Monday, Tim Teter offered a more cautious account than Jensen Huang of Nvidia’s efforts to comply with US export controls.
-- [The Farmer’s Dog First Impressions (2026): An Express Ticket to the Clean Plate Club](https://www.wired.com/story/farmers-dog-food-treats-review-impressions/) — 22:01 UTC
-  My goldendoodle Howie is seldom excited about food. The Farmer’s Dog changed that.
-- [NASA’s First Roman Space Telescope Images Usher in New Era of Astronomy](https://www.wired.com/story/nasas-first-roman-space-telescope-images-new-era-astronomy/) — 21:50 UTC
-  Some astronomers were brought to tears by the new images, which they say show how “extraordinarily beautiful the universe really is.”
-- [Trump’s DOJ Has Been Cagey About Its Controversial TikTok Deal for Months](https://www.wired.com/story/trumps-doj-has-been-cagey-about-its-controversial-tiktok-deal-for-months/) — 19:39 UTC
-  The DOJ kept the full details of its deal with TikTok under wraps—even from a federal judge. It only revealed them by quietly updating a press release, WIRED found.
-- [How a Secret Longevity Project in Bhutan Fell Apart](https://www.wired.com/story/bhutan-secret-longevity-project-fell-apart/) — 12:00 UTC
-  The Gelephu Frontier was supposed to be a place where startups could enjoy loose regulations and low taxes to test anti-aging treatments, but it never got off the ground.
-- [Astronomers Release the Most Detailed 3D Map of the Milky Way](https://www.wired.com/story/most-detailed-3d-milky-way-map/) — 11:30 UTC
-  A collection of 1.5 trillion observations provides an unprecedented view of the galaxy, revealing thousands of new exoplanets, dozens of black holes, and millions of stars.
-- [Eli Lilly’s New Obesity Drug Led to More Weight Loss Than Zepbound](https://www.wired.com/story/eli-lillys-new-obesity-drug-led-to-more-weight-loss-than-zepbound/) — 11:30 UTC
-  The drugmaker plans to submit retatrutide for FDA approval in early 2027.
-- [The Potential Case—Sorry, Cases—Against Jensen Huang](https://www.wired.com/story/the-potential-case-sorry-cases-against-jensen-huang/) — 11:00 UTC
-  Revelations in the Nvidia CEO’s congressional testimony, combined with a late SEC filing, add up to an incredible amount of legal exposure for Huang. WIRED digs in.
-- [ICE Admits It Paused Training That Top Officials Swore Under Oath Was Happening](https://www.wired.com/story/ice-admits-it-paused-training-that-top-officials-swore-under-oath-was-happening/) — 11:00 UTC
-  DHS and ICE officials told Congress that new officers were being trained on the job. ICE now says that program was paused at the time.
-- [The Best Portable CD Players (2026)](https://www.wired.com/story/best-portable-cd-player/) — 11:00 UTC
-  Because it’s never been a better time to go analog.
-- [Best Organic Mattresses (2026): Certified Nontoxic, Natural Sleep](https://www.wired.com/story/the-best-organic-mattresses/) — 10:38 UTC
-  These natural, organic mattresses are eco-friendly alternatives to conventional models and just as comfortable.
+- [Yoto Player and Yoto Mini 4th Gen Review (2026): More Convenient Than Ever](https://www.wired.com/review/yoto-player-mini-4th-gen/) — 11:00 UTC
+  Yoto’s fourth-generation speakers make your kids’ favorite audio easier to access than ever, even if you forget the cards at home.
+- [The Data Center Industry Promises It’s Going to Do Better](https://www.wired.com/story/data-center-industry-promises-water-energy/) — 11:00 UTC
+  A major trade group is requiring members to sign pledges on energy and water use as the industry faces growing public pushback.
+- [A Soldier Made $400,000 Betting on the Maduro Raid. Now He’s Going on Trial](https://www.wired.com/story/the-first-prediction-market-insider-trading-trial-starts-today/) — 10:30 UTC
+  A jury will decide if special forces soldier Gannon Ken Van Dyke broke insider trading laws by betting on military actions on Polymarket. Whatever the verdict, it’s a landmark trial.
+- [An Ex-Anthropic Researcher Wants to Fix AI’s Broken Safety Testing](https://www.wired.com/story/an-ex-anthropic-researcher-wants-to-fix-ais-broken-safety-testing/) — 08:53 UTC
+  Denis Shilov thinks frontier labs are engaging in “safety theater” rather than proper security testing. So he built an alternative.
+- [Home Depot Promo Codes: 30% Off in December 2026](https://www.wired.com/story/home-depot-promo-code/) — 06:00 UTC
+  Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.
+- [Ulta Promo Codes: Up to 20% Off in December 2026](https://www.wired.com/story/ulta-coupon/) — 06:00 UTC
+  Shop the latest beauty trends and save big using an Ulta promo code for beauty tech, makeup, and more.
+- [LG Promo Code: 20% Off for December 2026](https://www.wired.com/story/lg-promo-code/) — 06:00 UTC
+  Save 20% with an LG promo code today, plus up to $1,000 off appliances, 40% off bestselling TVs and monitors.
+- [Chewy Promo Codes: 50% Off December 2026](https://www.wired.com/story/chewy-promo-code/) — 06:00 UTC
+  Explore Chewy coupon codes for $30 off, $20 off your first order of $49, 50% off pet food, and more December 2026 discounts.
+- [Dell Coupon Codes: 20% Off for December 2026](https://www.wired.com/story/dell-coupon-code/) — 06:00 UTC
+  Get 20% off with verified Dell promo code, plus today’s coupons for up to $600 off laptops, Alienware monitors, and all things tech.
+- [50% Off DoorDash Promo Code | December 2026](https://www.wired.com/story/doordash-promo-code/) — 06:00 UTC
+  Explore today’s top DoorDash promo codes for $25 off your first order, free delivery, and 50% off DashPass for students and select users.
+- [Paramount+ Coupon Codes and Deals for 2026](https://www.wired.com/story/paramount-plus-coupon-code/) — 06:00 UTC
+  Save on streaming with the latest Paramount+ promo codes and deals, including 50% off subscriptions, free trials, and more.
+- [Peacock Promo Codes: 40% Off December 2026](https://www.wired.com/story/peacock-promo-code/) — 06:00 UTC
+  Stream your favorite shows for up to $80 off in December 2026, and save on subscription plans with the latest Peacock TV coupons from WIRED.
+- [Wayfair Coupons: Up to 80% Off December 2026](https://www.wired.com/story/wayfair-promo-code/) — 06:00 UTC
+  Get 10% off with Wayfair promo code, up to 80% off furniture, and more top coupons.
+- [NordVPN Coupons: 75% Off + 3 Months Free](https://www.wired.com/story/nordvpn-coupon/) — 06:00 UTC
+  Save up to 77% on 2-year plans and get 3 free months with our NordVPN discount codes.
+- [Nike Promo Codes and Discounts: 30% for December 2026](https://www.wired.com/story/nike-promo-code/) — 06:00 UTC
+  Check out our deals for Nike this December 2026, including 15% off select purchases.
 
 ## Engadget
 
+- [WhatsApp adds 'Scam Alert' feature that can flag fraudulent messages](https://www.engadget.com/2338702/whatsapp-adds-scam-alert-feature-that-can-flag-fraudulent-messages/) — 05:00 UTC
+  The feature relies on an on-device model to detect potential scams.
 - [One WhatsApp setting could be slowly filling up your phone](https://www.engadget.com/2335541/whatsapp-auto-download-media-setting-filling-up-phone/) — 01:30 UTC
   You really don't need all those memes your friends send you.
 - [Your Wi-Fi router can withstand more extreme temperatures than you think](https://www.engadget.com/2335539/wifi-router-temperature-limits-explained/) — 00:30 UTC
@@ -169,7 +180,5 @@ Stories published between 2026-12-07 02:29 and 2026-12-08 02:29 UTC.
   Rumors about Intel's Nova Lake desktop chips are heating up ahead of CES, and the leaked specs have PC gamers wondering what AMD will do next.
 - [Why your gaming monitor's refresh rate matters, and how fast does it need to be?](https://www.engadget.com/2335210/gaming-monitor-refresh-rate-importance-speed/) — 18:15 UTC
   Wondering if a 144Hz or 240Hz gaming monitor is worth it? See how refresh rates, GPU limits and Windows 11 settings affect your games.
-- [The Light Phone III now has a third-party library of apps and tools](https://www.engadget.com/2338199/the-light-phone-iii-now-has-a-third-party-library-of-apps-and-tools/) — 17:55 UTC
-  This includes an internet radio and NYC subway tracker.
 
-_79 stories from 6 of 6 feeds._
+_83 stories from 6 of 6 feeds._
