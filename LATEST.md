@@ -1,41 +1,44 @@
 # Tech News — 2026-12-09
 
-Stories published between 2026-12-08 06:43 and 2026-12-09 06:43 UTC.
+Stories published between 2026-12-08 11:45 and 2026-12-09 11:45 UTC.
 
 ## Hacker News
 
+- [Ask HN: What are the best resources/examples for writing well](https://news.ycombinator.com/item?id=50820868) — 10:29 UTC
+- [We Are All Playable Characters](https://asteriskmag.com/issues/16/we-are-all-playable-characters) — 08:25 UTC
+  Diagnosing “main character syndrome.”
+- [The Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html) — 06:28 UTC
+  In 1980, Intel introduced the 8087 floating-point coprocessor chip, a partner to the 8086 microprocessor that powered the IBM PC and other s...
+- [Kodak Revives Microfilm for Long-Term Records Preservation](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/) — 05:08 UTC
+  Explore the lineup arriving in 2027 and how analog film can help preserve critical records for centuries.
 - [Daemonless.io: Over 160 native FreeBSD OCI containers](https://daemonless.io/) — 04:05 UTC
   Run OCI containers natively on FreeBSD using Podman, AppJail, and fjord. Pre-built images for Immich, Jellyfin, Plex, Nextcloud, Radarr, PostgreSQL, and more. Zero Linux VM overhead.
 - [Building a networking switch ASIC chip](https://essenceia.github.io/projects/expresso/) — 03:59 UTC
 - [Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal) — 03:30 UTC
   Formal verification for Rust programs in Lean 4. Contribute to google/anneal development by creating an account on GitHub.
-- [GameStop exits its entire Bitcoin position at below purchase price](https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price) — 00:32 UTC
-- [After the Lead Detonation in Iowa](https://www.science.org/content/blog-post/after-lead-detonation-iowa) — 20:58 UTC
 - [Cloudflare CLI (cf) 1.0 is now generally available](https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/) — 20:39 UTC
   Cloudflare CLI (cf) 1.0 is generally available and is now the recommended default CLI for all new and existing Cloudflare projects.
+- [On Czech Cubist architecture](https://newcriterion.com/article/czech-please/) — 20:18 UTC
+  On Czech Cubist architecture.
 - [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html) — 19:57 UTC
 - [Vega](https://www.nianticspatial.com/blog/vega) — 19:19 UTC
   A real-world foundation model that turns customers’ visual and sensor data into spatially accurate 4D representations and locates machines within them, giving AI the spatial intelligence to measure, track, and predict…
 - [I am curious about the anti-AI motivations](https://twitter.com/ID_AA_Carmack/status/2130364067005251907) — 18:25 UTC
   I am also genuinely curious about the anti-AI motivations. People that feel economically threatened (rightly or wrongly) will engage in motivated reasoning that makes it difficult to have a rational conversation, but I…
-- [Copilot Fusion](https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/) — 17:50 UTC
-  Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index.
 - [Updates to our Usage Policy and cyber safeguards for cryptanalysis](https://claude.com/changelog/cyber-safeguards-cryptanalysis) — 17:19 UTC
   We're expanding our cyber safeguards and updating our Usage Policy to prevent new or improved ways to break widely used cryptography.
-- [Frank Miller has died](https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/) — 17:15 UTC
-  With his singular works ‘Daredevil: Born Again,’ ‘Batman: Year One’ and more, the writer and artist revolutionized a medium.
 - [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) — 17:03 UTC
   Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits.
 - [State of AI, 2026](https://openrouter.ai/state-of-ai/2026) — 17:00 UTC
   A study of 3.1 quadrillion tokens
-- [The EU is sneaking Chat Control through the backdoor](https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance) — 16:59 UTC
-  Brussels is pushing to get Chat Control, a tool allowing for the mass-scanning of citizens’ private communications, permanently signed into law
 
 ## TechCrunch
 
+- [Fusion startup Realta clears a key heat threshold on the road to a power plant](https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/) — 10:00 UTC
+  Heat is everything in fusion power, and Realta Fusion recently hit a milestone that will make hotter temperatures easier to attain.
 - [Elon Musk’s Tesla-SpaceX mega-merger was never going to add up](https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/) — 23:54 UTC
   A whole list of reasons killed the merger. Even so, these companies will continue to get closer.
-- [Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/) — 23:06 UTC
+- [Microsoft calls for AI laws, warning that agents are slipping out of human control](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/) — 23:06 UTC
   Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building…
 - [Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round](https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/) — 22:54 UTC
   Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.
@@ -61,11 +64,11 @@ Stories published between 2026-12-08 06:43 and 2026-12-09 06:43 UTC.
   The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.
 - [A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem](https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/) — 16:41 UTC
   Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers.
-- [Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity](https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/) — 16:00 UTC
-  Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them
 
 ## The Verge
 
+- [Spotify is cutting 5 percent of its global workforce](https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce) — 09:03 UTC
+  Spotify has announced that it's laying off roughly 400 employees, which it says make up around 5 percent of its global workforce. A further 250 employees could lose their jobs next year, with those cuts subject to…
 - [Skydance’s co-CEO thinks it could be as big as YouTube](https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube) — 22:37 UTC
   Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said, "We believe we…
 - [Anthropic blocks Claude from cybersecurity research that could crack encryption](https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research) — 21:31 UTC
@@ -84,8 +87,6 @@ Stories published between 2026-12-08 06:43 and 2026-12-09 06:43 UTC.
   The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The…
 - [Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it](https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety) — 18:21 UTC
   Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: "Humanity has lost control, collectively, over the AI we have created." The response, he said, should be swift…
-- [Xbox brings GTA VI to Samsung’s smart TVs, no console required](https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs) — 18:14 UTC
-  Microsoft is expanding access to Grand Theft Auto VI on Xbox Cloud Gaming today to Samsung smart TVs. Millions of Samsung smart TVs will now be able to stream GTA VI without needing to own an Xbox One or Xbox Series S /…
 
 ## Ars Technica
 
@@ -122,10 +123,12 @@ Stories published between 2026-12-08 06:43 and 2026-12-09 06:43 UTC.
 
 ## Wired
 
+- [Meet the Alleged Left-Wing ‘Terror Group’ No One Has Heard Of](https://www.wired.com/story/turtle-island-liberation-front-antifa-terrorism-bomb-plot/) — 11:00 UTC
+  Maybe it’s an Antifa cell. Maybe it’s a Trump administration psyop. One thing is for certain: The prosecution of the Turtle Island Liberation Front is the future.
+- [Lectric Xpedition 2.0 Electric Cargo Bike Review: Unmatched Value](https://www.wired.com/review/lectric-xpedition2/) — 10:34 UTC
+  Sure, there are many better options, but not for $1,400.
 - [Rover Promo Codes and Referral Deals for December 2026](https://www.wired.com/story/rover-promo-code/) — 06:00 UTC
   Score your Rover promo code for December 2026.
-- [Best Buy Discount Codes: 60% Off](https://www.wired.com/story/best-buy-discount-code/) — 06:00 UTC
-  Find the latest Best Buy promo codes and offers, including 10% back in rewards for new cardmembers and free 2-day shipping with My Best Buy Plus, here at WIRED.
 - [Walmart Promo Codes: 20% Off for December 2026](https://www.wired.com/story/top-walmart-promo-codes/) — 06:00 UTC
   Score $10 off with our Walmart promo codes and coupon, and shop flash deals up to 65% off today.
 - [Udemy Coupon Codes: 20% Off December 2026](https://www.wired.com/story/udemy-promo-code/) — 06:00 UTC
@@ -134,24 +137,22 @@ Stories published between 2026-12-08 06:43 and 2026-12-09 06:43 UTC.
   Find the best Instacart promo code for massive savings in December 2026.
 - [Expedia Coupons: 50% Off](https://www.wired.com/story/expedia-coupon/) — 06:00 UTC
   Book your next getaway with Expedia and get up to 75% off your stay, with or without a promo code.
+- [Best Buy Discount Codes: 60% Off](https://www.wired.com/story/best-buy-discount-code/) — 06:00 UTC
+  Find the latest Best Buy promo codes and offers, including 10% back in rewards for new cardmembers and free 2-day shipping with My Best Buy Plus, here at WIRED.
+- [HP Coupon Codes and Deals December 2026](https://www.wired.com/story/hp-coupon-code/) — 06:00 UTC
+  Save up to 60%, plus an extra 20% with HP promo codes for laptops, printers, PCs, and more tech.
 - [Whoop Promo Codes: 20% Off This December 2026](https://www.wired.com/story/whoop-promo-code/) — 06:00 UTC
   Whether you're looking for a Whoop free trial, student discount, or military savings, our guide to Whoop promo codes will help you maximize your membership benefits. Stay on top of your fitness goals for less.
 - [eBay Coupons: 20% Off in December 2026](https://www.wired.com/story/ebay-coupon-code/) — 06:00 UTC
   Save up to 60% on a selection of items at eBay, including electronics, home products, card games, car parts and more.
 - [Casetify Promo Codes | 15% Off December 2026](https://www.wired.com/story/casetify-promo-code/) — 06:00 UTC
   Keep your phone protected and your wallet happy with these proven strategies to secure a Casetify promo code, student discount, and sitewide deals.
-- [HP Coupon Codes and Deals December 2026](https://www.wired.com/story/hp-coupon-code/) — 06:00 UTC
-  Save up to 60%, plus an extra 20% with HP promo codes for laptops, printers, PCs, and more tech.
 - [Braun Promo Codes: 15% Off December 2026](https://www.wired.com/story/braun-promo-code/) — 06:00 UTC
   Unlock exclusive savings on Braun IPL, shavers, and grooming products. Find verified Braun promo codes and expert tips to maximize your discounts.
 - [Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort](https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/) — 17:00 UTC
   Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.
 - [Best Laptops for College Students (2026): MacBooks and Beyond](https://www.wired.com/story/best-college-laptops/) — 14:30 UTC
   Laptops for college should be portable, offer long battery life, and be well priced. Based on testing hundreds of models, these are my top picks.
-- [Commodore Callback 8020 Review: Nostalgic Charm, Real Friction](https://www.wired.com/review/commodore-callback-8020/) — 13:00 UTC
-  The Callback 8020 nails ’90s nostalgia and runs essential Android apps, but clunky software and poor battery life test your patience.
-- [A Creator Tracked How Often MrBeast Holds People in Captivity—It’s a Lot](https://www.wired.com/story/a-creator-tracked-how-often-mrbeast-holds-people-in-captivity-its-a-lot/) — 12:00 UTC
-  New analysis of YouTube star Jimmy Donaldson’s competition videos reveals he’s had an average of 4.7 people confined per day for the past five years.
 
 ## Engadget
 

@@ -1,11 +1,43 @@
 {
  "date": "2026-12-09",
- "generated": "2026-12-09T06:43:49Z",
- "window_start": "2026-12-08T06:43:49Z",
+ "generated": "2026-12-09T11:45:14Z",
+ "window_start": "2026-12-08T11:45:14Z",
  "sections": [
   {
    "source": "Hacker News",
    "stories": [
+    {
+     "title": "Ask HN: What are the best resources/examples for writing well",
+     "link": "https://news.ycombinator.com/item?id=50820868",
+     "comments": "https://news.ycombinator.com/item?id=50820868",
+     "date": "2026-12-09T10:29:58Z",
+     "description": "",
+     "image": ""
+    },
+    {
+     "title": "We Are All Playable Characters",
+     "link": "https://asteriskmag.com/issues/16/we-are-all-playable-characters",
+     "comments": "https://news.ycombinator.com/item?id=50820041",
+     "date": "2026-12-09T08:25:08Z",
+     "description": "Diagnosing “main character syndrome.”",
+     "image": "https://asteriskmag.com/media/pages/issues/16/we-are-all-playable-characters/4a9364cfab-1794508811/playable-characters-hannah-kim-1200px-1600x900-crop-sharpen50.png"
+    },
+    {
+     "title": "The Intel 8087 chip: logarithm algorithms",
+     "link": "http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html",
+     "comments": "https://news.ycombinator.com/item?id=50819142",
+     "date": "2026-12-09T06:28:47Z",
+     "description": "In 1980, Intel introduced the 8087 floating-point coprocessor chip, a partner to the 8086 microprocessor that powered the IBM PC and other s...",
+     "image": "https://lh3.googleusercontent.com/blogger_img_proxy/AEn0k_uq_VQuT4PdgcUoZn9b_SLLX_QGU8wtHsnqVtYpdu8f9bmBK5wQpYgbTNf3xpmLSzdsYu1jRyM50fzKer8lrhI7LXXTI4C2Fi1sgb3JEQ6kGO9rhea7nN_1J76C_517zuhKOQBSZyy1Ud57pg=w1200-h630-p-k-no-nu"
+    },
+    {
+     "title": "Kodak Revives Microfilm for Long-Term Records Preservation",
+     "link": "https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/",
+     "comments": "https://news.ycombinator.com/item?id=50818663",
+     "date": "2026-12-09T05:08:06Z",
+     "description": "Explore the lineup arriving in 2027 and how analog film can help preserve critical records for centuries.",
+     "image": "https://www.kodak.com/content/lp/_1200x630_crop_center-center_82_none/Kodak-logo.jpg?mtime=1742606190"
+    },
     {
      "title": "Daemonless.io: Over 160 native FreeBSD OCI containers",
      "link": "https://daemonless.io/",
@@ -28,23 +60,7 @@
      "comments": "https://news.ycombinator.com/item?id=50818064",
      "date": "2026-12-09T03:30:24Z",
      "description": "Formal verification for Rust programs in Lean 4. Contribute to google/anneal development by creating an account on GitHub.",
-     "image": "https://opengraph.githubassets.com/e70e12808c8f7579a4e627b07e3d076b333a7dd127464338445e7945b5f2941c/google/anneal"
-    },
-    {
-     "title": "GameStop exits its entire Bitcoin position at below purchase price",
-     "link": "https://www.coindesk.com/business/2026/12/08/gamestop-exits-all-of-its-bitcoin-position-at-nearly-20-below-purchase-price",
-     "comments": "https://news.ycombinator.com/item?id=50816784",
-     "date": "2026-12-09T00:32:14Z",
-     "description": "",
-     "image": ""
-    },
-    {
-     "title": "After the Lead Detonation in Iowa",
-     "link": "https://www.science.org/content/blog-post/after-lead-detonation-iowa",
-     "comments": "https://news.ycombinator.com/item?id=50814491",
-     "date": "2026-12-08T20:58:32Z",
-     "description": "",
-     "image": ""
+     "image": "https://opengraph.githubassets.com/dfb211aecf23fb4187abf3b83af4f8581a1b56906af100c34f60ff51333e4f6c/google/anneal"
     },
     {
      "title": "Cloudflare CLI (cf) 1.0 is now generally available",
@@ -53,6 +69,14 @@
      "date": "2026-12-08T20:39:37Z",
      "description": "Cloudflare CLI (cf) 1.0 is generally available and is now the recommended default CLI for all new and existing Cloudflare projects.",
      "image": "https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/og.png?v=fea8d57e3790711b"
+    },
+    {
+     "title": "On Czech Cubist architecture",
+     "link": "https://newcriterion.com/article/czech-please/",
+     "comments": "https://news.ycombinator.com/item?id=50813949",
+     "date": "2026-12-08T20:18:14Z",
+     "description": "On Czech Cubist architecture.",
+     "image": "https://newcriterion.com/wp-content/uploads/2024/07/ottowagnerlinkewienzeile40majolikahaus-18230813612-scaled.jpg"
     },
     {
      "title": "Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad",
@@ -79,28 +103,12 @@
      "image": "https://pbs.twimg.com/profile_images/1560764938083352577/B1X3m4NN_400x400.jpg"
     },
     {
-     "title": "Copilot Fusion",
-     "link": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
-     "comments": "https://news.ycombinator.com/item?id=50811663",
-     "date": "2026-12-08T17:50:55Z",
-     "description": "Copilot Fusion chooses the models, workflow, and reasoning effort for every turn of an agentic coding task. Here's how we built it, and how it ranked first on the Artificial Analysis Coding Agent Index.",
-     "image": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/header.png"
-    },
-    {
      "title": "Updates to our Usage Policy and cyber safeguards for cryptanalysis",
      "link": "https://claude.com/changelog/cyber-safeguards-cryptanalysis",
      "comments": "https://news.ycombinator.com/item?id=50811208",
      "date": "2026-12-08T17:19:39Z",
      "description": "We're expanding our cyber safeguards and updating our Usage Policy to prevent new or improved ways to break widely used cryptography.",
      "image": "https://assets.claude.com/7284704a25ab92d2f45c2614f21f3f8f4c9b70af.png?w=2400&h=1260&fit=crop"
-    },
-    {
-     "title": "Frank Miller has died",
-     "link": "https://www.hollywoodreporter.com/movies/movie-news/frank-miller-dead-batman-dark-knight-returns-sin-city-1236771716/",
-     "comments": "https://news.ycombinator.com/item?id=50811152",
-     "date": "2026-12-08T17:15:28Z",
-     "description": "With his singular works ‘Daredevil: Born Again,’ ‘Batman: Year One’ and more, the writer and artist revolutionized a medium.",
-     "image": "https://www.hollywoodreporter.com/wp-content/uploads/2026/12/Frank-Miller-obit-temp-getty-H-2026.png?w=1296&h=730&crop=1"
     },
     {
      "title": "Nano Banana 3",
@@ -117,20 +125,20 @@
      "date": "2026-12-08T17:00:16Z",
      "description": "A study of 3.1 quadrillion tokens",
      "image": "https://openrouter.ai/images/data/state-of-ai-2026/card-launch.png?v=2"
-    },
-    {
-     "title": "The EU is sneaking Chat Control through the backdoor",
-     "link": "https://www.thomasfazi.com/p/the-eu-is-sneaking-mass-surveillance",
-     "comments": "https://news.ycombinator.com/item?id=50810882",
-     "date": "2026-12-08T16:59:41Z",
-     "description": "Brussels is pushing to get Chat Control, a tool allowing for the mass-scanning of citizens’ private communications, permanently signed into law",
-     "image": "https://substackcdn.com/image/fetch/$s_!qnOz!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F26e9b47b-600c-49b2-baef-ce5c8d618484_1920x1280.webp"
     }
    ]
   },
   {
    "source": "TechCrunch",
    "stories": [
+    {
+     "title": "Fusion startup Realta clears a key heat threshold on the road to a power plant",
+     "link": "https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/",
+     "comments": "",
+     "date": "2026-12-09T10:00:00Z",
+     "description": "Heat is everything in fusion power, and Realta Fusion recently hit a milestone that will make hotter temperatures easier to attain.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/wham-thermal.jpg?resize=1200,802"
+    },
     {
      "title": "Elon Musk’s Tesla-SpaceX mega-merger was never going to add up",
      "link": "https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/",
@@ -140,7 +148,7 @@
      "image": "https://techcrunch.com/wp-content/uploads/2026/10/spacex-starman-tesla.jpg?resize=1200,675"
     },
     {
-     "title": "Microsoft: AI agents evade humans, invented their own language, calls for laws to restrict dangers",
+     "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
      "link": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
      "comments": "",
      "date": "2026-12-08T23:06:51Z",
@@ -242,20 +250,20 @@
      "date": "2026-12-08T16:41:00Z",
      "description": "Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers.",
      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Formal-founder-Mokhtar-Bacha.png?resize=1200,818"
-    },
-    {
-     "title": "Nothing’s $199 notetaking earbuds are the company’s first bet at AI productivity",
-     "link": "https://techcrunch.com/2026/12/08/nothings-199-notetaking-earbuds-are-the-companys-first-bet-at-ai-productivity/",
-     "comments": "",
-     "date": "2026-12-08T16:00:00Z",
-     "description": "Nothing said that it chose earbuds as a form factor meeting notetaking as people are already used to carrying them",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Ear-note_GROUP-RENDER_WHITE_A_V4_16X9.jpg?resize=1200,675"
     }
    ]
   },
   {
    "source": "The Verge",
    "stories": [
+    {
+     "title": "Spotify is cutting 5 percent of its global workforce",
+     "link": "https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce",
+     "comments": "",
+     "date": "2026-12-09T09:03:19Z",
+     "description": "Spotify has announced that it's laying off roughly 400 employees, which it says make up around 5 percent of its global workforce. A further 250 employees could lose their jobs next year, with those cuts subject to…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK088_VRG_Illo_N_Barclay_6_spotify.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
     {
      "title": "Skydance’s co-CEO thinks it could be as big as YouTube",
      "link": "https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube",
@@ -327,14 +335,6 @@
      "date": "2026-12-08T18:21:20Z",
      "description": "Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: \"Humanity has lost control, collectively, over the AI we have created.\" The response, he said, should be swift…",
      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-     "title": "Xbox brings GTA VI to Samsung’s smart TVs, no console required",
-     "link": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
-     "comments": "",
-     "date": "2026-12-08T18:14:38Z",
-     "description": "Microsoft is expanding access to Grand Theft Auto VI on Xbox Cloud Gaming today to Samsung smart TVs. Millions of Samsung smart TVs will now be able to stream GTA VI without needing to own an Xbox One or Xbox Series S /…",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gta6.png?quality=90&strip=all&crop=0,0,100,100"
     }
    ]
   },
@@ -344,7 +344,7 @@
     {
      "title": "Man lands in ICU after eating bear meat salad riddled with sinister worms",
      "link": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/",
-     "comments": "",
+     "comments": "https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/#comments",
      "date": "2026-12-08T23:27:28Z",
      "description": "In a bear vs. human vs. worms matchup, the worms have a sinister edge.",
      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-601067166-1152x648.jpg"
@@ -467,20 +467,28 @@
    "source": "Wired",
    "stories": [
     {
+     "title": "Meet the Alleged Left-Wing ‘Terror Group’ No One Has Heard Of",
+     "link": "https://www.wired.com/story/turtle-island-liberation-front-antifa-terrorism-bomb-plot/",
+     "comments": "",
+     "date": "2026-12-09T11:00:00Z",
+     "description": "Maybe it’s an Antifa cell. Maybe it’s a Trump administration psyop. One thing is for certain: The prosecution of the Turtle Island Liberation Front is the future.",
+     "image": "https://media.wired.com/photos/6b18561906a00b2115a8d46a/master/pass/WIRED_final_header%20(1).jpg"
+    },
+    {
+     "title": "Lectric Xpedition 2.0 Electric Cargo Bike Review: Unmatched Value",
+     "link": "https://www.wired.com/review/lectric-xpedition2/",
+     "comments": "",
+     "date": "2026-12-09T10:34:00Z",
+     "description": "Sure, there are many better options, but not for $1,400.",
+     "image": "https://media.wired.com/photos/6b18e1522124ff6bb9f4e3a8/master/pass/Review--Lectric-Xpedition-2.0.jpg"
+    },
+    {
      "title": "Rover Promo Codes and Referral Deals for December 2026",
      "link": "https://www.wired.com/story/rover-promo-code/",
      "comments": "",
      "date": "2026-12-09T06:00:00Z",
      "description": "Score your Rover promo code for December 2026.",
      "image": "https://media.wired.com/photos/67b63b909468ebbf8f0cbc77/master/pass/WIRED-Coupons-R2_8.png"
-    },
-    {
-     "title": "Best Buy Discount Codes: 60% Off",
-     "link": "https://www.wired.com/story/best-buy-discount-code/",
-     "comments": "",
-     "date": "2026-12-09T06:00:00Z",
-     "description": "Find the latest Best Buy promo codes and offers, including 10% back in rewards for new cardmembers and free 2-day shipping with My Best Buy Plus, here at WIRED.",
-     "image": "https://media.wired.com/photos/67b63b972c751893c256c1e6/master/pass/WIRED-Coupons-R2_16.png"
     },
     {
      "title": "Walmart Promo Codes: 20% Off for December 2026",
@@ -515,6 +523,22 @@
      "image": "https://media.wired.com/photos/66ea07733dd51041d9bb38c6/master/pass/WIRED-Coupons-1.jpg"
     },
     {
+     "title": "Best Buy Discount Codes: 60% Off",
+     "link": "https://www.wired.com/story/best-buy-discount-code/",
+     "comments": "",
+     "date": "2026-12-09T06:00:00Z",
+     "description": "Find the latest Best Buy promo codes and offers, including 10% back in rewards for new cardmembers and free 2-day shipping with My Best Buy Plus, here at WIRED.",
+     "image": "https://media.wired.com/photos/67b63b972c751893c256c1e6/master/pass/WIRED-Coupons-R2_16.png"
+    },
+    {
+     "title": "HP Coupon Codes and Deals December 2026",
+     "link": "https://www.wired.com/story/hp-coupon-code/",
+     "comments": "",
+     "date": "2026-12-09T06:00:00Z",
+     "description": "Save up to 60%, plus an extra 20% with HP promo codes for laptops, printers, PCs, and more tech.",
+     "image": "https://media.wired.com/photos/67b63b9079f27a355461c964/master/pass/WIRED-Coupons-R2_2.png"
+    },
+    {
      "title": "Whoop Promo Codes: 20% Off This December 2026",
      "link": "https://www.wired.com/story/whoop-promo-code/",
      "comments": "",
@@ -539,14 +563,6 @@
      "image": "https://media.wired.com/photos/67b63b98fb14553f0ebd9ffd/master/pass/WIRED-Coupons-R2_15.png"
     },
     {
-     "title": "HP Coupon Codes and Deals December 2026",
-     "link": "https://www.wired.com/story/hp-coupon-code/",
-     "comments": "",
-     "date": "2026-12-09T06:00:00Z",
-     "description": "Save up to 60%, plus an extra 20% with HP promo codes for laptops, printers, PCs, and more tech.",
-     "image": "https://media.wired.com/photos/67b63b9079f27a355461c964/master/pass/WIRED-Coupons-R2_2.png"
-    },
-    {
      "title": "Braun Promo Codes: 15% Off December 2026",
      "link": "https://www.wired.com/story/braun-promo-code/",
      "comments": "",
@@ -569,22 +585,6 @@
      "date": "2026-12-08T14:30:00Z",
      "description": "Laptops for college should be portable, offer long battery life, and be well priced. Based on testing hundreds of models, these are my top picks.",
      "image": "https://media.wired.com/photos/6a2884080d6aa02c6a8ce0e6/master/pass/The-Best-Laptops-for-College-Students.jpg"
-    },
-    {
-     "title": "Commodore Callback 8020 Review: Nostalgic Charm, Real Friction",
-     "link": "https://www.wired.com/review/commodore-callback-8020/",
-     "comments": "",
-     "date": "2026-12-08T13:00:00Z",
-     "description": "The Callback 8020 nails ’90s nostalgia and runs essential Android apps, but clunky software and poor battery life test your patience.",
-     "image": "https://media.wired.com/photos/6b16eb2127e52645a8d96b29/master/pass/DSC_0590.jpg"
-    },
-    {
-     "title": "A Creator Tracked How Often MrBeast Holds People in Captivity—It’s a Lot",
-     "link": "https://www.wired.com/story/a-creator-tracked-how-often-mrbeast-holds-people-in-captivity-its-a-lot/",
-     "comments": "",
-     "date": "2026-12-08T12:00:00Z",
-     "description": "New analysis of YouTube star Jimmy Donaldson’s competition videos reveals he’s had an average of 4.7 people confined per day for the past five years.",
-     "image": "https://media.wired.com/photos/6b17f08998b03b48c9201bc1/master/pass/120826_MrBeast-Captivity.jpg"
     }
    ]
   },
