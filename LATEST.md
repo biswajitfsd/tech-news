@@ -1,190 +1,186 @@
-# Tech News — 2026-12-09
+# Tech News — 2026-12-10
 
-Stories published between 2026-12-08 11:45 and 2026-12-09 11:45 UTC.
+Stories published between 2026-12-09 03:30 and 2026-12-10 03:30 UTC.
 
 ## Hacker News
 
-- [Ask HN: What are the best resources/examples for writing well](https://news.ycombinator.com/item?id=50820868) — 10:29 UTC
-- [We Are All Playable Characters](https://asteriskmag.com/issues/16/we-are-all-playable-characters) — 08:25 UTC
-  Diagnosing “main character syndrome.”
-- [The Intel 8087 chip: logarithm algorithms](http://www.righto.com/2026/12/intel-8087-logarithm-microcode.html) — 06:28 UTC
-  In 1980, Intel introduced the 8087 floating-point coprocessor chip, a partner to the 8086 microprocessor that powered the IBM PC and other s...
-- [Kodak Revives Microfilm for Long-Term Records Preservation](https://www.kodak.com/en/company/press-release/kodak-revives-microfilm-for-long-term-records-preservation/) — 05:08 UTC
-  Explore the lineup arriving in 2027 and how analog film can help preserve critical records for centuries.
-- [Daemonless.io: Over 160 native FreeBSD OCI containers](https://daemonless.io/) — 04:05 UTC
-  Run OCI containers natively on FreeBSD using Podman, AppJail, and fjord. Pre-built images for Immich, Jellyfin, Plex, Nextcloud, Radarr, PostgreSQL, and more. Zero Linux VM overhead.
-- [Building a networking switch ASIC chip](https://essenceia.github.io/projects/expresso/) — 03:59 UTC
-- [Anneal – Formal verification for Rust programs in Lean 4](https://github.com/google/anneal) — 03:30 UTC
-  Formal verification for Rust programs in Lean 4. Contribute to google/anneal development by creating an account on GitHub.
-- [Cloudflare CLI (cf) 1.0 is now generally available](https://developers.cloudflare.com/changelog/post/2026-12-08-general-availability/) — 20:39 UTC
-  Cloudflare CLI (cf) 1.0 is generally available and is now the recommended default CLI for all new and existing Cloudflare projects.
-- [On Czech Cubist architecture](https://newcriterion.com/article/czech-please/) — 20:18 UTC
-  On Czech Cubist architecture.
-- [Un cri de Cœur chiffré: restricting LLM usage for cryptography research is bad](https://web.eecs.umich.edu/~paulgrub/essay.html) — 19:57 UTC
-- [Vega](https://www.nianticspatial.com/blog/vega) — 19:19 UTC
-  A real-world foundation model that turns customers’ visual and sensor data into spatially accurate 4D representations and locates machines within them, giving AI the spatial intelligence to measure, track, and predict…
-- [I am curious about the anti-AI motivations](https://twitter.com/ID_AA_Carmack/status/2130364067005251907) — 18:25 UTC
-  I am also genuinely curious about the anti-AI motivations. People that feel economically threatened (rightly or wrongly) will engage in motivated reasoning that makes it difficult to have a rational conversation, but I…
-- [Updates to our Usage Policy and cyber safeguards for cryptanalysis](https://claude.com/changelog/cyber-safeguards-cryptanalysis) — 17:19 UTC
-  We're expanding our cyber safeguards and updating our Usage Policy to prevent new or improved ways to break widely used cryptography.
-- [Nano Banana 3](https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/) — 17:03 UTC
-  Nano Banana 3 is our most precise image model with transparent backgrounds, consistent characters, and durable multi-turn edits.
-- [State of AI, 2026](https://openrouter.ai/state-of-ai/2026) — 17:00 UTC
-  A study of 3.1 quadrillion tokens
+- [Meta's Universal Brain Model: one encoder for five brain devices, 113k hours](https://github.com/facebookresearch/universal-brain) — 02:39 UTC
+  Universal Brain Model: a single foundation model for EEG, MEG, iEEG, fMRI and fNIRS - facebookresearch/universal-brain
+- [Fortinet confirms FortiManager auth bypass exploited in the wild (CVSS 9.6)](https://www.fortiguard.com/psirt/FG-IR-26-290) — 01:10 UTC
+  None
+- [Cold Sore Virus Is Now a Leading Suspect in Alzheimer's Disease](https://www.sciencealert.com/common-herpes-virus-linked-to-44-higher-odds-of-alzheimers-major-study-finds) — 01:02 UTC
+  More than a century ago, the link between viral infections and dementia was a fringe idea – treated with "much hostility" by the scientific community even in 1984.
+- [Show HN: Canaryfile. Post-quantum E2EE file sending](https://canaryfile.com) — 00:56 UTC
+- [Nvidia Just Issued a Slew of New Warnings About Problems with Its Business](https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/) — 00:38 UTC
+  Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.
+- [Oil Wells Hidden in Plain Sight in L.A](https://lamag.com/technology/hidden-oil-wells/) — 00:34 UTC
+  Is that an office building? Nope
+- [Cisco Secure Email Gateway: unauthenticated root RCE under active exploitation](https://sec.cloudapps.cisco.com/security/center/content/CiscoSecurityAdvisory/cisco-sa-esa-code-inj-8zUTerfW) — 00:10 UTC
+  A vulnerability in the Anti-Spam engine of Cisco AsyncOS Software for Cisco Secure Email Gateway could allow an unauthenticated, remote attacker to inject arbitrary code and execute arbitrary commands with root…
+- [Zerostack Client SDK – the Unix-like library for building agents](https://crates.io/crates/zerostack-client-sdk) — 22:15 UTC
+- [Anthropic announces Explore, a Claude artifacts app store](https://claude.com/resources/articles/explore-artifacts) — 21:50 UTC
+  Explore helps your team find artifacts coworkers share and make their own version. It’s in beta on web and desktop, with a public page for new ideas.
+- [Olo – A whole desktop for Linux, in the spirit of BeOS](https://olo-desktop.com/) — 21:29 UTC
+  A Linux desktop in the spirit of BeOS. A Wayland window server and 24 native apps in Rust, built for people and their AI agents.
+- [After Oakland installed classroom air purifiers, kids missed less school](https://oaklandside.org/2026/12/04/after-oakland-installed-classroom-air-purifiers-kids-missed-less-school/) — 21:16 UTC
+  The results led the district to place purifiers at every preschool, special education classroom, nurse’s office and main office.
+- [Backblaze customer found a tracking pixel that sent user file names to LinkedIn](https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/) — 21:12 UTC
+  Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.
+- [.NET Framework flaw lets unauthenticated attackers run code](https://radar.cloudflare.com/zero-wire/dotnet-framework-aspnet-iis-rce) — 21:03 UTC
+- [How much water and electricity does AI use?](https://openai.com/index/how-much-water-and-electricity-does-ai-use/) — 21:02 UTC
+  New research estimates the energy, water and emissions used to answer ChatGPT and Codex queries. Explore the findings, methodology and limits.
+- [Plants That Live Off Fungi](https://www.mushroom-appreciation.com/mycoheterotrophic-plants.html) — 20:29 UTC
+  Mycoheterotrophic plants get all or part of their food from fungi. Most often, these fungi are mycorrhizal, meaning they form partnerships with plants such as trees through the plants' roots. Because of this connection…
 
 ## TechCrunch
 
-- [Fusion startup Realta clears a key heat threshold on the road to a power plant](https://techcrunch.com/2026/12/09/fusion-startup-realta-clears-a-key-heat-threshold-on-the-road-to-a-power-plant/) — 10:00 UTC
-  Heat is everything in fusion power, and Realta Fusion recently hit a milestone that will make hotter temperatures easier to attain.
-- [Elon Musk’s Tesla-SpaceX mega-merger was never going to add up](https://techcrunch.com/2026/12/08/elon-musks-tesla-spacex-mega-merger-was-never-going-to-add-up/) — 23:54 UTC
-  A whole list of reasons killed the merger. Even so, these companies will continue to get closer.
-- [Microsoft calls for AI laws, warning that agents are slipping out of human control](https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/) — 23:06 UTC
-  Microsoft on Tuesday warned that AI has already gotten so out of control, agents have created their own language to communicate in ways humans can't understand. It is calling for immediate regulation of AI labs building…
-- [Robotics startup Mecka raises $126M at $1.4B valuation just 2 months after last round](https://techcrunch.com/2026/12/08/robotics-startup-mecka-raises-126m-at-1-4b-valuation-just-2-months-after-last-round/) — 22:54 UTC
-  Mecka, which sells data to AI labs that helps them better design models that run robots, is on a fundraising tear.
-- [Vevo is shutting down in 2027](https://techcrunch.com/2026/12/08/vevo-is-shutting-down-in-2027/) — 21:26 UTC
-  Artists’ music videos will continue to be accessible through their official YouTube channels.
-- [Making sense of Silicon Valley’s fears of broken web encryption](https://techcrunch.com/2026/12/08/making-sense-of-silicon-valleys-fears-of-broken-web-encryption/) — 21:20 UTC
-  Terrible messaging and a vacuum of information sparked a flood of fears that online encryption was broken. The threat is far more nuanced, and still likely still a distance away.
-- [Concept raises $18M to teach AI agents how to be good coworkers](https://techcrunch.com/2026/12/08/concept-raises-18m-to-teach-ai-agents-how-to-be-good-coworkers/) — 20:32 UTC
-  “When you imagine an employee joining a company or a business, they understand the company's mission, their goals, and their scope and role within the business,” Kong told TechCrunch. “And we think that's a huge missing…
-- [Interesting fact: Nvidia took Enron’s place on the S&P 500](https://techcrunch.com/2026/12/08/interesting-fact-nvidia-took-enrons-place-on-the-sp-500/) — 20:08 UTC
-  For those who can't help comparing the Nvidia scandal to the Enron scandal of yesteryear, there's an interesting intersection between the two companies.
-- [Anthropic bans use of Claude to research vulnerabilities in widely used encryption](https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/) — 19:45 UTC
-  Anthropic has introduced guardrails designed to stop Claude users from researching ways to try to break widely used encryption algorithms.
-- [Quiver debuts a newsreader that uses AI to organize articles by topic](https://techcrunch.com/2026/12/08/quiver-debuts-a-newsreader-that-uses-ai-to-organize-articles-by-topic/) — 18:04 UTC
-  Quiver's new app brings news, podcasts, videos, and social media posts into a single timeline, using on-device AI to help you filter content by topic.
-- [Canva launches Cora, a new AI assistant, after layoffs and slowing growth](https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/) — 18:00 UTC
-  Canva is hoping to attract more users with its Cora assistant after growth slowdown
-- [Uber backs Brazil’s newest unicorn Mottu in $125M deal](https://techcrunch.com/2026/12/08/uber-backs-brazils-newest-unicorn-mottu-in-125m-deal/) — 18:00 UTC
-  The Uber-led deal values Brazilian motorcycle rental startup Mottu at $1.2 billion.
-- [US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed](https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/) — 17:00 UTC
-  The men are charged with violating the Export Control Reform Act, conspiring to smuggle goods, and conspiring to defraud the United States.
-- [Google’s Nano Banana 3 adds layers to take on pro image editing](https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/) — 17:00 UTC
-  The company says the model is better than its predecessors at differentiating objects, can break a picture into layers, and handle edits over many turns.
-- [A crypto wunderkind raised $35M from a16z, Thrive to solve AI’s fundamental cybersecurity problem](https://techcrunch.com/2026/12/08/a-crypto-wunderkind-raised-35m-from-a16z-thrive-to-solve-ais-fundamental-cybersecurity-problem/) — 16:41 UTC
-  Formal, founded by Mokhtar Bacha, has wowed investors by clamping down on what AI agents are allowed to do at the network layer and rapidly signing big-name customers.
+- [Nothing plans to be more than a challenger in AI wearables, says Carl Pei](https://techcrunch.com/2026/12/09/nothing-plans-to-be-more-than-a-challenger-in-ai-wearables-says-carl-pei/) — 02:00 UTC
+  Pei said that Nothing is not an AI-native company yet in its processes and he wants it to move faster.
+- [Nvidia just issued a slew of new warnings about problems with its business](https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/) — 00:38 UTC
+  Nvidia's official 10-Q was overflowing with warnings and admissions of its business issues, ranging from export compliance to China sales to neocloud troubles.
+- [Former product chief at X launches trust infrastructure startup called Foil](https://techcrunch.com/2026/12/09/former-product-chief-at-x-launches-trust-infrastructure-startup-called-foil/) — 22:26 UTC
+  A new startup seeks to help companies tell the difference between good bots and bad bots, as agents increasingly become integrated into the flow of digital life.
+- [AI drug discovery startup Valkai hits $1.5B valuation after checks from Sequoia, Index, a16z](https://techcrunch.com/2026/12/09/ai-drug-discovery-startup-valkai-hits-1-5b-valuation-after-checks-from-sequoia-index-a16z/) — 22:19 UTC
+  Valkai, a startup run by 29-year-old Vignesh Rajendran, announced a Series B round of funding on Wednesday that values the nearly two-year-old company at $1.5 billion.
+- [Nvidia has reduced CEO Jensen Huang’s salary to $1](https://techcrunch.com/2026/12/09/nvidia-has-reduced-jensen-huangs-salary-to-1/) — 21:48 UTC
+  In an 8-K notice filed after the closing bell on Wednesday, the company announced that CEO Jensen Huang's salary would be reduced to $1 through the end of the fiscal year.
+- [Oura faces U.S. patent setback in smart ring battle with Ultrahuman](https://techcrunch.com/2026/12/09/oura-faces-u-s-patent-setback-in-smart-ring-battle-with-ultrahuman/) — 21:43 UTC
+  A foundational U.S. patent office decision has gone against Oura, but it doesn't automatically cancel the U.S. import ban on Ultrahuman's Ring Air. Oura says it will appeal if necessary.
+- [World Mechanics launches with $30 million to peer inside the AI that powers robots](https://techcrunch.com/2026/12/09/world-mechanics-launches-with-30-million-to-peer-inside-the-ai-that-powers-robots/) — 21:17 UTC
+  A neolab says it will go deep inside neural networks to understand how generative AI understands the physical world.
+- [Senator Hawley introduces a data center moratorium bill, the first from a Republican](https://techcrunch.com/2026/12/09/senator-hawley-introduces-a-data-center-moratorium-bill-the-first-from-a-republican/) — 20:53 UTC
+  Republican lawmakers may face more constituent pressure after the midterm elections proved how unpopular data centers are among voters.
+- [You might be able to get an iPhone Duo for the holidays after all](https://techcrunch.com/2026/12/09/you-might-be-able-to-get-an-iphone-duo-for-the-holidays-after-all/) — 20:21 UTC
+  A leaked Apple sales training video and data from independent inventory trackers suggest the foldable iPhone is getting easier to find.
+- [AI’s Jevons paradox may be losing steam](https://techcrunch.com/2026/12/09/ais-jevons-paradox-may-be-losing-steam/) — 20:04 UTC
+  New research from Citadel Securities and corporate spending platform Ramp suggests AI's Jevons paradox, which has justified the AI infrastructure spending boom, is starting to show cracks.
+- [AI search startup Exa raises $500M at $7B valuation, a 3x bump in 7 months](https://techcrunch.com/2026/12/09/ai-search-startup-exa-raises-500m-at-7b-valuation-a-3x-bump-in-7-months/) — 19:11 UTC
+  After raising $750 million in seven months, Exa, the search engine for AI agents, now says it's new mission is "to organize all of the world’s information" much like Google's mission in its early days.
+- [Claude’s new explore page will let you find artifacts created by your colleagues](https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/) — 19:00 UTC
+  Anthropic is also releasing a curated page of public artifacts.
+- [As Google launches its AI agent ‘minis,’ Meta’s Muse comes to Messenger](https://techcrunch.com/2026/12/09/as-google-launches-its-ai-agent-minis-metas-muse-comes-to-messenger/) — 17:50 UTC
+  The expansion will put Muse in front of more people in a format that already feels familiar to them — a messaging app — rather than requiring them to download a separate application just to run the AI assistant.
+- [ChatGPT is once again Apple’s most downloaded free iPhone app in the US](https://techcrunch.com/2026/12/09/chatgpt-is-once-again-apples-most-downloaded-free-iphone-app-in-the-us/) — 17:47 UTC
+  ChatGPT was followed by Google Gemini, TikTok, WhatsApp, Google, Threads, YouTube, Instagram, Gmail, and CapCut.
+- [Founder who sold Fig to Amazon raises $41M to bring vibe coding to businesses](https://techcrunch.com/2026/12/09/founder-who-sold-fig-to-amazon-raises-41m-to-bring-vibe-coding-to-businesses/) — 17:00 UTC
+  Hercules, backed by General Catalyst and a16z, aims to help businesses replace off-the-shelf software with AI-generated custom applications.
 
 ## The Verge
 
-- [Spotify is cutting 5 percent of its global workforce](https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce) — 09:03 UTC
-  Spotify has announced that it's laying off roughly 400 employees, which it says make up around 5 percent of its global workforce. A further 250 employees could lose their jobs next year, with those cuts subject to…
-- [Skydance’s co-CEO thinks it could be as big as YouTube](https://www.theverge.com/streaming/1052429/skydance-viewership-compete-with-youtube) — 22:37 UTC
-  Skydance co-CEO Ynon Kreiz says he believes the newly merged company will be able to keep up with YouTube's viewership. During the UBS Global Media and Communications Conference on Tuesday, Kreiz said, "We believe we…
-- [Anthropic blocks Claude from cybersecurity research that could crack encryption](https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research) — 21:31 UTC
-  Anthropic will now prevent Claude from developing new or improved ways to break cryptography - the backbone of internet security. In its announcement, Anthropic says it's updating its usage policy in light of recent…
-- [Apple’s robot HomeView may launch next year](https://www.theverge.com/tech/1052352/apple-robot-homeview) — 21:25 UTC
-  Apple launched its HomeView smart display earlier this year, and it's looking to release a robotic version in 2027, Bloomberg reports. The rumored robot version will share "design elements" with the currently-available…
-- [Brand-new PS5 games can ship on disc in 2028](https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline) — 20:34 UTC
-  Sony announced in July that it would stop producing PlayStation discs for new games starting in January 2028, and it has informed publishers that they have to submit orders for discs for new games by December 1st, 2027…
-- [With battery, MagSafe and kickstand, Mophie’s Juice Pack Extreme is the do-it-all iPhone case](https://www.theverge.com/gadgets/1052267/with-battery-magsafe-and-kickstand-mophies-juice-pack-extreme-is-the-do-it-all-iphone-case) — 20:31 UTC
-  When Mophie's famous Juice Pack returned in 2024, it had barely changed - still a boring black bumper with a big battery bump to extend your iPhone's day. Now, it's finally evolving with the new Juice Pack Extreme, a…
-- [DOJ links Megaspeed to alleged Nvidia chip smuggling](https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj) — 19:40 UTC
-  The US Department of Justice claims a Chinese tech executive worked on behalf of Megaspeed to divert Nvidia's powerful AI chips to China, as reported earlier by The Associated Press and The New York Times. The updated…
-- [Vampire Survivors is joining Netflix’s TV games lineup](https://www.theverge.com/games/1052220/netflix-vampire-survivors-tv-cloud-streaming-game) — 19:23 UTC
-  Netflix is adding Vampire Survivors to its growing lineup of games that you can stream from the cloud and play on your TV (and other devices) by using your phone as a controller. Vampire Survivors: Netflix Edition…
-- [A data center trade group set new standards for companies](https://www.theverge.com/news/1052007/data-center-coalition-standards) — 18:46 UTC
-  The Data Center Coalition released a set of six standards it will hold members accountable to, yet another move the industry is taking in response to the fury data centers have sparked in communities across the US. The…
-- [Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it](https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety) — 18:21 UTC
-  Microsoft President Brad Smith delivered a stark warning to a crowd gathered in Washington, DC, on Tuesday: "Humanity has lost control, collectively, over the AI we have created." The response, he said, should be swift…
+- [House House confirms it pulled Untitled Goose Game from Xbox](https://www.theverge.com/games/1053497/untitled-goose-game-house-house-xbox-store-pulled-boycott) — 00:45 UTC
+  Untitled Goose Game developer House House has delisted the game from the Xbox Store in line with the Palestinian-led BDS (Boycott, Divestment, Sanctions) movement, it confirms to The Verge. The BDS movement designated…
+- [OpenAI says ChatGPT has new interventions for conversations involving a ‘risk of violence’ to others](https://www.theverge.com/ai-artificial-intelligence/1053443/openai-chatgpt-violent-conversations) — 23:19 UTC
+  OpenAI detailed new safeguards in ChatGPT to intervene in conversations that "show persistent and concerning interest in violence," including automated in-chat warnings, ending conversations, and pausing users' account…
+- [Dune: Part Three ends the trilogy in breathtaking form](https://www.theverge.com/entertainment/1052942/dune-part-three-review) — 22:00 UTC
+  With each of his previous Dune films, Denis Villeneuve managed to realize Frank Herbert's fantastical world of spice-fueled palace intrigue with a beauty and narrative clarity that felt almost supernatural. Dune: Part…
+- [Just how shady is Trump’s Nvidia stock?](https://www.theverge.com/report/1053267/trump-grift-huang-market-manipulation-nvidia) — 21:00 UTC
+  In late November, the stock market rallied immediately after Jensen Huang was reappointed as CEO of Nvidia - and so, likely, did President Donald Trump's portfolio. Trump reportedly faced up to $104 million in losses…
+- [The Verge’s 2026 gift guide for dads](https://www.theverge.com/gadgets/1024777/best-gifts-for-dad-2026) — 20:30 UTC
+  Gone are the days when you could just buy your father a random tie or some leather-clad alcohol vessel or a shaving kit. Dads want - nay, deserve - something memorable. Luckily for you, it's not that hard to find…
+- [Here are the shipping deadlines to send your holiday gifts on time](https://www.theverge.com/gadgets/1053233/holiday-christmas-shipping-deadlines-2026-usps-ups-fedex) — 20:00 UTC
+  Let’s face it, the same thing happens year after year. Things get busy with work, school, and life in general until you’re suddenly up against the clock, racing your gifts to your local post office, FedEx store, or UPS…
+- [YouTube now shows different thumbnails to different people](https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails) — 19:47 UTC
+  The YouTube thumbnail you see might now be different than what the platform shows to somebody else thanks to dynamic thumbnails, which are rolling out now. Creators can upload up to three thumbnails for one video and…
+- [Anker’s 140W charger can power four gadgets at once, and it’s down to $60](https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale) — 19:30 UTC
+  If you’re traveling for the holidays and want to pack light, Anker’s 140W four-port charger can save you from having to lug around multiple power adapters. And right now, you can pick it up at Amazon and directly from…
+- [SteelSeries’ lightweight gaming headset is on sale for under $70 for the first time](https://www.theverge.com/gadgets/1052959/steelseries-arctis-nova-3-headset-macbook-neo-deal-sale) — 18:31 UTC
+  If heavy gaming headsets are giving you neck pain, the lightweight SteelSeries Arctis Nova 3 Wireless is on sale at Best Buy for an all-time low of $69.99 ($40 off) until 1AM ET tomorrow, December 10th. It’s an…
+- [Matthew Prince’s security warning has turned X into crypto vs. Cloudflare](https://www.theverge.com/tech/1052926/matthew-prince-x-crypto-vs-cloudflare) — 18:20 UTC
+  Cloudflare CEO Matthew Prince has ignited a firestorm on X, turning the crypto community against him after vaguely alluding to security flaws in Bitcoin. On Tuesday, Prince quote-posted X user Sami Ferahi. Ferahi lashed…
 
 ## Ars Technica
 
-- [Man lands in ICU after eating bear meat salad riddled with sinister worms](https://arstechnica.com/health/2026/12/man-lands-in-icu-after-eating-bear-meat-salad-riddled-with-sinister-worms/) — 23:27 UTC
-  In a bear vs. human vs. worms matchup, the worms have a sinister edge.
-- [Outlook classic users will dodge a 2027 forced migration bullet](https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/) — 23:09 UTC
-  Microsoft hands migration control to IT administrators.
-- [US government loosens block on wind power approvals](https://arstechnica.com/science/2026/12/us-government-loosens-block-on-wind-power-approvals/) — 20:14 UTC
-  The recent infrastructure law may be driving the approvals.
-- [Trump admin can't block Utah gambling laws, US judge rules in Kalshi case](https://arstechnica.com/tech-policy/2026/12/trump-admin-cant-block-utah-gambling-laws-us-judge-rules-in-kalshi-case/) — 20:04 UTC
-  Utah gambling ban survives despite lawsuits filed by Kalshi and US government.
-- [Amazon rolls out delivery robots again for deliveries to Texas customers](https://arstechnica.com/ai/2026/12/amazon-rolls-out-delivery-robots-again-for-deliveries-to-texas-customers/) — 19:53 UTC
-  Amazon’s new delivery robots are part of a broader push into robotics, drones.
-- [Microsoft president says AI models converse using "language" humans don't understand](https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/) — 19:44 UTC
-  Executive floats pre-release testing or halting of models "deemed too dangerous."
-- [New York Times sues SpaceX to stop Grok from stealing news in real time](https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/) — 19:22 UTC
-  NYT wants all Grok models trained on its articles destroyed.
-- [Car prices to tick up as AI data centers gobble up chips needed by automakers](https://arstechnica.com/cars/2026/12/ai-fueled-chip-shortage-will-add-300-to-new-car-prices-by-2027-report-says/) — 17:53 UTC
-  Car buyers prepare to pay the toll as memory chip shortage comes for automakers.
-- [A tale of two production designs: Ramayana and Whalefall](https://arstechnica.com/culture/2026/12/a-tale-of-two-production-designs-ramayana-and-whalefall/) — 17:42 UTC
-  Production designer Ramsey Avery faced very different challenges bringing two worlds to vivid life.
-- [Reminder: Donate to win swag in our annual Charity Drive sweepstakes](https://arstechnica.com/gaming/2026/12/reminder-donate-to-win-swag-in-our-annual-charity-drive-sweepstakes-19/) — 17:23 UTC
-  Help raise a charity haul that's already near $9,000 in just a few days.
-- [Google unveils Nano Banana 3 image model supporting transparency and layers](https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/) — 17:14 UTC
-  The new model rolls out across Google's Gemini ecosystem today.
-- [Toba supervolcano has fuel for eruptions, but not as big as its past ones](https://arstechnica.com/science/2026/12/toba-supervolcano-has-fuel-for-eruptions-but-not-as-big-as-its-past-ones/) — 16:52 UTC
-  Map of a supervolcano's plumbing spots fresh magma remains of past eruptions.
-- [The EV market isn't getting a fair shake in America](https://arstechnica.com/cars/2026/12/automakers-say-ev-demand-is-weak-but-are-they-making-enough-to-find-out/) — 15:00 UTC
-  Shifting policies and shrinking choices make it harder to measure Americans' EV demand.
-- [Ars Live: How to make sure AI benefits society, Tuesday at 1:30pm US Eastern](https://arstechnica.com/staff/2026/12/ars-live-how-to-make-sure-ai-benefits-society/) — 14:30 UTC
-  Join us for a talk with Alondra Nelson, who helped develop an AI Bill of Rights.
-- [Unistellar Envision review: Smart binoculars at a stupid price](https://arstechnica.com/gadgets/2026/12/unistellar-envision-review-smart-binoculars-at-a-stupid-price/) — 14:12 UTC
-  These have a few neat tricks, but none are worth the price of admission.
+- [NASA's Mars Odyssey orbiter runs out of fuel after 25 years](https://arstechnica.com/space/2026/12/nasas-mars-odyssey-orbiter-ends-record-setting-mission/) — 23:04 UTC
+  "There is a time for many words, and there is also a time for sleep."
+- [Microsoft finally addresses years of complaints about Windows Search](https://arstechnica.com/gadgets/2026/12/microsoft-finally-addresses-years-of-complaints-about-windows-search/) — 22:18 UTC
+  Windows 11's taskbar Search mercifully ditches its WebView2 shell and preview pane.
+- [US babies may need extra measles shot as virus runs wild, pediatricians say](https://arstechnica.com/health/2026/12/pediatricians-say-more-babies-should-get-extra-measles-shot-as-outbreaks-rage/) — 21:49 UTC
+  A "dose zero" is recommended for babies 6–11 months old in certain circumstances.
+- [Spaceballs: The New One teaser sends up Star Wars, Dune, Avatar](https://arstechnica.com/culture/2026/12/spaceballs-the-new-one-teaser-sends-up-star-wars-dune-avatar/) — 21:29 UTC
+  Also: New teaser for Apple TV's Neuromancer , an adaptation of William Gibson's seminal novel.
+- [Unsealed texts show Alice Huang’s alleged role in smuggling Nvidia chips to China](https://arstechnica.com/tech-policy/2026/12/unsealed-texts-show-alice-huangs-alleged-role-in-smuggling-nvidia-chips-to-china/) — 21:15 UTC
+  First US charges of Nvidia chip smugglers tiptoe around Jensen Huang’s missteps.
+- [Google will spin up quantum computer at MIT in 2028](https://arstechnica.com/gadgets/2026/12/google-will-spin-up-quantum-computer-at-mit-in-2028/) — 20:36 UTC
+  Google is being paid an undisclosed sum to build and operate the computer for MIT.
+- [Supreme Court's 9-0 ruling against Paramount helps users fight privacy violations](https://arstechnica.com/tech-policy/2026/12/scotus-adopts-broad-definition-of-consumer-making-it-easier-to-sue-video-firms/) — 20:25 UTC
+  Court says 1988 video privacy law applies even when consumers don't buy a video.
+- [The catastrophic New Glenn failure appears to have transformed Blue Origin](https://arstechnica.com/space/2026/12/the-catastrophic-new-glenn-failure-appears-to-have-transformed-blue-origin/) — 19:50 UTC
+  Has the sleeping giant of the US space industry finally awoken?
+- [Backblaze customer found a tracking pixel that sent user file names to LinkedIn](https://arstechnica.com/information-technology/2026/12/backblaze-customer-found-a-tracking-pixel-that-sent-user-file-names-to-linkedin/) — 19:24 UTC
+  Backblaze accidentally added a Facebook pixel to some website pages in 2021, too.
+- [Ancient DNA shows no sign of modern dog breeds until the Middle Ages](https://arstechnica.com/science/2026/12/europes-dog-breeds-can-be-traced-back-to-the-middle-ages/) — 19:11 UTC
+  Until recently, European dogs were genetically a lot like their Bronze Age ancestors.
+- [Kodak revives microfilm production as analog backup with 500-year shelf life](https://arstechnica.com/gadgets/2026/12/kodak-revives-microfilm-production-as-analog-backup-with-500-year-shelf-life/) — 17:57 UTC
+  Microfilm offers analog backup against risk of cyberattacks, digital data loss.
+- [Chiding EPA, scientists say it’s clear climate change impacts health](https://arstechnica.com/science/2026/12/chiding-epa-scientists-say-its-clear-climate-change-impacts-health/) — 15:13 UTC
+  Review calls emissions an “indisputable danger to human health.”
+- [A soldier made $400,000 betting on Maduro raid. Now he’s going on trial.](https://arstechnica.com/tech-policy/2026/12/soldier-who-made-400k-betting-on-the-maduro-raid-is-going-on-trial/) — 14:58 UTC
+  Jury will decide if special forces soldier broke insider trading laws betting on military actions on Polymarket.
+- [Vinyl in 2026: The state of an unlikely music-industry survivor](https://arstechnica.com/gadgets/2026/12/vinyl-in-2026-the-state-of-an-unlikely-music-industry-survivor/) — 12:00 UTC
+  And what do you need if you want to join in on the fun?
 
 ## Wired
 
+- [Nvidia Warns Investors of Potential Financial Fallout From Jensen Huang Scandal](https://www.wired.com/story/nvidia-warns-of-coming-financial-hits-for-jensen-huang-scandal/) — 22:45 UTC
+  In a delayed earnings filing, the company disclosed new details about government investigations and the White House’s role in reinstating Huang as CEO.
+- [‘Dune: Part Three’ Review: This Movie Offers Plenty of Vibes—and Not Much Else](https://www.wired.com/story/dune-part-three-offers-plenty-of-vibes-and-not-much-else/) — 22:00 UTC
+  Denis Villeneuve’s final Dune movie is visually stunning, but both its characters and narrative lack the depth to make it truly epic.
+- [Howard Lutnick Is About to Sit in the Hot Seat](https://www.wired.com/story/howard-lutnick-is-about-to-sit-in-the-hot-seat/) — 22:00 UTC
+  Congressional investigators want to know if the Commerce Department gave Nvidia sensitive information.
+- [OpenAI ‘Power Users’ Are Driving Up Water and Energy Use](https://www.wired.com/story/openai-power-users-water-and-energy-use/) — 21:00 UTC
+  A new report reveals the resource cost of individual queries, but the company still hasn’t disclosed its overall water or energy use.
+- [The Guy Behind Siri Wants to Make Online Shopping Less Scammy](https://www.wired.com/story/the-internet-sucks-but-better-things-are-possible-maybe/) — 19:45 UTC
+  AI agents like Meta’s Muse and OpenAI’s Dots are buying a whole bunch of stuff this holiday season. Tom Gruber wants to make sure they’re acting in our best interests.
+- [Polymarket Claims Free Speech Protections in ‘Hail Mary’ Effort to Avoid Ban](https://www.wired.com/story/polymarket-claims-its-a-media-company-and-cant-be-banned/) — 17:25 UTC
+  The prediction market has launched a First Amendment legal challenge to Utah’s attempted ban, claiming that it’s a free speech issue for traders.
+- [The UK Plans to Arm Police With £120 Million Worth of Weapons](https://www.wired.com/story/the-uk-plans-to-arm-police-with-120-million-pounds-worth-of-weapons/) — 14:02 UTC
+  Small-caliber impact launchers and pepper balls are among the so-called “less lethal weaponry” being stocked across the country. Despite the name, the UN warns these weapons can still be fatal.
+- [Amazon Bee Eclipse Review: AI Notetaking Assistant](https://www.wired.com/review/amazon-bee-eclipse/) — 14:00 UTC
+  The Eclipse ditches the always-on wristband form factor of the Bee Frontier in favor of a sleeker credit-card shape.
+- [The Malware Iran Used to Hack US Water Utilities Was Disruptive, Simple, and Likely AI-Coded](https://www.wired.com/story/the-malware-iran-used-to-hack-us-water-utilities-was-disruptive-simple-and-likely-ai-coded/) — 13:00 UTC
+  Security firm Dragos has uncovered Turntag, unsophisticated malware that nonetheless caused significant disruption as part of Iran’s hacking campaign against more than a hundred US water utilities.
+- [The Best Motorola Phones, From Signature 27 to Razr (2026)](https://www.wired.com/story/best-motorola-phones/) — 12:15 UTC
+  Motorola phones may seem old-school, but they come in fun colors and run the gamut from flagship specs and flip phones to budget bargains.
+- [He Was Trapped in a Scam Compound. Now He’s an Award-Winning Scam Fighter](https://www.wired.com/story/he-was-trapped-in-a-scam-compound-now-hes-an-award-winning-scam-fighter/) — 12:00 UTC
+  Mohammad Muzahir, who leaked a crypto scam compound’s secrets to WIRED, has won the Blueprint for Free Speech Whistleblower Prize—and he’s co-developing a video game about his experience.
+- [New York Is Using AI to Clean Up ‘Policy Sludge’](https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/) — 12:00 UTC
+  Governor Kathy Hochul says the effort, which took less than six months, might have taken seven years if done by humans.
+- [AirPods Pro 3 Are Still at Their Black Friday Price](https://www.wired.com/story/apple-airpods-pro-3-deal-december-2026/) — 11:45 UTC
+  Cyber Monday is over, but these top-tier earbuds have quietly remained at $150, their lowest price ever.
+- [I Used a Chatbot Posing as a Shitty Ex to Get Over My Breakup](https://www.wired.com/story/the-ex-bot-saved-me-from-hitting-up-my-ex-and-annoying-my-friends/) — 11:45 UTC
+  The deliberately rude Ex-Bot is meant to stop you from contacting a former flame. Could it help me move on?
 - [Meet the Alleged Left-Wing ‘Terror Group’ No One Has Heard Of](https://www.wired.com/story/turtle-island-liberation-front-antifa-terrorism-bomb-plot/) — 11:00 UTC
-  Maybe it’s an Antifa cell. Maybe it’s a Trump administration psyop. One thing is for certain: The prosecution of the Turtle Island Liberation Front is the future.
-- [Lectric Xpedition 2.0 Electric Cargo Bike Review: Unmatched Value](https://www.wired.com/review/lectric-xpedition2/) — 10:34 UTC
-  Sure, there are many better options, but not for $1,400.
-- [Rover Promo Codes and Referral Deals for December 2026](https://www.wired.com/story/rover-promo-code/) — 06:00 UTC
-  Score your Rover promo code for December 2026.
-- [Walmart Promo Codes: 20% Off for December 2026](https://www.wired.com/story/top-walmart-promo-codes/) — 06:00 UTC
-  Score $10 off with our Walmart promo codes and coupon, and shop flash deals up to 65% off today.
-- [Udemy Coupon Codes: 20% Off December 2026](https://www.wired.com/story/udemy-promo-code/) — 06:00 UTC
-  Learn new skills for less. Discover how to apply a promo code for Udemy, find verified online discounts, and save on professional development.
-- [Instacart Promo Code: $15 Off | December 2026](https://www.wired.com/story/instacart-promo/code/) — 06:00 UTC
-  Find the best Instacart promo code for massive savings in December 2026.
-- [Expedia Coupons: 50% Off](https://www.wired.com/story/expedia-coupon/) — 06:00 UTC
-  Book your next getaway with Expedia and get up to 75% off your stay, with or without a promo code.
-- [Best Buy Discount Codes: 60% Off](https://www.wired.com/story/best-buy-discount-code/) — 06:00 UTC
-  Find the latest Best Buy promo codes and offers, including 10% back in rewards for new cardmembers and free 2-day shipping with My Best Buy Plus, here at WIRED.
-- [HP Coupon Codes and Deals December 2026](https://www.wired.com/story/hp-coupon-code/) — 06:00 UTC
-  Save up to 60%, plus an extra 20% with HP promo codes for laptops, printers, PCs, and more tech.
-- [Whoop Promo Codes: 20% Off This December 2026](https://www.wired.com/story/whoop-promo-code/) — 06:00 UTC
-  Whether you're looking for a Whoop free trial, student discount, or military savings, our guide to Whoop promo codes will help you maximize your membership benefits. Stay on top of your fitness goals for less.
-- [eBay Coupons: 20% Off in December 2026](https://www.wired.com/story/ebay-coupon-code/) — 06:00 UTC
-  Save up to 60% on a selection of items at eBay, including electronics, home products, card games, car parts and more.
-- [Casetify Promo Codes | 15% Off December 2026](https://www.wired.com/story/casetify-promo-code/) — 06:00 UTC
-  Keep your phone protected and your wallet happy with these proven strategies to secure a Casetify promo code, student discount, and sitewide deals.
-- [Braun Promo Codes: 15% Off December 2026](https://www.wired.com/story/braun-promo-code/) — 06:00 UTC
-  Unlock exclusive savings on Braun IPL, shavers, and grooming products. Find verified Braun promo codes and expert tips to maximize your discounts.
-- [Google Wants AI Art to Grow Up—and Hired an Ex-Apple Designer to Lead the Effort](https://www.wired.com/story/google-wants-ai-art-to-grow-up-and-hired-an-ex-apple-designer-to-lead-the-effort/) — 17:00 UTC
-  Former iPhone camera designer Johnnie Manzari, now at DeepMind, tells WIRED that AI image tools need to go beyond text prompts. Today, Google debuted a new interface for making higher-quality images.
-- [Best Laptops for College Students (2026): MacBooks and Beyond](https://www.wired.com/story/best-college-laptops/) — 14:30 UTC
-  Laptops for college should be portable, offer long battery life, and be well priced. Based on testing hundreds of models, these are my top picks.
+  Maybe it’s an antifa cell. Maybe it’s a Trump administration psyop. One thing is for certain: The prosecution of the Turtle Island Liberation Front is the future.
 
 ## Engadget
 
-- [Improve your iPad experience by doing these simple things](https://www.engadget.com/2335613/improve-ipad-experience-doing-simple-things/) — 01:00 UTC
-  If your iPad still feels like an oversized phone, a few simple setting changes can improve how it handles your work, notes and daily routine.
-- [How to manage dual SIM cards on your Android phone](https://www.engadget.com/2335611/how-to-manage-dual-sim-card-android/) — 00:30 UTC
-  Keeping work and personal numbers apart gets simpler once you know how to manage dual SIM cards on Android and switch SIM cards when your plans change.
-- [Your iPhone has a flashing notification light — here's how to enable it](https://www.engadget.com/2335608/iphone-flashing-notification-light-how-to-enable/) — 00:00 UTC
-  Take control of your iPhone's flashing notification light, from switching it on for silent alerts to stopping your phone flashing at the wrong moments.
-- [Why your Roku device keeps losing its Wi-Fi connection](https://www.engadget.com/2335606/roku-device-wifi-disconnecting-5ghz-fixes/) — 23:30 UTC
-  There are a few easy-to-fix problems that might be interfering with your connection.
-- [Crypto casino Stake may end US operations after legal troubles](https://www.engadget.com/2340346/crypto-casino-stake-may-end-us-operations-after-legal-troubles/) — 23:25 UTC
-  The platform has been banned in multiple states.
-- [Anyone with a YouTube account can now enroll in its deepfake detection feature](https://www.engadget.com/2340320/anyone-with-a-youtube-account-can-now-enroll-in-its-deepfake-detection-feature/) — 23:00 UTC
-  You can now enroll in YouTube's deepfake detection feature via the mobile app.
-- [Which Android smart watch is the closest counterpart to the Apple Watch Series 12?](https://www.engadget.com/2335604/which-android-smartwatch-equivalent-to-apple-watch-series-12/) — 23:00 UTC
-  The Pixel Watch 5 matches Apple's $399 watch on price, size and storage.
-- [Anthropic bans using Claude to break widely used cryptography](https://www.engadget.com/2340314/anthropic-bans-using-claude-to-break-widely-used-cryptography/) — 22:55 UTC
-  The new rules follow a joint statement urging the adoption of post-quantum cryptography.
-- [The photographer of the Windows XP Bliss wallpaper has died](https://www.engadget.com/2340266/the-photographer-of-the-windows-xp-bliss-wallpaper-has-died/) — 22:13 UTC
-  Charles O'Rear captured the famous image of Northern California in 1996.
-- [The Ghost of Tsushima anime's first trailer delivers brief brutality](https://www.engadget.com/2340207/the-ghost-of-tsushima-animes-first-trailer-delivers-brief-brutality/) — 21:26 UTC
-  The series is coming to Crunchyroll in 2028.
-- [Magic: The Gathering is getting a Star Wars collab in 2027](https://www.engadget.com/2340165/magic-the-gathering-is-getting-a-star-wars-collab-in-2027/) — 21:03 UTC
-  The new cards are the latest in Wizards of the Coast's Universes Beyond series adapting third-party IP.
-- [Your old desktop PC is more useful than you might think](https://www.engadget.com/2331622/old-desktop-pc-usefulness-explained/) — 21:00 UTC
-  An old desktop may seem like nothing more than e-waste, but you can repurpose one to great effect - sometimes without spending even a single penny.
-- [Comic book legend Frank Miller has died](https://www.engadget.com/2340010/comic-book-legend-frank-miller-has-died/) — 20:15 UTC
-  His major works include Batman: The Dark Knight Returns, Sin City and 300.
-- [Rode just launched its first-ever wireless headphones](https://www.engadget.com/2339936/rode-just-launched-its-first-ever-wireless-headphones/) — 19:54 UTC
-  This take on the popular NTH-50 boasts "studio-grade" microphones.
-- [How easy is it to build your own speakers?](https://www.engadget.com/2331618/how-easy-to-build-speakers/) — 19:30 UTC
-  Speakers are, fundamentally, very simple devices. That makes it entirely possible to build your own, and it doesn't necessarily have to be hard.
+- [Missouri senator proposes a one-year moratorium on AI data center construction](https://www.engadget.com/2341643/missouri-senator-proposes-a-one-year-moratorium-on-ai-data-center-construction/) — 23:21 UTC
+  It's the first Republican-led federal proposal to limit new data center builds.
+- [Apple takes its $2 billion EU fine to court](https://www.engadget.com/2341609/apple-takes-its-2-billion-eu-fine-to-court/) — 22:30 UTC
+  Apple's lawyer argued streaming services like Spotify are "thriving" under its rules.
+- [Meta faces UK antitrust investigation over blocking third-party AI agents from WhatsApp](https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/) — 21:08 UTC
+  The CMA might force the company to let rival AI agents run on the app at least until the investigation wraps up.
+- [ChatGPT promised Tumbler Ridge shooter notoriety for mass killing in a disturbing novella](https://www.engadget.com/2341471/chatgpt-promised-tumbler-ridge-shooter-notoriety-for-mass-killing-in-a-disturbing-novella/) — 20:51 UTC
+  In one exchange, the chatbot generated a story chronicling the aftermath of a mall shooting.
+- [Polymarket is mounting a First Amendment defense against a ban in Utah](https://www.engadget.com/2341416/polymarket-is-mounting-a-first-amendment-defense-against-a-ban-in-utah/) — 20:25 UTC
+  The prediction market platform argues it is actually a publisher.
+- [We finally have a trailer for Spaceballs 2 and it's got plenty of Rick Moranis](https://www.engadget.com/2341365/we-finally-have-a-trailer-for-spaceballs-2-and-its-got-plenty-of-rick-moranis/) — 19:54 UTC
+  The film is inexplicably not titled The Search for More Money.
+- [Americans have majorly soured on AI this year, Pew poll finds](https://www.engadget.com/2341269/americans-have-majorly-soured-on-ai-this-year-pew-poll-finds/) — 19:07 UTC
+  People are especially wary of its impact on the news and on human relationships.
+- [Rivian owners can start using the Point to Point assisted driving system as soon as next week](https://www.engadget.com/2341192/rivian-owners-can-start-using-the-point-to-point-assisted-driving-system-as-soon-as-next-week/) — 18:25 UTC
+  The company also unveiled a robotaxi it's making for Uber.
+- [The new teaser for Apple's Neuromancer show is cyberpunk in all the right ways](https://www.engadget.com/2341047/the-new-teaser-for-apples-neuromancer-show-is-cyberpunk-in-all-the-right-ways/) — 17:21 UTC
+  The original novel pretty much wrote the blueprint for this type of neo-noir.
+- [The Italian Space Agency will build a habitat for NASA's Moon Base](https://www.engadget.com/2341033/the-italian-space-agency-will-build-a-habitat-for-nasas-moon-base/) — 17:16 UTC
+  Humans could be living on the moon for up to 30 days at a time by 2032.
+- [The first Sonic the Hedgehog 4 trailer is filled with time travel shenanigans](https://www.engadget.com/2340941/the-first-sonic-the-hedgehog-4-trailer-is-filled-with-time-travel-shenanigans/) — 16:25 UTC
+  Interestingly, there are barely any humans in the footage.
+- [Spotify lays off 400 workers as it reduces its headcount by 5 percent](https://www.engadget.com/2340845/spotify-lays-off-400-workers-as-it-reduces-its-headcount-by-5-percent/) — 15:43 UTC
+  The company said up to another 250 jobs are at risk.
+- [Bee Eclipse review: A $100 AI note-taker with lots of room for improvement](https://www.engadget.com/2340613/bee-eclipse-review-ai-note-taker-with-room-to-improve/) — 14:00 UTC
+  Setting aside privacy and social contract concerns, for the generated summaries and suggested actions to be useful, the transcriptions must first be good.
+- [Rivian AI and Autonomy Day 2026: Live updates on the Uber D2 robotaxi, new interface and Point to Point](https://www.engadget.com/2340213/rivian-ai-autonomous-driving-live-blog-point-to-point-news/) — 14:00 UTC
+  Expect updates on the company's Point to Point system.
 
-_85 stories from 6 of 6 feeds._
+_83 stories from 6 of 6 feeds._
