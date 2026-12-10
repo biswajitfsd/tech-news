@@ -29,7 +29,11 @@ FEEDS = {
     "Ars Technica": "https://feeds.arstechnica.com/arstechnica/index",
     "Wired": "https://www.wired.com/feed/rss",
     "Engadget": "https://www.engadget.com/rss.xml",
+    # Not a single feed: the top newsletters in Substack's Technology category
+    # (substack.com/?category=technology), each read from its own RSS feed.
+    "Substack": "https://substack.com/api/v1/category/public/4/all?page=0",
 }
+SUBSTACK_API = FEEDS["Substack"]
 WINDOW = dt.timedelta(hours=24)
 MAX_PER_FEED = 15
 DESC_LEN = 220
@@ -135,6 +139,24 @@ def fetch_feed(url: str) -> list[dict]:
     return items
 
 
+def fetch_substack(api_url: str) -> list[dict]:
+    """Merge the RSS feeds of the publications a Substack category lists."""
+    raw, _ = http_get(api_url)
+    pubs = json.loads(raw)["publications"]
+
+    def one(pub: dict) -> list[dict]:
+        try:
+            items = fetch_feed(f"https://{pub['subdomain']}.substack.com/feed")
+        except Exception:
+            return []  # one newsletter's feed failing shouldn't drop the rest
+        for i in items:
+            i["description"] = f"{pub['name']} — {i['description']}" if i["description"] else pub["name"]
+        return items
+
+    with ThreadPoolExecutor(max_workers=12) as pool:
+        return [i for items in pool.map(one, pubs) for i in items]
+
+
 class MetaParser(HTMLParser):
     """Collect <meta> tags from the page head."""
 
@@ -180,7 +202,7 @@ def main() -> int:
     sections, failures = [], []
     for name, url in FEEDS.items():
         try:
-            items = fetch_feed(url)
+            items = fetch_substack(url) if url == SUBSTACK_API else fetch_feed(url)
         except Exception as exc:  # one bad feed shouldn't sink the digest
             failures.append(f"{name}: {exc}")
             continue
