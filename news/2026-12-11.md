@@ -1,13 +1,17 @@
 # Tech News — 2026-12-11
 
-Stories published between 2026-12-10 14:07 and 2026-12-11 14:07 UTC.
+Stories published between 2026-12-10 15:28 and 2026-12-11 15:28 UTC.
 
 ## Hacker News
 
+- [Radius](https://earendil.com/posts/radius/) — 14:57 UTC
+  Today Earendil is excited to move Radius out of alpha and launch Radius memberships.
+- [HashiCorp hasn't updated about the breach since 44 hours](https://twitter.com/GergelyOrosz/status/2131369752366821563) — 13:44 UTC
+  As it's been 44 hours with zero updates, here goes on what HashiCorp is telling SOME of its customers (those who can get on a call with an exec): 1. tl;dr: they don't know and it's why there's no comms 2. They have no…
 - [Anthropic CEO Dario Amodei wants to destroy open LLMs through the TRACE Act](https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants) — 12:28 UTC
 - [Whoops We All Relied on Microsoft and Got Burned Again](https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/) — 12:16 UTC
   Stay in technology long enough and you learn each company's tic. Fire the CEO, reorganize, rebrand, merge, it never matters. IBM ruins whatever it buys because it tries to slot it into its global sales channel and…
-- [Don McLean, Singer-Songwriter of "American Pie" and "Vincent," Dies at 81](https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/) — 09:42 UTC
+- [Don McLean has died](https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/) — 09:42 UTC
 - [Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates) — 09:13 UTC
   We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.
 - [OpenFace – a permanent archive for open-source AI models](https://openface.co/) — 08:57 UTC
@@ -24,14 +28,10 @@ Stories published between 2026-12-10 14:07 and 2026-12-11 14:07 UTC.
   Anthropic caught Claude making up a language to hide its reasoning; thankfully @IOLing_official has been preparing for this for decades! I was a IOL medalist way back when (& way too prolific US olympiad author). Let's…
 - [Pretraining data can play a large role in misalignment](https://alignment.anthropic.com/2026/pretraining-misalignment/) — 01:42 UTC
   We find several lines of evidence that suggest pretraining data contributes to model misalignment, and argue that AI developers should mitigate this.
-- [Artex: AI autonomous penetration testing system](https://github.com/BaaRai/ARTEX) — 00:31 UTC
-  ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. - BaaRai/ARTEX
 - [Breaking HDCP 2.x – Part 1: Keys in the Firmware](https://binary.ninja/2026/12/10/breaking-hdcp-2x-keys-in-the-firmware.html) — 23:32 UTC
   Recovering HDCP private keys and lc128 from monitor firmware and beyond
 - [Bring back netbooks please](https://jetgirl.art/bring-back-netbooks-please/) — 20:48 UTC
   SonyVAIOPCG-U1-2 I have an iPad. I do not want to put a floppy keyboard on it. That keyboard is mushy and hard to use. Tablets took up the space these had...
-- [Visualizing code helps a lot](https://www.robimoller.com/blog/article/2026/12/visualizing-code-helps-a-lot) — 20:24 UTC
-  I'm extremely fatigued by the Text Dumps LLMs throw at me whenever I ask it to explain code. For a minute I thought artifacts were much better, but then the fatigue set in again.
 
 ## TechCrunch
 
@@ -68,11 +68,19 @@ Stories published between 2026-12-10 14:07 and 2026-12-11 14:07 UTC.
 
 ## The Verge
 
+- [Marvel’s Wolverine for PS5 is half off for the next several hours](https://www.theverge.com/gadgets/1054737/marvel-wolverine-playstation-5-deal-sale) — 15:03 UTC
+  Amazon is offering a limited time deal for Prime members looking to score the best price yet on Marvel’s Wolverine, the third-person slash-em-up by Insomniac Games. Originally $69.99, but recently knocked down to $49.99…
+- [Nintendo game cartridges just joined the vibe-coding party thanks to Epilogue](https://www.theverge.com/games/1054215/nintendo-epilogue-operator-sdk-shaders-music-playback-afterplay-steam) — 15:00 UTC
+  I've been listening to amazing Game Boy chiptunes for hours - by playing them off my actual Nintendo cartridges as if they were CDs. Then the other day, I turned the solar sensor that Metal Gear Solid creator Hideo…
+- [The minimalist phones are starting to figure it out](https://www.theverge.com/gadgets/1054342/minimalist-phones-best-apps-light-commodore) — 15:00 UTC
+  For more than a decade now, the team building the Light Phone has been hearing the same bit of feedback over and over. I love your phone, people always say, and once it has this one other thing, I'm in. Over time, Light…
+- [Android Auto’s big redesign is starting to roll out](https://www.theverge.com/tech/1054724/android-auto-redesign-beta) — 14:52 UTC
+  The big Android Auto redesign that Google first teased in May is finally starting to roll out. Several users on Reddit, who say they're enrolled in the Android Auto beta, spotted the new design taking over their car's…
 - [Everything looks like GTA VI now](https://www.theverge.com/entertainment/1054067/gta-6-real-world) — 14:00 UTC
   Play too much Grand Theft Auto VI and you might experience some strange symptoms. Maybe you find yourself frustrated in real-world traffic because you can't zip around like in the game. Maybe you're more aware of the…
 - [Meta’s Muse Charm is a little too cute](https://www.theverge.com/tech/1053803/meta-muse-charm-ai-review) — 13:00 UTC
   The Muse Charm lives up to its name: It is charming. But after using it for a week, I can't for the life of me tell you who it's for. I mean, I do know who it's for. It's for Mark Zuckerberg, who wants to get a piece of…
-- [Elizabeth Warren is sharpening her knives for AI industry](https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang) — 13:00 UTC
+- [Elizabeth Warren is sharpening her knives for the AI industry](https://www.theverge.com/policy/1054194/elizabeth-warren-ai-jensen-huang) — 13:00 UTC
   Sen. Elizabeth Warren (D-MA) is ready to use her power as incoming chair of the Senate Banking Committee to rein in AI - even if it means threatening executives with prison. "Companies and executives shouldn't be able…
 - [2026 was a year for the film nerds](https://www.theverge.com/entertainment/1048359/film-2026) — 12:00 UTC
   Times are strange in Hollywood. Consolidation is threatening the established order, new formats are destroying attention spans, and the murky shadow of AI looms large. All of those things, along with dangers we're not…
@@ -80,14 +88,6 @@ Stories published between 2026-12-10 14:07 and 2026-12-11 14:07 UTC.
   On Friday, we told you how garage door opener giant Chamberlain had seemingly given itself a forever license to do anything it wants with your data, including training AI, in new MyQ Terms of Service effective January…
 - [Big Walk developer says ‘Free Palestine’ and calls for Xbox boycott at The Game Awards](https://www.theverge.com/news/1054482/big-walk-developer-says-free-palestine-and-calls-for-xbox-boycott-at-the-game-awards) — 02:57 UTC
   Big Walk games studio House House just won the Games for Impact award at The Game Awards, and developer Jake Strasser had a message for the crowd that received 25 seconds of applause: "Free Palestine." After giving the…
-- [Fallout season 3 streams in the summer](https://www.theverge.com/entertainment/1054431/fallout-season-3-trailer-amazon-prime-video) — 01:59 UTC
-  It's looking like a post-apocalyptic summer in 2027. Amazon revealed that season 3 of its live-action Fallout series will debut next summer, and we also got a very brief teaser trailer hinting at what's in store. It's…
-- [The next BioShock is a new shooter called Memento Mori](https://www.theverge.com/games/1054313/bioshock-memento-mori-remake) — 01:29 UTC
-  BioShock is back in a big way. At The Game Awards, 2K announced details about two upcoming BioShock titles: a new game called BioShock Memento Mori and a remake of the original that kicked off the franchise. Memento…
-- [The Game Awards 2026: All the biggest news and trailers](https://www.theverge.com/entertainment/1053900/the-game-awards-2026-news-trailers-announcements) — 00:30 UTC
-  Another edition of The Game Awards has come and gone, and this year it was a jam-packed showcase in more ways than one. Big Walk developer House House made headlines not just by winning awards, but by using the…
-- [The Odyssey 4K Blu-ray is supposed to look that way](https://www.theverge.com/tech/1053988/odyssey-4k-blu-ray-look-is-deliberate-choice) — 22:01 UTC
-  Christopher Nolan isn't a stranger to criticism when it comes to the choices made for the disc releases of his films. Even some theatrical decisions have sent the internet into rage: Tenet's dialogue was criticized for…
 
 ## Ars Technica
 
@@ -109,25 +109,17 @@ Stories published between 2026-12-10 14:07 and 2026-12-11 14:07 UTC.
   Google's model upgrade promises faster and better answers in Gemini Notebook.
 - [The 2027 Rivian R2 more than lives up to the hype](https://arstechnica.com/cars/2026/12/the-2027-rivian-r2-is-the-best-suv-weve-driven-this-year/) — 16:19 UTC
   The electric midsize SUV goes right to the head of the pack.
-- [The US needs rare earth minerals. This startup has a cleaner way to get them.](https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/) — 15:15 UTC
-  Alta says it's ready to scale up e-waste process for rare earths used in magnets for consumer gadgets, weapons.
-- [Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog](https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/) — 15:00 UTC
-  "Launch capacity remains the biggest constraint to unlocking the global space economy."
 
 ## Wired
 
+- [Aura’s Holiday Sale (2026): A Perfect Last-Minute Gift](https://www.wired.com/story/aura-frames-holiday-sale-12-2026/) — 14:26 UTC
+  Every year, without fail, at least three people ask me which digital photo frame to buy their loved ones for the holidays. The answer: Aura.
 - [The Federal Government Just Banned Your Favorite Hemp-Based THC Drinks and Gummies](https://www.wired.com/story/the-federal-government-just-banned-your-favorite-hemp-based-thc-drinks-and-gummies/) — 12:00 UTC
   The new US federal restrictions on hemp-based products that get people high amount to a death blow to the multibillion-dollar industry.
 - [This Chinese ‘Copycat’ EV Is Banned From Europe](https://www.wired.com/story/this-chinese-copycat-ev-byd-is-banned-from-europe/) — 10:30 UTC
   Lawsuits over auto design are rare in the European Union. Jaguar Land Rover just won one defending the Defender.
 - [Fyre Fest Landed Billy McFarland in Prison. He Wants to Run It Back](https://www.wired.com/story/billy-mcfarland-still-wants-to-make-fyre-fest-happen-so-do-the-people-who-bought-his-notorious-brand/) — 10:00 UTC
   A rival group is planning a new Fyre Fest next year, but its fraudster cofounder tells WIRED he can compete—under a different name.
-- [Priceline Promo Codes & Coupons: 10% Off December 2026](https://www.wired.com/story/priceline-promo-code/) — 06:00 UTC
-  Unlock massive discounts on Priceline hotels, flights, and rental cars. Find verified Priceline coupon codes and deals for Express Deals, student discounts, and more.
-- [Hotels.com Coupon Codes: 50% Off for December 2026](https://www.wired.com/story/hotels-com-coupon/) — 06:00 UTC
-  Unlock significant savings on hotels, resorts, and getaways with our verified Hotels.com promo codes and gift card discounts. Plan your perfect trip today!
-- [Lego Promo Code | 20% Off December 2026](https://www.wired.com/story/lego-promo-code/) — 06:00 UTC
-  Get the best deals on your favorite building sets, from free shipping over $35 to exclusive gifts with purchase using a Lego coupon code.
 - [Hydrow Discount Code: Save Up to $150 | December 2026](https://www.wired.com/story/hydrow-discount-code/) — 06:00 UTC
   Save on rowers and accessories with Hydrow coupons, including an exclusive discount of $50.
 - [HelloFresh Promo Codes: 55% Off for December 2026](https://www.wired.com/story/hellofresh-coupon/) — 06:00 UTC
@@ -136,6 +128,12 @@ Stories published between 2026-12-10 14:07 and 2026-12-11 14:07 UTC.
   Use these verified Birdfy discount codes to score up to 40% off smart feeders, camera kits, and accessories.
 - [AirDoctor Coupon Codes: 40% Off | December 2026](https://www.wired.com/story/airdoctor-coupon-code/) — 06:00 UTC
   Save up to $400 on top air purifiers and filters with verified AirDoctor promo codes and special offers for 2026.
+- [Priceline Promo Codes & Coupons: 10% Off December 2026](https://www.wired.com/story/priceline-promo-code/) — 06:00 UTC
+  Unlock massive discounts on Priceline hotels, flights, and rental cars. Find verified Priceline coupon codes and deals for Express Deals, student discounts, and more.
+- [Hotels.com Coupon Codes: 50% Off for December 2026](https://www.wired.com/story/hotels-com-coupon/) — 06:00 UTC
+  Unlock significant savings on hotels, resorts, and getaways with our verified Hotels.com promo codes and gift card discounts. Plan your perfect trip today!
+- [Lego Promo Code | 20% Off December 2026](https://www.wired.com/story/lego-promo-code/) — 06:00 UTC
+  Get the best deals on your favorite building sets, from free shipping over $35 to exclusive gifts with purchase using a Lego coupon code.
 - [Acer Promo Codes: 40% Off](https://www.wired.com/story/acer-promo-code/) — 06:00 UTC
   From 40% off accessory bundles to verified student and military discounts, here's how to save on Predator, Nitro, and Swift laptops and monitors at Acer.com.
 - [Logitech Promo Codes and Deals: Up to $100 Off](https://www.wired.com/story/logitech-promo-code/) — 06:00 UTC
@@ -144,11 +142,11 @@ Stories published between 2026-12-10 14:07 and 2026-12-11 14:07 UTC.
   Want to stretch your gaming budget? Learn how to unlock massive savings on PS5 games, DualSense controllers, and PlayStation Plus memberships using gift cards and exclusive promotional codes.
 - [L.L.Bean Promo Codes and Coupons: 75% Off](https://www.wired.com/story/ll-bean-promo-code/) — 06:00 UTC
   Find the best L.L.Bean promo codes and coupons for 10% off your first order, major sale discounts, free shipping on $75+, and extra savings for select groups.
-- [Western Digital Promo Code: 15% Off](https://www.wired.com/story/western-digital-promo-code/) — 06:00 UTC
-  Get 15% off your first order at Western Digital when you register your email.
 
 ## Engadget
 
+- [7 of the best tech gifts that deserve a spot under the tree](https://www.engadget.com/2343253/best-tech-gifts-deserve-spot-under-christmas-tree/) — 14:23 UTC
+  Here's the best tech under $500 we tested this year.
 - [Boox Palma 3 review: A snappy smartphone-sized ereader with Android versatility](https://www.engadget.com/2343173/boox-palma-3-review/) — 13:30 UTC
   The Palma 3 offers the ease of e-paper reading and the versatility of Android, all in the size of a smartphone.
 - [How to block someone on TikTok](https://www.engadget.com/2342107/block-someone-on-tiktok-how-to/) — 13:15 UTC
@@ -177,11 +175,11 @@ Stories published between 2026-12-10 14:07 and 2026-12-11 14:07 UTC.
   He's worth around $120 billion, so this is largely symbolic.
 - [8 of the best gadget stocking stuffers under $25 that are actually worth giving](https://www.engadget.com/2342257/best-gadget-stocking-stuffers-under-25-dollars-worth-giving/) — 16:57 UTC
   These are fun, compact gadgets that will fit well within your budget and the stockings you're filling Christmas Eve.
-- [House votes to ban Chinese cars that basically aren't sold in the US anyway](https://www.engadget.com/2342216/house-votes-to-ban-chinese-cars-that-basically-arent-sold-in-the-us-anyway/) — 16:39 UTC
-  The Connected Vehicle Security Act of 2026 could take effect as soon as January if it passes the Senate and is signed into law.
 
 ## Substack
 
+- [Charts of the Week: Agents Pay In Cache](https://www.a16z.news/p/charts-of-the-week-agents-take-cache) — 15:08 UTC
+  a16z — SMBs On AI Rocketfuel; Another Theory of Junior Hiring Malaise; Tepid hiring with rock-bottom unemployment…what does it mean?
 - [The End of the AI Optimism](https://www.ai-supremacy.com/p/the-end-of-the-ai-optimism) — 10:35 UTC
   AI Supremacy — Is the next AI winter right around the corner? Jevons Paradox has reversed and broken down.
 - [The Pulse: Anthropic & Microsoft teaming up to stop capable open models?](https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft) — 17:36 UTC
@@ -192,11 +190,5 @@ Stories published between 2026-12-10 14:07 and 2026-12-11 14:07 UTC.
   ByteByteGo Newsletter — When you have an application that saves a change, what should happen next?
 - [Uncovering Hidden Giants in the Industrial Stack](https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial) — 15:33 UTC
   a16z — AI for Continuous Manufacturing
-- [Daisy Wolf](https://www.a16z.news/p/daisy-wolf) — 15:02 UTC
-  a16z — Daisy Wolf promoted to a16z General Partner
-- [One of My Portfolio Companies Is Making 5 Hires a Week With an AI Recruiter. Here’s the Playbook.](https://www.the-ai-corner.com/p/ai-recruiter-hiring-playbook-founders) — 14:49 UTC
-  The AI Corner — An AI recruiter finds candidates, writes the outreach and books interviews, while the founder runs the interviews and decides who gets an offer.
-- [16 AI Engineering Concepts For Software Engineers](https://newsletter.systemdesign.one/p/advanced-ai-concepts-for-software-engineers) — 14:09 UTC
-  The System Design Newsletter — #210: Part 4 - A Practical Guide to 16 Advanced AI Concepts
 
-_89 stories from 7 of 7 feeds._
+_85 stories from 7 of 7 feeds._
