@@ -131,12 +131,28 @@ a.fig:hover img{transform:scale(1.02)}
 .index a:hover .h{color:var(--ink)}
 .index a:hover .d{color:var(--press)}
 
+/* Reading list: a ruled, numbered index of engineering blogs */
+.intro{max-width:680px;margin:var(--s6) auto var(--s6);text-align:center;font:400 18px/1.55 var(--serif);color:var(--ink-2);text-wrap:pretty}
+.intro small{display:block;margin-top:var(--s2);font:500 12px/1.4 var(--sans);letter-spacing:.04em;color:var(--ink-3)}
+.reading{list-style:none;margin:0 auto;padding:0;max-width:860px;border-top:2px solid var(--rule-heavy)}
+.reading li{display:grid;grid-template-columns:48px 1fr auto;gap:var(--s2) var(--s5);align-items:baseline;padding:var(--s4) 0;border-bottom:1px solid var(--rule)}
+.reading .no{font:600 22px/1 var(--serif);color:var(--ink-4);font-variant-numeric:tabular-nums}
+.reading .copy{display:flex;flex-direction:column;gap:var(--s1);min-width:0}
+.reading h3{font:600 21px/1.25 var(--serif);letter-spacing:-.005em;margin:0}
+.reading h3 a{background:linear-gradient(var(--press),var(--press)) 0 100%/0 1px no-repeat;transition:background-size .2s var(--ease)}
+.reading h3 a:hover{background-size:100% 1px}
+.reading p{margin:0;color:var(--ink-3);font-size:14px}
+.reading .stat{font:500 12px/1.2 var(--sans);letter-spacing:.04em;color:var(--ink-2);font-variant-numeric:tabular-nums;white-space:nowrap;border:1px solid var(--rule-strong);padding:var(--s1) var(--s2);border-radius:2px}
+.reading .start .no{color:var(--press)}
+.reading .flag{font:600 11px/1.2 var(--sans);letter-spacing:.1em;text-transform:uppercase;color:var(--press)}
+
 footer{margin-top:var(--s7);padding-top:var(--s3);border-top:3px double var(--rule-heavy);font:500 12px/1.5 var(--sans);color:var(--ink-3);text-align:center}
 
 @media (max-width:760px){
   .lead{grid-template-columns:1fr;gap:var(--s4)}
   .ears .edition{display:none}
   .index a{grid-template-columns:1fr auto}.index .h{grid-column:1/-1;white-space:normal}
+  .reading li{grid-template-columns:36px 1fr}.reading .stat{grid-column:2;justify-self:start}
 }
 @media (max-width:480px){
   .cols{grid-template-columns:1fr}
@@ -195,7 +211,7 @@ def page(title: str, body: str, prefix: str = "", desc: str = "") -> str:
 <link rel="stylesheet" href="{prefix}style.css?v={VER}"></head>
 <body><a class="skip" href="#content">Skip to stories</a><main>
 {body}
-<footer>Compiled automatically every morning from Hacker News, TechCrunch, The Verge, Ars Technica, Wired and Engadget.</footer>
+<footer>Compiled automatically every morning from Hacker News, TechCrunch, The Verge, Ars Technica, Wired and Engadget, plus the top technology newsletters on Substack.</footer>
 </main><script src="{prefix}app.js?v={VER}"></script></body></html>
 """
 
@@ -204,12 +220,13 @@ def masthead(prefix: str, edition: int, day: str, current: str, extra: str = "")
     d = dt.date.fromisoformat(day)
     cur = ' aria-current="page"'
     nav = "".join(
-        f'<a href="{prefix}{href}"{cur if key == current else ""}>{label}</a>'
-        for key, href, label in (("latest", "index.html", "Today"), ("archive", "archive.html", "Archive"))
+        f'<a href="{prefix}{href}" target="_blank" rel="noopener"{cur if key == current else ""}>{label}</a>'
+        for key, href, label in (("latest", "index.html", "Today"), ("archive", "archive.html", "Archive"),
+                                 ("substack", "substack.html", "Substack"), ("blogs", "blogs.html", "Eng Blogs"))
     )
     return f"""<header class="masthead">
 <div class="ears"><span class="edition">Vol. I · No. {edition}</span><nav aria-label="Site">{nav}</nav><span class="edition">Daily · Free</span></div>
-<div class="title"><a href="{prefix}index.html">The Tech Daily</a></div>
+<div class="title"><a href="{prefix}index.html" target="_blank" rel="noopener">The Tech Daily</a></div>
 <div class="dateline"><span>{d:%A, %B} {d.day}, {d.year}</span>{extra}</div>
 </header>"""
 
@@ -298,6 +315,73 @@ def render_day(data: dict, prefix: str, edition: int, current: str) -> str:
     return "\n".join(out)
 
 
+# Substack has its own page: newsletters are essays, not the day's headlines.
+SUBSTACK = "Substack"
+
+
+def split_substack(data: dict) -> None:
+    """Move the Substack section out of the front page into data["substack"]."""
+    data["substack"] = [s for sec in data["sections"] if sec["source"] == SUBSTACK for s in sec["stories"]]
+    data["sections"] = [sec for sec in data["sections"] if sec["source"] != SUBSTACK]
+
+
+def newsletter_story(s: dict) -> str:
+    # The fetcher prefixes each description with "Newsletter name — ".
+    name, _, desc = s.get("description", "").partition(" — ")
+    return story({**s, "description": desc}, name or SUBSTACK)
+
+
+def render_substack(days: list[dict]) -> str:
+    data = next((d for d in reversed(days) if d["substack"]), None)
+    if not data:
+        day = days[-1]["date"] if days else dt.date.today().isoformat()
+        return (masthead("", len(days), day, "substack")
+                + '<p class="empty" id="content">No newsletters were filed in the last 24 hours.</p>')
+    stories = sorted(data["substack"], key=lambda s: s.get("date", ""), reverse=True)
+    names = {s.get("description", "").partition(" — ")[0] for s in stories}
+    n = len(stories)
+    return (masthead("", data["edition"], data["date"], "substack",
+                     f"<span>{n} {'post' if n == 1 else 'posts'}</span><span>{len(names)} {'newsletter' if len(names) == 1 else 'newsletters'}</span>")
+            + '<p class="intro" id="content">The last 24 hours from the top newsletters in '
+              "Substack's Technology category.</p>"
+            + f'<section class="desk"><div class="desk-head"><h2>Newsletters</h2><span>{n} '
+              f'{"post" if n == 1 else "posts"}</span></div>'
+              f'<div class="cols">{"".join(newsletter_story(s) for s in stories)}</div></section>')
+
+
+# Reading list: 10 engineering blogs worth following for system design.
+# Curation via Petar Ivanov (petarivanov.tech); each line is the post to open first.
+BLOGS = [
+    ("Stripe Engineering", "https://stripe.com/blog/engineering", "Their own proxy replaced Envoy", "−50% vs Envoy"),
+    ("Netflix TechBlog", "https://netflixtechblog.com/", "Indexed repos that still reference it", "blast radius"),
+    ("Uber Engineering", "https://www.uber.com/blog/engineering/", "~1% in memory, the rest on local disk", "p99 < 1 ms"),
+    ("Airbnb Tech Blog", "https://medium.com/airbnb-engineering", "80% more writes replayed: avg commit", "6 → 34 ms"),
+    ("LinkedIn Engineering", "https://www.linkedin.com/blog/engineering", "Self-managed Kubernetes on bare metal", "500K+ servers"),
+    ("The GitHub Blog", "https://github.blog/engineering/", "Star history without the stargazers", "2,511 → 24"),
+    ("The Cloudflare Blog", "https://blog.cloudflare.com/", "DNS probes from every data center", "asserts ≤ 90 s"),
+    ("Datadog Engineering", "https://www.datadoghq.com/blog/engineering/", "Durable state moved into storage", "live-edge restart"),
+    ("Shopify Engineering", "https://shopify.engineering/", "Inventory reservations: Redis → MySQL", "writer CPU < 50%"),
+    ("AWS Architecture Blog", "https://aws.amazon.com/blogs/architecture/", "United Airlines: database changes → Iceberg", "5× avg query"),
+]
+START_WITH = 4
+
+
+def render_blogs(day: str, edition: int) -> str:
+    rows = []
+    for no, (name, url, teaser, stat) in enumerate(BLOGS, 1):
+        start = no == START_WITH
+        flag = '<span class="flag">Start here</span>' if start else ""
+        cls = ' class="start"' if start else ""
+        rows.append(f'<li{cls}><span class="no">{no:02d}</span>'
+                    f'<div class="copy">{flag}<h3><a href="{e(url)}" target="_blank" rel="noopener">{e(name)}</a></h3>'
+                    f'<p>{e(teaser)}</p></div><span class="stat">{e(stat)}</span></li>')
+    return (masthead("", edition, day, "blogs", f"<span>{len(BLOGS)} blogs</span><span>System design</span>")
+            + '<p class="intro" id="content">Ten engineering blogs for system design, straight from production. '
+              f'All ten posted in 2026; each line is the post to open first. Start with No. {START_WITH:02d}.'
+              '<small>List via Petar Ivanov · petarivanov.tech</small></p>'
+            + f'<ol class="reading">{"".join(rows)}</ol>')
+
+
 def main() -> None:
     if SITE.exists():
         shutil.rmtree(SITE)
@@ -310,6 +394,7 @@ def main() -> None:
     days = [load_day(NEWS / f"{d}.json", NEWS / f"{d}.md") for d in stems]  # oldest first → edition numbers
     for no, data in enumerate(days, 1):
         data["edition"] = no
+        split_substack(data)
         (SITE / "days" / f"{data['date']}.html").write_text(
             page(f"The Tech Daily · {data['date']}", render_day(data, "../", no, "")), encoding="utf-8")
 
@@ -326,12 +411,18 @@ def main() -> None:
         lead = pick_lead(d)
         headline = lead[1]["title"] if lead else next((s["stories"][0]["title"] for s in d["sections"] if s["stories"]), "")
         date = dt.date.fromisoformat(d["date"])
-        rows.append(f'<li><a href="days/{d["date"]}.html"><span class="d">{date:%a, %b} {date.day}</span>'
+        rows.append(f'<li><a href="days/{d["date"]}.html" target="_blank" rel="noopener"><span class="d">{date:%a, %b} {date.day}</span>'
                     f'<span class="h">{e(headline)}</span><span class="c">No. {d["edition"]} · {total} stories</span></a></li>')
     today = days[-1]["date"] if days else dt.date.today().isoformat()
     archive = (masthead("", len(days), today, "archive", f"<span>{len(days)} editions</span>")
                + f'<div id="content" style="margin-top:32px"></div><ul class="index">{"".join(rows)}</ul>')
     (SITE / "archive.html").write_text(page("The Tech Daily · Archive", archive), encoding="utf-8")
+    (SITE / "substack.html").write_text(
+        page("The Tech Daily · Substack", render_substack(days),
+             desc="The last 24 hours from the top technology newsletters on Substack."), encoding="utf-8")
+    (SITE / "blogs.html").write_text(
+        page("The Tech Daily · Engineering Blogs", render_blogs(today, len(days)),
+             desc="Ten engineering blogs for system design, and the post to open first in each."), encoding="utf-8")
     print(f"Built site with {len(days)} edition(s).")
 
 

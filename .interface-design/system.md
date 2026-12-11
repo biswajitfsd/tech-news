@@ -94,6 +94,8 @@ Almost none: images 2px, filter buttons fully rounded (pill). Nothing else is ro
 | **Lead story** | 2-column (image 1.35fr / copy 1fr), image 3:2, loads eagerly. Chosen from publisher desks before Hacker News, and needs both an image and a summary. If its image fails, it gets `.solo`: one centered column. |
 | **Story** | Optional figure (16:10) → kicker → headline → summary (3 lines) → optional "Read the discussion →" (Hacker News only). |
 | **Brief** | A story without an image, or whose image failed to load (JS adds `.brief` and removes the figure). Dotted top rule, 17px headline. |
+| **Substack page** (`substack.html`) | The Substack section is split out of every edition (`split_substack`) and never shows on the front page. Its page shows the latest edition's newsletter posts as one desk, newest first; each story's kicker is the newsletter name instead of the source. |
+| **Reading list** (`blogs.html`) | Centered serif intro, then a numbered ruled list: number (serif, `--ink-4`) · name (serif link) + teaser (sans) · stat in a hairline-bordered tag. The "start here" entry gets a `--press` number and kicker. Data lives in `BLOGS` in `build_site.py`. On phones the stat drops under the teaser. |
 | **Archive index** | Rows of date (serif) · lead headline · "No. N · X stories". The date turns `--press` on hover. |
 
 ### States
