@@ -139,22 +139,77 @@ def fetch_feed(url: str) -> list[dict]:
     return items
 
 
-def fetch_substack(api_url: str) -> list[dict]:
-    """Merge the RSS feeds of the publications a Substack category lists."""
-    raw, _ = http_get(api_url)
-    pubs = json.loads(raw)["publications"]
+# Substack answers 403 to GitHub's runners for substack.com and every
+# *.substack.com address, but not for newsletters on their own domain. So each
+# newsletter is read from its own domain when it has one.
+# Fallback when the category API refuses us: the top Technology newsletters
+# as of December 2026, as (feed host, name). Refresh by hand now and then.
+SUBSTACK_NEWSLETTERS = [
+    ("blog.bytebytego.com", "ByteByteGo Newsletter"),
+    ("newsletter.pragmaticengineer.com", "The Pragmatic Engineer"),
+    ("piratewires.substack.com", "Pirate Wires"),
+    ("www.sabrina.dev", "Sabrina Ramonov"),
+    ("tmindset.substack.com", "Growth Mindset"),
+    ("careerbrew.substack.com", "Career Brew"),
+    ("www.a16z.news", "a16z"),
+    ("newsletter.semianalysis.com", "SemiAnalysis"),
+    ("www.understandingai.org", "Understanding AI"),
+    ("metatrends.substack.com", "Metatrends"),
+    ("newsletter.systemdesign.one", "The System Design Newsletter"),
+    ("www.news.aakashg.com", "Product Growth"),
+    ("www.the-ai-corner.com", "The AI Corner"),
+    ("thegreyswan.substack.com", "TheGreySwan"),
+    ("www.ai-supremacy.com", "AI Supremacy"),
+    ("newsletter.eng-leadership.com", "Engineering Leadership"),
+    ("haystackapp.substack.com", "Haystack Digest"),
+    ("garymarcus.substack.com", "Marcus on AI"),
+    ("techscoop.substack.com", "Tech Scoop"),
+    ("natesnewsletter.substack.com", "Nate's Substack"),
+    ("centerforhumanetechnology.substack.com", "Center for Humane Technology"),
+    ("www.exponentialview.co", "Exponential View"),
+    ("a16zjobs.substack.com", "a16z Jobs"),
+    ("speedrun.substack.com", "speedrun"),
+    ("techaimint.substack.com", "Mint Tech & AI"),
+]
 
-    def one(pub: dict) -> list[dict]:
+
+def substack_publications(api_url: str) -> list[tuple[str, str]]:
+    """(feed host, name) of the category's top newsletters, or the fixed list if the API refuses us."""
+    try:
+        raw, _ = http_get(api_url)
+        pubs = [(p.get("custom_domain") or f"{p['subdomain']}.substack.com", p["name"].strip())
+                for p in json.loads(raw)["publications"]]
+        if pubs:
+            return pubs
+    except Exception as exc:
+        print(f"Substack category API unavailable ({exc}); using the fixed newsletter list.", file=sys.stderr)
+    return SUBSTACK_NEWSLETTERS
+
+
+def fetch_substack(api_url: str) -> list[dict]:
+    """Merge the RSS feeds of the top newsletters in a Substack category."""
+    pubs = substack_publications(api_url)
+    errors: list[str] = []
+
+    def one(pub: tuple[str, str]) -> list[dict]:
+        host, name = pub
         try:
-            items = fetch_feed(f"https://{pub['subdomain']}.substack.com/feed")
-        except Exception:
+            items = fetch_feed(f"https://{host}/feed")
+        except Exception as exc:
+            errors.append(f"{host}: {exc}")
             return []  # one newsletter's feed failing shouldn't drop the rest
         for i in items:
-            i["description"] = f"{pub['name']} — {i['description']}" if i["description"] else pub["name"]
+            i["description"] = f"{name} — {i['description']}" if i["description"] else name
         return items
 
     with ThreadPoolExecutor(max_workers=12) as pool:
-        return [i for items in pool.map(one, pubs) for i in items]
+        items = [i for got in pool.map(one, pubs) for i in got]
+    if errors:
+        print(f"Substack: {len(errors)} of {len(pubs)} newsletter feeds failed.", file=sys.stderr)
+    if not items and errors:
+        # Every feed failed: report it in the digest instead of an empty section.
+        raise RuntimeError(f"all {len(pubs)} newsletter feeds failed, e.g. {errors[0]}")
+    return items
 
 
 class MetaParser(HTMLParser):
