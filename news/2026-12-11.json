@@ -1,7 +1,7 @@
 {
  "date": "2026-12-11",
- "generated": "2026-12-11T14:01:13Z",
- "window_start": "2026-12-10T14:01:13Z",
+ "generated": "2026-12-11T14:07:02Z",
+ "window_start": "2026-12-10T14:07:02Z",
  "sections": [
   {
    "source": "Hacker News",
@@ -31,7 +31,7 @@
      "image": ""
     },
     {
-     "title": "Anthropic claims that their internal model can improve itself",
+     "title": "Updating the alignment and AI R&D risk assessments from our August Risk Report",
      "link": "https://www.anthropic.com/news/risk-report-updates",
      "comments": "https://news.ycombinator.com/item?id=50850547",
      "date": "2026-12-11T09:13:04Z",
@@ -100,7 +100,7 @@
      "comments": "https://news.ycombinator.com/item?id=50846892",
      "date": "2026-12-11T00:31:36Z",
      "description": "ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0. - BaaRai/ARTEX",
-     "image": "https://opengraph.githubassets.com/bf4d9f99c69f27e54a06436f2f27d383fa30c1445a40d49389cf57c47f948434/BaaRai/ARTEX"
+     "image": "https://opengraph.githubassets.com/1e428b5f4bbd2703de28483b057ef6c7a07cdddee17b2bbd1555abc23cb61d50/BaaRai/ARTEX"
     },
     {
      "title": "Breaking HDCP 2.x – Part 1: Keys in the Firmware",
@@ -680,9 +680,76 @@
      "image": "https://www.engadget.com/img/gallery/house-votes-to-ban-chinese-cars-that-basically-arent-sold-in-the-us-anyway/l-intro-1796920711.jpg"
     }
    ]
+  },
+  {
+   "source": "Substack",
+   "stories": [
+    {
+     "title": "The End of the AI Optimism",
+     "link": "https://www.ai-supremacy.com/p/the-end-of-the-ai-optimism",
+     "comments": "",
+     "date": "2026-12-11T10:35:27Z",
+     "description": "AI Supremacy — Is the next AI winter right around the corner? Jevons Paradox has reversed and broken down.",
+     "image": "https://substackcdn.com/image/fetch/$s_!8HZ3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5910ba59-c873-4b4d-a589-af7d3d3469ee_933x1149.png"
+    },
+    {
+     "title": "The Pulse: Anthropic & Microsoft teaming up to stop capable open models?",
+     "link": "https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft",
+     "comments": "",
+     "date": "2026-12-10T17:36:16Z",
+     "description": "The Pragmatic Engineer — Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. Also: software factory follow-up, and more",
+     "image": "https://substackcdn.com/image/fetch/$s_!K2oW!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5ee0f386-d5f4-493d-9a49-d7f440c09c27_1284x1036.png"
+    },
+    {
+     "title": "How to Become an Engineering Multiplier",
+     "link": "https://newsletter.eng-leadership.com/p/how-to-become-an-engineering-multiplier-b15",
+     "comments": "",
+     "date": "2026-12-10T17:34:37Z",
+     "description": "Engineering Leadership — 4 engineering multiplier archetypes and how to amplify your impact beyond individual contributions, no matter your career stage.",
+     "image": "https://substack-post-media.s3.amazonaws.com/public/images/0b207164-36b6-4e01-99e1-a0db7761644c_1600x828.jpeg"
+    },
+    {
+     "title": "The Full Spectrum Of Data Consistency Models",
+     "link": "https://blog.bytebytego.com/p/the-full-spectrum-of-data-consistency",
+     "comments": "",
+     "date": "2026-12-10T16:31:00Z",
+     "description": "ByteByteGo Newsletter — When you have an application that saves a change, what should happen next?",
+     "image": "https://substackcdn.com/image/fetch/$s_!StdJ!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa6f83d55-2c1d-4db4-a4d8-757d8403e737_2650x3068.png"
+    },
+    {
+     "title": "Uncovering Hidden Giants in the Industrial Stack",
+     "link": "https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial",
+     "comments": "",
+     "date": "2026-12-10T15:33:06Z",
+     "description": "a16z — AI for Continuous Manufacturing",
+     "image": "https://substack-post-media.s3.amazonaws.com/public/images/c9d3fa54-2760-4013-a79f-9382c67d88a0_2844x1600.png"
+    },
+    {
+     "title": "Daisy Wolf",
+     "link": "https://www.a16z.news/p/daisy-wolf",
+     "comments": "",
+     "date": "2026-12-10T15:02:11Z",
+     "description": "a16z — Daisy Wolf promoted to a16z General Partner",
+     "image": "https://substackcdn.com/image/fetch/$s_!JNX3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3f37999c-e5e5-439e-ac03-fd07dd1c34d2_2400x1260.jpeg"
+    },
+    {
+     "title": "One of My Portfolio Companies Is Making 5 Hires a Week With an AI Recruiter. Here’s the Playbook.",
+     "link": "https://www.the-ai-corner.com/p/ai-recruiter-hiring-playbook-founders",
+     "comments": "",
+     "date": "2026-12-10T14:49:26Z",
+     "description": "The AI Corner — An AI recruiter finds candidates, writes the outreach and books interviews, while the founder runs the interviews and decides who gets an offer.",
+     "image": "https://substack-post-media.s3.amazonaws.com/public/images/abd00c70-0ded-4eda-99dd-225ab2134126_1600x838.jpeg"
+    },
+    {
+     "title": "16 AI Engineering Concepts For Software Engineers",
+     "link": "https://newsletter.systemdesign.one/p/advanced-ai-concepts-for-software-engineers",
+     "comments": "",
+     "date": "2026-12-10T14:09:20Z",
+     "description": "The System Design Newsletter — #210: Part 4 - A Practical Guide to 16 Advanced AI Concepts",
+     "image": "https://substack-post-media.s3.amazonaws.com/public/images/d58005fb-36c9-4242-afa9-f2301847e3fe_1280x720.png"
+    }
+   ]
   }
  ],
- "failed_feeds": [
-  "Substack: HTTP Error 403: Forbidden"
- ]
+ "failed_feeds": []
 }

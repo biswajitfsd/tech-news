@@ -1,6 +1,6 @@
 # Tech News — 2026-12-11
 
-Stories published between 2026-12-10 14:01 and 2026-12-11 14:01 UTC.
+Stories published between 2026-12-10 14:07 and 2026-12-11 14:07 UTC.
 
 ## Hacker News
 
@@ -8,7 +8,7 @@ Stories published between 2026-12-10 14:01 and 2026-12-11 14:01 UTC.
 - [Whoops We All Relied on Microsoft and Got Burned Again](https://matduggan.com/whoops-we-all-relied-on-microsoft-and-got-burned-again/) — 12:16 UTC
   Stay in technology long enough and you learn each company's tic. Fire the CEO, reorganize, rebrand, merge, it never matters. IBM ruins whatever it buys because it tries to slot it into its global sales channel and…
 - [Don McLean, Singer-Songwriter of "American Pie" and "Vincent," Dies at 81](https://donmclean.com/don-mclean-singer-songwriter-of-american-pie-and-vincent-dies-at-81/) — 09:42 UTC
-- [Anthropic claims that their internal model can improve itself](https://www.anthropic.com/news/risk-report-updates) — 09:13 UTC
+- [Updating the alignment and AI R&D risk assessments from our August Risk Report](https://www.anthropic.com/news/risk-report-updates) — 09:13 UTC
   We’re publishing two updates to our August 2026 Risk Report, on catastrophic risk from misalignment and from automated AI research and development.
 - [OpenFace – a permanent archive for open-source AI models](https://openface.co/) — 08:57 UTC
   Censorship-resistant archival for open-source AI models and datasets. Deterministic BitTorrent v2 swarms, BEP-19 HTTP WebSeeds, zero-copy HF cache seeding, and drop-in HF_ENDPOINT compatibility.
@@ -180,8 +180,23 @@ Stories published between 2026-12-10 14:01 and 2026-12-11 14:01 UTC.
 - [House votes to ban Chinese cars that basically aren't sold in the US anyway](https://www.engadget.com/2342216/house-votes-to-ban-chinese-cars-that-basically-arent-sold-in-the-us-anyway/) — 16:39 UTC
   The Connected Vehicle Security Act of 2026 could take effect as soon as January if it passes the Senate and is signed into law.
 
-## Feeds that failed
+## Substack
 
-- Substack: HTTP Error 403: Forbidden
+- [The End of the AI Optimism](https://www.ai-supremacy.com/p/the-end-of-the-ai-optimism) — 10:35 UTC
+  AI Supremacy — Is the next AI winter right around the corner? Jevons Paradox has reversed and broken down.
+- [The Pulse: Anthropic & Microsoft teaming up to stop capable open models?](https://newsletter.pragmaticengineer.com/p/the-pulse-anthropic-and-microsoft) — 17:36 UTC
+  The Pragmatic Engineer — Open models pose a threat to the business models of leading closed AI companies, which are now lobbying for tough regulation. Also: software factory follow-up, and more
+- [How to Become an Engineering Multiplier](https://newsletter.eng-leadership.com/p/how-to-become-an-engineering-multiplier-b15) — 17:34 UTC
+  Engineering Leadership — 4 engineering multiplier archetypes and how to amplify your impact beyond individual contributions, no matter your career stage.
+- [The Full Spectrum Of Data Consistency Models](https://blog.bytebytego.com/p/the-full-spectrum-of-data-consistency) — 16:31 UTC
+  ByteByteGo Newsletter — When you have an application that saves a change, what should happen next?
+- [Uncovering Hidden Giants in the Industrial Stack](https://www.a16z.news/p/uncovering-hidden-giants-in-the-industrial) — 15:33 UTC
+  a16z — AI for Continuous Manufacturing
+- [Daisy Wolf](https://www.a16z.news/p/daisy-wolf) — 15:02 UTC
+  a16z — Daisy Wolf promoted to a16z General Partner
+- [One of My Portfolio Companies Is Making 5 Hires a Week With an AI Recruiter. Here’s the Playbook.](https://www.the-ai-corner.com/p/ai-recruiter-hiring-playbook-founders) — 14:49 UTC
+  The AI Corner — An AI recruiter finds candidates, writes the outreach and books interviews, while the founder runs the interviews and decides who gets an offer.
+- [16 AI Engineering Concepts For Software Engineers](https://newsletter.systemdesign.one/p/advanced-ai-concepts-for-software-engineers) — 14:09 UTC
+  The System Design Newsletter — #210: Part 4 - A Practical Guide to 16 Advanced AI Concepts
 
-_81 stories from 6 of 7 feeds._
+_89 stories from 7 of 7 feeds._
