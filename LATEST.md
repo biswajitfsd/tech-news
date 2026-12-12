@@ -1,39 +1,37 @@
 # Tech News — 2026-12-12
 
-Stories published between 2026-12-11 06:02 and 2026-12-12 06:02 UTC.
+Stories published between 2026-12-11 14:57 and 2026-12-12 14:57 UTC.
 
 ## Hacker News
 
-- [Raymond Roussel's 1914 novel anticipated the age of digital resurrection](https://blue-continuum.com/the-invention-of-immortality) — 02:04 UTC
-  Raymond Roussel’s 1914 novel anticipated the age of digital resurrection
-- [Show HN: AI Era: an open timeline of artificial intelligence since 1700](https://eraofai.org/) — 01:34 UTC
-  An open timeline of how artificial intelligence developed since 1700 and what it changed, field by field. Every event cites its sources.
+- [Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch](https://github.com/Azzurriii/egron) — 14:06 UTC
+  An open source application firewall and network monitor for macOS. - Azzurriii/egron
+- [Which UK city leaves you with the most money after rent?](https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026) — 12:44 UTC
+  Comparing salaries against rents across 15 UK cities.
+- [What the Old Internet Was and Why It Was Better](https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html) — 11:29 UTC
+  People lament the loss of the old internet. And when you l ook at it objectively, it really was better.
+- [Majority of proposed data centres in Texas do not have customers](https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914) — 11:27 UTC
+- [Show HN: Building a Peer to Peer "Internet"](https://github.com/plainprince/pwb) — 10:35 UTC
+  PlainWeb: a Rust-based decentralized, serverless web stack: onion routed domains, peer-attested credit economy, blind-signature privacy, CRDT-based gossip network merge and a browser for custom com...
+- [LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage](https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/) — 10:20 UTC
+  S3 FUSE mount performance: lakeFS Mount beat Mountpoint for Amazon S3 on cold and warm reads in the MLPerf Storage benchmark. Here is how we built it.
+- [Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent](https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups) — 10:14 UTC
+  Some Apple Store employees allegedly signed customers up for auto-renewing subscription trials without informed consent, MacRumors reported in November 2026.
+- [Search smuggling: AI rigs its research to prove its point](https://www.danshapiro.com/blog/2026/12/search-smuggling/) — 06:09 UTC
+  When the answer actually requires collecting and analyzing data, more than half of runs quietly filter the data before you see it.
+- [Notes on the TRACE Act](https://neilmacintyre.com/posts/trace-act/) — 05:16 UTC
 - [How Diplomats See the World](https://asteriskmag.com/issues/15/how-diplomats-see-the-world) — 01:09 UTC
   Inside the boring-by-design U.S. fact-checking machine.
-- [TensorFlow Enters Maintenance Mode](https://developers.googleblog.com/whats-new-in-tensorflow-222/) — 23:26 UTC
+- [What's new in TensorFlow 2.22](https://developers.googleblog.com/whats-new-in-tensorflow-222/) — 23:26 UTC
   TensorFlow 2.22 has been released! Highlights include Python 3.14 support, NVIDIA tensorflow-cuda13 ...
 - [Cosmopolitan v5.0](https://github.com/jart/cosmopolitan/releases/tag/5.0.0) — 23:10 UTC
   Cosmopolitan Libc makes C/C++ a build-once run-anywhere language, like Java, except it doesn't need an interpreter or virtual machine. Instead, it reconfigures stock GCC and Clang to output a POSIX...
-- [PostHog got attacked and what we're doing about it](https://posthog.com/blog/posthog-attack-dec-2026) — 22:46 UTC
-  Between December 6 and December 8, an attacker chained several bugs in PostHog to get into our internal systems. They were looking for secrets, and…
 - [Detecting unreported random number generation in scientific papers](https://moreisdifferent.blog/p/detecting-random-number-generator) — 21:40 UTC
   The Metascience Observatory’s latest work on the cutting edge of forensic metascience
 - [Portable Markdown – A PDF Alternative](https://portablemarkdown.com) — 21:32 UTC
-  A document format that is one text file: Markdown you can read in any editor, with fixed pages that are the same on every machine.
+  Portable Markdown keeps text, styles, fonts and images in one editable .pmd file. Try the samples, open your own file or export a PDF in your browser.
 - [A kind thing more people should do](https://unturnedhovel.bearblog.dev/a-really-kind-thing-more-people-should-do/) — 21:23 UTC
   I was scrolling through Itch and saw that Emiel Boven and Jennifer Chin released a Braile version of the game DURF. Readers of this blog may not be aware but...
-- [GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task](https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence) — 21:12 UTC
-  OpenAI's GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index
-- [GPT-6.3 Astra](https://openai.com/index/introducing-gpt-6-3-astra/) — 18:57 UTC
-  We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.
-- [Jank is being renamed to ClojureNative](https://jank-lang.org/blog/2026-12-11-clojurenative/) — 18:53 UTC
-  We now have an official native Clojure dialect!
-- [RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards](https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/) — 18:23 UTC
-  ISO/IEC JTC 1 has ratified the RISC-V Instruction Set Manual Volumes I and II as ISO/IEC 26791-1 and ISO/IEC 26791-2. Discover why this represents a defining milestone in the evolution of open computing.
-- [MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead](https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/) — 18:09 UTC
-  A blog for researchers and open source contributors
-- [Crush v1.0](https://github.com/charmbracelet/crush/releases/tag/v1.0.0) — 18:05 UTC
-  Crush, is terminal-based coding agent that works with pretty much any model. It's a small, statically-linked binary, with first class support for macOS, Linux, Windows, FreeBSD, OpenBSD, and more. ...
 
 ## TechCrunch
 
@@ -51,13 +49,15 @@ Stories published between 2026-12-11 06:02 and 2026-12-12 06:02 UTC.
   U.S. officials are exploring “soft nationalization” of AI, but foreign citizenship, drug use, and unconventional lifestyles could complicate security clearances for some of Silicon Valley’s most sought-after frontier AI…
 - [Jensen Huang had another bad day in Congress](https://techcrunch.com/2026/12/11/jensen-huang-had-another-bad-day-in-congress/) — 15:59 UTC
   "I don't know if it's criminal activity or just incredible negligence," Rep. Pat Fallon told reporters. "It's just nothing good."
-- [AI agent Instinct rolls out its own app ahead of WhatsApp removal](https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/) — 07:41 UTC
-  Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.
-- [Ex-special forces founders raise $24.5M to bring military tactics to disasters](https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/) — 06:13 UTC
-  Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.
 
 ## The Verge
 
+- [Teenage Engineering’s KO-Amp is almost a knockout](https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review) — 14:00 UTC
+  The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of…
+- [Time to get back into Fortnite](https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer) — 13:00 UTC
+  Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy 12-12, and also you can read all the old editions at the Installer homepage.) This…
+- [AI fan films have none of their low-budget predecessors’ human charm](https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman) — 12:00 UTC
+  Most of this year's bigger AI "films" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of…
 - [Google’s SynthID Detector is checking for C2PA metadata now](https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video) — 23:13 UTC
   Now Google's SynthID Detector can also spot C2PA content credentials, to flag more instances of AI-generated or AI-edited media, and give background on how it was made. SynthID is a Google-developed watermarking…
 - [The best microSD Express card for the Switch 2 is the cheapest one you can find](https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy) — 21:30 UTC
@@ -72,15 +72,13 @@ Stories published between 2026-12-11 06:02 and 2026-12-12 06:02 UTC.
   Electric motorcycle company LiveWire announced it has filed for Chapter 11 bankruptcy, after saying in October there was "substantial doubt" it could continue. At the time, the Harley-Davidson spin-off raised concerns…
 - [Amazon’s newest Kindles just received their first big discount](https://www.theverge.com/gadgets/1054892/amazon-kindle-paperwhite-e-reader-holiday-2026-deal-sale) — 19:05 UTC
   Multiple versions of Amazon’s newest Kindle, which launched in October, are $30 off right now. The standard Kindle, with 16GB of storage and lockscreen ads, is down to an all-time low of $119.99 at Amazon and Best Buy…
-- [OpenAI says GPT-6.3 Astra now natively understands video and audio](https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra) — 19:00 UTC
-  OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into…
-- [This is Microsoft’s new Windows 11 wallpaper](https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper) — 18:10 UTC
-  Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new collection of Windows…
-- [Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue](https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google) — 18:09 UTC
-  Over the past two days the Logitech Harmony subreddit has filled with reports from users suddenly finding their universal remotes functioning slowly, or not at all, including smart home integrations through Alexa and…
 
 ## Ars Technica
 
+- [For sale: Custom space program, ready to launch](https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/) — 12:11 UTC
+  Countries no longer need a national space program. What does that mean for geopolitics?
+- [Astronaut, others' letters to Arthur C. Clarke need your help digitizing](https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/) — 11:00 UTC
+  95,000 pages: A transcription odyssey.
 - [As medical bills crush Americans, healthcare CEOs take home $4.3B: Report](https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/) — 22:44 UTC
   Stat reporters analyzed "actual realized gains" of more than 350 CEOs.
 - [Discord is ditching Electron for a new Rust-based client](https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/) — 22:24 UTC
@@ -105,17 +103,27 @@ Stories published between 2026-12-11 06:02 and 2026-12-12 06:02 UTC.
   "If you intend to minimize mosquito bites, perhaps go slow on the beer and add an extra layer of sunscreen."
 - [We may have spotted the first exomoons](https://arstechnica.com/science/2026/12/we-may-have-spotted-the-first-exomoons/) — 16:08 UTC
   We're not sure if the planet they're orbiting orbits a star.
-- [Rocket Report: Starlink no longer relies on Falcon 9; Super Heavy heads to KSC](https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/) — 13:34 UTC
-  A party contending in next year's French presidential election wants to nationalize ArianeGroup.
-- [The passport data of world leaders was exposed by flaws in border systems](https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/) — 11:00 UTC
-  Sensitive data of millions of travelers exposed, including gov. officials, top execs, celebrities.
 
 ## Wired
 
+- [AI Security Risks Have Created a ‘Closing Window of Peril’](https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/) — 13:00 UTC
+  Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.
+- [‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion](https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/) — 12:00 UTC
+  Gases considered signs of biological activity are a key tool in the search for extraterrestrial life. However, a new study suggests that our readings of a planet’s atmosphere can be deceiving.
+- [The Arctic Gets a Failing Report Card for 2026](https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/) — 11:30 UTC
+  Despite losing federal support for the monitoring project, researchers recorded unprecedented greening and worsening ocean acidification, including the first extensively corrosive ocean basin.
+- [The Best Gifts for Book Lovers (2026): E-Readers, Handy Accessories, Book Sets](https://www.wired.com/story/gifts-for-book-lovers/) — 11:04 UTC
+  Any one of these gift ideas will make your favorite bookworm very happy, from e-readers and accessories to handy reading essentials.
+- [Cozy Earth Cuddle Blanket Sale: Save 25 Percent](https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/) — 10:30 UTC
+  Cozy Earth’s Cuddle Blanket has been in heavy rotation at my house for a year. It’s still soft, and Cozy Earth’s Black Friday sale is still going.
+- [WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works](https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/) — 10:30 UTC
+  The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.
 - [Uber Eats Promo Codes: $15 Off│December 2026](https://www.wired.com/story/uber-eats-promo-code/) — 06:00 UTC
   Hunger meets savings. Discover verified Uber Eats promo codes, new user offers, and Uber One discounts to slash your delivery fees and meal costs.
-- [We-Vibe Discount Codes and Deals: Up to 60% Off](https://www.wired.com/story/we-vibe-discount-code/) — 06:00 UTC
-  Save on We-Vibe, including app-controlled bestsellers and popular gift sets designed for couples, connection, and shared pleasure.
+- [Adorama Camera Coupon Codes & Promo Codes: December 2026](https://www.wired.com/story/adorama-promo-code/) — 06:00 UTC
+  Upgrade your photography setup for less. Save up to 20% on cameras, lenses, and Apple gear with these verified Adorama promo codes and clearance deals.
+- [Staples Promo Codes 40% Off in December 2026](https://www.wired.com/story/staples-promo-codes/) — 06:00 UTC
+  Maximize your savings on office supplies, printing services, paper, and business cards with the latest Staples discount codes and promotions.
 - [Sportsman's Warehouse Promo Code: Save in December 2026](https://www.wired.com/story/sportsmans-warehouse-promo-code/) — 06:00 UTC
   Whether you are hunting for firearms, camping supplies, or boating gear, use these Sportsman’s Warehouse coupons to maximize your savings in December 2026.
 - [Booking.com Promo Codes: 20% Off | December 2026](https://www.wired.com/story/booking-com-promo-code/) — 06:00 UTC
@@ -126,25 +134,27 @@ Stories published between 2026-12-11 06:02 and 2026-12-12 06:02 UTC.
   Find the latest Lowe’s promo codes and offers, including up to $300 off select major appliances and $5 off $50 with sign-up, here at WIRED.
 - [Reebok Discount Code: 15% Off: December 2026](https://www.wired.com/story/reebok-discount-code/) — 06:00 UTC
   Score deep discounts on running shoes, athletic apparel, and classics with the latest verified Reebok promo codes, student discounts, and member-only savings.
-- [Adorama Camera Coupon Codes & Promo Codes: December 2026](https://www.wired.com/story/adorama-promo-code/) — 06:00 UTC
-  Upgrade your photography setup for less. Save up to 20% on cameras, lenses, and Apple gear with these verified Adorama promo codes and clearance deals.
-- [Staples Promo Codes 40% Off in December 2026](https://www.wired.com/story/staples-promo-codes/) — 06:00 UTC
-  Maximize your savings on office supplies, printing services, paper, and business cards with the latest Staples discount codes and promotions.
-- [Castlery Promo Codes: $600 Off for December 2026](https://www.wired.com/story/castlery-promo-code/) — 06:00 UTC
-  Refresh your living space for less with these verified Castlery coupons, including free shipping offers and furniture set discounts.
-- [Home Chef Promo Codes for December 2026](https://www.wired.com/story/home-chef-promo-code/) — 06:00 UTC
-  Enjoy up to 50% off deliveries, free meals, and more with the latest Home Chef coupons.
-- [Ancestry Coupons│50% Off│December 2026](https://www.wired.com/story/ancestry-coupon-codes/) — 06:00 UTC
-  Save on family history memberships and DNA kits with the latest Ancestry coupon codes, special offers, and seasonal discounts.
-- [iRobot Promo Code: 15% Off](https://www.wired.com/story/irobot-promo-code/) — 06:00 UTC
-  Save on iRobot products, including robot vacuums and mops designed to handle pet hair, daily messes, and hands-free cleaning with smart home integration.
-- [Herman Miller Promo Codes: 40% Off December 2026](https://www.wired.com/story/herman-miller-promo-code/) — 06:00 UTC
-  Whether you’re looking for a Herman Miller promo code or discounts in their sale, here is how to save on the world's best ergonomic office furniture in December 2026.
-- [Walgreens Photo Coupons: Up to 70% Off This December 2026](https://www.wired.com/story/walgreens-photo-coupon/) — 06:00 UTC
-  Preserving your memories doesn't have to be expensive. Use a verified Walgreens coupon code for discounts of up to 70% off premium wall decor, stationery, and personalized gifts, as well as beauty, lenses, and health…
+- [We-Vibe Discount Codes and Deals: Up to 60% Off](https://www.wired.com/story/we-vibe-discount-code/) — 06:00 UTC
+  Save on We-Vibe, including app-controlled bestsellers and popular gift sets designed for couples, connection, and shared pleasure.
 
 ## Engadget
 
+- [How to use your phone to digitize old film negatives](https://www.engadget.com/2337918/how-to-use-phone-digitize-old-film-negatives/) — 14:45 UTC
+  With common household items and a phone, you can give film negatives new life.
+- [ChatGPT Plus vs Pro: What do you get with these pricy subscription plans?](https://www.engadget.com/2337907/chatgpt-plus-vs-pro-what-get-with-subscription-plans/) — 14:30 UTC
+  While ChatGPT Plus and Pro subscriptions offer access to OpenAI's latest AI models and premium features, higher-priced tiers greatly expand what's included.
+- [4 new Googlebook features coming in the December 2026 software update](https://www.engadget.com/2338954/googlebook-december-2026-software-update-features/) — 14:15 UTC
+  Google's new Googlebooks didn't get off to the best start, but the company is quickly addressing some big issues with a December 2026 update.
+- [What actually shows up on TSA's airport security body scanners?](https://www.engadget.com/2337895/tsa-airport-body-scanners-what-shows-up/) — 14:00 UTC
+  If you've ever been suspicious about what the TSA can see, the truth is much less obscene than you might think.
+- [Why your Windows laptop has the 'ran into a problem' screen and how to fix it](https://www.engadget.com/2337889/windows-laptop-ran-into-problem-screen-fix/) — 13:45 UTC
+  Here are some common issues that can cause it.
+- [How much energy does one AI question actually use?](https://www.engadget.com/2337885/how-much-energy-one-ai-question-uses/) — 13:30 UTC
+  Wondering how much electricity one AI question actually uses? We break down per-prompt energy and water stats for ChatGPT, Gemini and Claude.
+- [7 great gifts for any iPhone user](https://www.engadget.com/2343844/best-gifts-for-iphone-users/) — 13:15 UTC
+  If you're shopping for an iPhone owner, you have plenty of gift options they'll love, at a range of prices.
+- [Want to find your Spotify Wrapped Audio Twin? So do many others, and they're petitioning for it](https://www.engadget.com/2341930/spotify-wrapped-audio-twin-find-yours-petitions/) — 13:15 UTC
+  Spotify says it has no plans to let matched listeners connect.
 - [Meta's Oversight Board wades into 'creep glasses' debate after creator films himself harassing others](https://www.engadget.com/2344099/meta-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/) — 21:50 UTC
   The group will weigh in on a Facebook creator whose posts were seen more than a million times.
 - [10 white elephant gadget gifts under $50 that are too good not to steal](https://www.engadget.com/2342114/white-elephant-gadget-gifts-under-50-dollars-too-good-not-steal/) — 21:00 UTC
@@ -159,30 +169,30 @@ Stories published between 2026-12-11 06:02 and 2026-12-12 06:02 UTC.
   Xiaomi may not be a big household, but its lineup of gadgets is impressive, leaving some to wonder how it's able to keep up with the broad inventory of tech.
 - [Garage door accessory maker Chamberlain has backtracked on its plans to gorge on customer data](https://www.engadget.com/2343553/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/) — 16:56 UTC
   The company also says it'll ask before training its AI systems on videos of your home.
-- [Google brings 12 more workouts and swim heart rate tracking to the Fitbit Air](https://www.engadget.com/2343394/google-brings-12-more-workouts-and-swim-heart-rate-tracking-to-the-fitbit-air/) — 15:49 UTC
-  The latest update enables more consistent step counting, Google said.
-- [The simple way to fix the brightness problem on your Samsung TV](https://www.engadget.com/2342110/how-to-fix-brightness-problem-samsung-smart-tv/) — 15:45 UTC
-  When a TV is too bright or too dim, it can hinder the user experience and make shows unwatchable. Luckily, for Samsung TVs, there's a few fixes.
-- [7 of the best tech gifts that deserve a spot under the tree](https://www.engadget.com/2343253/best-tech-gifts-deserve-spot-under-christmas-tree/) — 14:23 UTC
-  Here's the best tech under $500 we tested this year.
-- [Boox Palma 3 review: A snappy smartphone-sized ereader with Android versatility](https://www.engadget.com/2343173/boox-palma-3-review/) — 13:30 UTC
-  The Palma 3 offers the ease of e-paper reading and the versatility of Android, all in the size of a smartphone.
-- [How to block someone on TikTok](https://www.engadget.com/2342107/block-someone-on-tiktok-how-to/) — 13:15 UTC
-  Learn how to block or unblock someone on TikTok without alerting them, bulk-block accounts from your comments and use Restricted Mode to filter your feed.
 
 ## Substack
 
-- [🔥 I am an optimist. The bad news comes first](https://www.exponentialview.co/p/i-am-an-optimist-the-bad-news-comes) — 05:14 UTC
+- [The Ultimate Guide to Cutting Your AI Bill](https://www.news.aakashg.com/p/how-to-cut-your-ai-bill) — 09:14 UTC
+  Product Growth — I priced 30 days of my Claude Code use at $5,929 on a $200 plan. Here's how to baseline your AI bill and the six levers that cut it without losing quality.
+- [Weekend Q&A Sessions: Help, I Feel Clogged](https://tmindset.substack.com/p/weekend-q-and-a-sessions-help-i-feel) — 08:39 UTC
+  Growth Mindset — When good ideas just aren’t coming
+- [Is the US Running Out of People to Build Datacenters?](https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to) — 08:22 UTC
+  SemiAnalysis — The Labor Is There, Can You Get It On Site? How Many Electricians Are Needed, Wage Premiums, The Million-Dollar Electrician, Labor and Capex/MW by State
+- [🔥 The bad news years of artificial intelligence](https://www.exponentialview.co/p/i-am-an-optimist-the-bad-news-comes) — 05:14 UTC
   Exponential View — AI's harms move at machine speed, its gains at the pace of institutions. That makes for some turbulence.
 - [Claude Can Now Run Your Startup's Finance Like a $10,000/Month CFO](https://www.the-ai-corner.com/p/claude-quickbooks-ai-cfo-finance-kit-2026) — 22:50 UTC
   The AI Corner — QuickBooks just landed in Claude. Here's the finance office setup, 44 prompts and a 2027 budget workbook.
+- [Zohran Blames NYC Crime On Billionaires](https://piratewires.substack.com/p/zohran-blames-nyc-crime-on-billionaires) — 22:33 UTC
+  Pirate Wires — Welcome back to the pod!
 - [I Edit Unlimited Videos With AI for Free. Here’s My Exact Setup](https://www.sabrina.dev/p/i-edit-unlimited-videos-with-ai-for) — 17:17 UTC
-  Sabrina Ramonov — Claude Code plus 1 free tool: faceless videos, raw footage into shorts, and remixing any viral reel. Beginner friendly, step by step.
+  Sabrina Ramonov 🍄 — Claude Code plus 1 free tool: faceless videos, raw footage into shorts, and remixing any viral reel. Beginner friendly, step by step.
+- [Tacit Labs just raised $48M to teach AI models science, plus open roles at Kaon, Valkai, and World Mechanics](https://a16zjobs.substack.com/p/tacit-labs-just-raised-48m-to-teach) — 16:54 UTC
+  a16z Jobs — Plus, a list of open roles at early-stage startups building their founding teams
+- [The $3.65 Billion Startup Making Engineering Hot Again](https://piratewires.substack.com/p/what-is-amca-fundraise-960-million) — 16:34 UTC
+  Pirate Wires — inside amca’s vibey headquarters — where the young guns of american aerospace are redesigning parts that haven’t improved in 50 years
 - [Domain-Driven Design (DDD) Demystified](https://blog.bytebytego.com/p/domain-driven-design-ddd-demystified-182) — 16:31 UTC
   ByteByteGo Newsletter — In this article, we explore the core ideas of DDD (such as Bounded Contexts, Aggregates, and Ubiquitous Language) and walk through how they work together in practice.
 - [Charts of the Week: Agents Pay In Cache](https://www.a16z.news/p/charts-of-the-week-agents-take-cache) — 15:08 UTC
   a16z — SMBs On AI Rocketfuel; Another Theory of Junior Hiring Malaise; Tepid hiring with rock-bottom unemployment…what does it mean?
-- [The End of the AI Optimism](https://www.ai-supremacy.com/p/the-end-of-the-ai-optimism) — 10:35 UTC
-  AI Supremacy — Is the next AI winter right around the corner? Jevons Paradox has reversed and broken down.
 
-_81 stories from 7 of 7 feeds._
+_87 stories from 7 of 7 feeds._

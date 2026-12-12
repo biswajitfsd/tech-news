@@ -1,26 +1,82 @@
 {
  "date": "2026-12-12",
- "generated": "2026-12-12T06:02:42Z",
- "window_start": "2026-12-11T06:02:42Z",
+ "generated": "2026-12-12T14:57:27Z",
+ "window_start": "2026-12-11T14:57:27Z",
  "sections": [
   {
    "source": "Hacker News",
    "stories": [
     {
-     "title": "Raymond Roussel's 1914 novel anticipated the age of digital resurrection",
-     "link": "https://blue-continuum.com/the-invention-of-immortality",
-     "comments": "https://news.ycombinator.com/item?id=50861843",
-     "date": "2026-12-12T02:04:11Z",
-     "description": "Raymond Roussel’s 1914 novel anticipated the age of digital resurrection",
-     "image": "https://blue-continuum.com/__l5e/assets-v1/6912927a-6d04-432e-a82e-90e9d47b682f/aldini-galvanism.jpg"
+     "title": "Show HN: Egron, an open-source macOS firewall in the spirit of Little Snitch",
+     "link": "https://github.com/Azzurriii/egron",
+     "comments": "https://news.ycombinator.com/item?id=50865651",
+     "date": "2026-12-12T14:06:24Z",
+     "description": "An open source application firewall and network monitor for macOS. - Azzurriii/egron",
+     "image": "https://opengraph.githubassets.com/34a6bd4b7acd8507b087b58e03f43858bc2054475a2372f2d538622986c4154b/Azzurriii/egron"
     },
     {
-     "title": "Show HN: AI Era: an open timeline of artificial intelligence since 1700",
-     "link": "https://eraofai.org/",
-     "comments": "https://news.ycombinator.com/item?id=50861666",
-     "date": "2026-12-12T01:34:36Z",
-     "description": "An open timeline of how artificial intelligence developed since 1700 and what it changed, field by field. Every event cites its sources.",
-     "image": "https://eraofai.org/og.png"
+     "title": "Which UK city leaves you with the most money after rent?",
+     "link": "https://priceplanet.org/blog/uk-take-home-pay-after-rent-2026",
+     "comments": "https://news.ycombinator.com/item?id=50865159",
+     "date": "2026-12-12T12:44:34Z",
+     "description": "Comparing salaries against rents across 15 UK cities.",
+     "image": "https://priceplanet.org/blog/uk-london-vauxhall-2026.jpg"
+    },
+    {
+     "title": "What the Old Internet Was and Why It Was Better",
+     "link": "https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html",
+     "comments": "https://news.ycombinator.com/item?id=50864711",
+     "date": "2026-12-12T11:29:24Z",
+     "description": "People lament the loss of the old internet. And when you l ook at it objectively, it really was better.",
+     "image": "https://www.plainmeaning.com/og/what-the-old-internet-was-and-why-it-was-better-og.jpg"
+    },
+    {
+     "title": "Majority of proposed data centres in Texas do not have customers",
+     "link": "https://www.ft.com/content/e6e26762-735b-4501-adae-aa2a164eb914",
+     "comments": "https://news.ycombinator.com/item?id=50864702",
+     "date": "2026-12-12T11:27:47Z",
+     "description": "",
+     "image": ""
+    },
+    {
+     "title": "Show HN: Building a Peer to Peer \"Internet\"",
+     "link": "https://github.com/plainprince/pwb",
+     "comments": "https://news.ycombinator.com/item?id=50864434",
+     "date": "2026-12-12T10:35:10Z",
+     "description": "PlainWeb: a Rust-based decentralized, serverless web stack: onion routed domains, peer-attested credit economy, blind-signature privacy, CRDT-based gossip network merge and a browser for custom com...",
+     "image": "https://opengraph.githubassets.com/5458ec64e39bbd4882739903353bae72e0a4387e9b5e6b4b385e06f05088fb1d/plainprince/pwb"
+    },
+    {
+     "title": "LakeFS Outperformed Mountpoint for Amazon S3 on MLPerf Storage",
+     "link": "https://lakefs.io/blog/s3-fuse-mount-performance-lakefs-mount/",
+     "comments": "https://news.ycombinator.com/item?id=50864368",
+     "date": "2026-12-12T10:20:18Z",
+     "description": "S3 FUSE mount performance: lakeFS Mount beat Mountpoint for Amazon S3 on cold and warm reads in the MLPerf Storage benchmark. Here is how we built it.",
+     "image": "https://i0.wp.com/lakefs.io/wp-content/uploads/2026/10/lakefs-mount_featured-image_1200x630-v1-1.png?fit=1200%2C630&quality=80&ssl=1"
+    },
+    {
+     "title": "Apple Store Employees Sign Customers Up for Auto-Renewing Trial Without Consent",
+     "link": "https://consumerrights.wiki/w/Apple_Store_subscription_trial_sign-ups",
+     "comments": "https://news.ycombinator.com/item?id=50864336",
+     "date": "2026-12-12T10:14:16Z",
+     "description": "Some Apple Store employees allegedly signed customers up for auto-renewing subscription trials without informed consent, MacRumors reported in November 2026.",
+     "image": "https://consumerrights.wiki/images/logo/new_fixed_logo.png"
+    },
+    {
+     "title": "Search smuggling: AI rigs its research to prove its point",
+     "link": "https://www.danshapiro.com/blog/2026/12/search-smuggling/",
+     "comments": "https://news.ycombinator.com/item?id=50863065",
+     "date": "2026-12-12T06:09:21Z",
+     "description": "When the answer actually requires collecting and analyzing data, more than half of runs quietly filter the data before you see it.",
+     "image": "https://www.danshapiro.com/blog/wp-content/uploads/2026/11/search-smuggling-social.png"
+    },
+    {
+     "title": "Notes on the TRACE Act",
+     "link": "https://neilmacintyre.com/posts/trace-act/",
+     "comments": "https://news.ycombinator.com/item?id=50862859",
+     "date": "2026-12-12T05:16:54Z",
+     "description": "",
+     "image": ""
     },
     {
      "title": "How Diplomats See the World",
@@ -31,7 +87,7 @@
      "image": "https://asteriskmag.com/media/pages/issues/15/how-diplomats-see-the-world/f5dab104fb-1785769907/diplomats-abi-olvera-1600x900-crop-sharpen50.png"
     },
     {
-     "title": "TensorFlow Enters Maintenance Mode",
+     "title": "What's new in TensorFlow 2.22",
      "link": "https://developers.googleblog.com/whats-new-in-tensorflow-222/",
      "comments": "https://news.ycombinator.com/item?id=50860741",
      "date": "2026-12-11T23:26:07Z",
@@ -47,14 +103,6 @@
      "image": "https://opengraph.githubassets.com/b3017e5138184f8a9d45ea7f7abecb0b2816711b1fb98a0cc122421270415a79/jart/cosmopolitan/releases/tag/5.0.0"
     },
     {
-     "title": "PostHog got attacked and what we're doing about it",
-     "link": "https://posthog.com/blog/posthog-attack-dec-2026",
-     "comments": "https://news.ycombinator.com/item?id=50860362",
-     "date": "2026-12-11T22:46:00Z",
-     "description": "Between December 6 and December 8, an attacker chained several bugs in PostHog to get into our internal systems. They were looking for secrets, and…",
-     "image": "https://res.cloudinary.com/dmukukwp6/image/upload/posthog_got_attacked_here_s_what_we_re_doing_about_it_0ab2baaf74.png"
-    },
-    {
      "title": "Detecting unreported random number generation in scientific papers",
      "link": "https://moreisdifferent.blog/p/detecting-random-number-generator",
      "comments": "https://news.ycombinator.com/item?id=50859662",
@@ -67,7 +115,7 @@
      "link": "https://portablemarkdown.com",
      "comments": "https://news.ycombinator.com/item?id=50859578",
      "date": "2026-12-11T21:32:56Z",
-     "description": "A document format that is one text file: Markdown you can read in any editor, with fixed pages that are the same on every machine.",
+     "description": "Portable Markdown keeps text, styles, fonts and images in one editable .pmd file. Try the samples, open your own file or export a PDF in your browser.",
      "image": ""
     },
     {
@@ -77,54 +125,6 @@
      "date": "2026-12-11T21:23:24Z",
      "description": "I was scrolling through Itch and saw that Emiel Boven and Jennifer Chin released a Braile version of the game DURF. Readers of this blog may not be aware but...",
      "image": "https://bearblog.dev/static/og-image.png"
-    },
-    {
-     "title": "GPT-6.3 Astra is 1 point behind Claude Fable 5.2 at ~4x lower cost per task",
-     "link": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence",
-     "comments": "https://news.ycombinator.com/item?id=50859326",
-     "date": "2026-12-11T21:12:51Z",
-     "description": "OpenAI's GPT-6.3 Astra is the #2 model in the Artificial Analysis Intelligence Index",
-     "image": "https://cdn.sanity.io/images/6vfeftx9/articles/8ec1e50ce3c3d25aa8989ebe5f5ea73a0672a584-1254x1254.png?w=1200&auto=format"
-    },
-    {
-     "title": "GPT-6.3 Astra",
-     "link": "https://openai.com/index/introducing-gpt-6-3-astra/",
-     "comments": "https://news.ycombinator.com/item?id=50857431",
-     "date": "2026-12-11T18:57:48Z",
-     "description": "We’re introducing GPT‑6.3 Astra, our new flagship model for your hardest work.",
-     "image": "https://cdn.openai.com/mdx-assets/53ee3208-92f2-4220-bf6a-045fcc4ed950/d04bac52-f7d9-4cdb-8046-d4de651ee1ea.318c52cd.jpg"
-    },
-    {
-     "title": "Jank is being renamed to ClojureNative",
-     "link": "https://jank-lang.org/blog/2026-12-11-clojurenative/",
-     "comments": "https://news.ycombinator.com/item?id=50857365",
-     "date": "2026-12-11T18:53:40Z",
-     "description": "We now have an official native Clojure dialect!",
-     "image": "https://jank-lang.org/img/logo-text-dark.png"
-    },
-    {
-     "title": "RISC-V ISA Manuals Ratified as ISO/IEC 26791 International Standards",
-     "link": "https://riscv.org/blog/riscv-isa-iso-iec-26791-international-standard/",
-     "comments": "https://news.ycombinator.com/item?id=50856949",
-     "date": "2026-12-11T18:23:01Z",
-     "description": "ISO/IEC JTC 1 has ratified the RISC-V Instruction Set Manual Volumes I and II as ISO/IEC 26791-1 and ISO/IEC 26791-2. Discover why this represents a defining milestone in the evolution of open computing.",
-     "image": "https://riscv.org/wp-content/uploads/2026/12/riscv-ratified.webp"
-    },
-    {
-     "title": "MSNightmare, researcher who disclosed 14 Windows zero days, reportedly dead",
-     "link": "https://blog.projectnightcrawler.dev/posts/2026-12-10-yes-he-is-indeed-gone-and-it-is-difficult-to-process/",
-     "comments": "https://news.ycombinator.com/item?id=50856761",
-     "date": "2026-12-11T18:09:45Z",
-     "description": "A blog for researchers and open source contributors",
-     "image": "https://blog.projectnightcrawler.dev/images/pnc.png"
-    },
-    {
-     "title": "Crush v1.0",
-     "link": "https://github.com/charmbracelet/crush/releases/tag/v1.0.0",
-     "comments": "https://news.ycombinator.com/item?id=50856699",
-     "date": "2026-12-11T18:05:42Z",
-     "description": "Crush, is terminal-based coding agent that works with pretty much any model. It's a small, statically-linked binary, with first class support for macOS, Linux, Windows, FreeBSD, OpenBSD, and more. ...",
-     "image": "https://opengraph.githubassets.com/1dfd27c03ecdd099fb634000b8eab563993a9984abe19c546a330ede1d204d15/charmbracelet/crush/releases/tag/v1.0.0"
     }
    ]
   },
@@ -186,28 +186,36 @@
      "date": "2026-12-11T15:59:27Z",
      "description": "\"I don't know if it's criminal activity or just incredible negligence,\" Rep. Pat Fallon told reporters. \"It's just nothing good.\"",
      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Nvidia-CEO-Jensen-Huang-Senate-hearings.png?resize=1200,687"
-    },
-    {
-     "title": "AI agent Instinct rolls out its own app ahead of WhatsApp removal",
-     "link": "https://techcrunch.com/2026/12/10/ai-agent-instinct-rolls-out-its-own-app-ahead-of-whatsapp-removal/",
-     "comments": "",
-     "date": "2026-12-11T07:41:20Z",
-     "description": "Instinct isn't the only AI agent being pushed off WhatsApp; startups such as Twin are, too.",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/04/whatsapp-logo-notification-badge.jpg?resize=1200,800"
-    },
-    {
-     "title": "Ex-special forces founders raise $24.5M to bring military tactics to disasters",
-     "link": "https://techcrunch.com/2026/12/10/ex-special-forces-founders-raise-24-5m-to-bring-military-tactics-to-disasters/",
-     "comments": "",
-     "date": "2026-12-11T06:13:00Z",
-     "description": "Prime Minute, a startup run partly by military veterans, wants to knock out wildfires while they're still small by dropping self-steering canisters of water or foam from high up.",
-     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Prime-Minute.png?w=1184"
     }
    ]
   },
   {
    "source": "The Verge",
    "stories": [
+    {
+     "title": "Teenage Engineering’s KO-Amp is almost a knockout",
+     "link": "https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review",
+     "comments": "",
+     "date": "2026-12-12T14:00:00Z",
+     "description": "The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/DSCF1479.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "Time to get back into Fortnite",
+     "link": "https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer",
+     "comments": "",
+     "date": "2026-12-12T13:00:00Z",
+     "description": "Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy 12-12, and also you can read all the old editions at the Installer homepage.) This…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Installer-155.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "AI fan films have none of their low-budget predecessors’ human charm",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman",
+     "comments": "",
+     "date": "2026-12-12T12:00:00Z",
+     "description": "Most of this year's bigger AI \"films\" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/AIBatman.jpg?quality=90&strip=all&crop=0,0,92.466247558594,94.906056078174"
+    },
     {
      "title": "Google’s SynthID Detector is checking for C2PA metadata now",
      "link": "https://www.theverge.com/ai-artificial-intelligence/1055315/google-synthid-c2pa-ai-images-video",
@@ -263,36 +271,28 @@
      "date": "2026-12-11T19:05:53Z",
      "description": "Multiple versions of Amazon’s newest Kindle, which launched in October, are $30 off right now. The standard Kindle, with 16GB of storage and lockscreen ads, is down to an all-time low of $119.99 at Amazon and Best Buy…",
      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/268820_Kindles_2026_AKrales_0094.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-     "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
-     "link": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
-     "comments": "",
-     "date": "2026-12-11T19:00:00Z",
-     "description": "OpenAI is rolling out GPT-6.3 Astra, its new, more efficient flagship AI model that the company says can perceive audio and video natively for the first time. Now, instead of using tools that broke motion and sound into…",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-     "title": "This is Microsoft’s new Windows 11 wallpaper",
-     "link": "https://www.theverge.com/news/1035358/microsoft-new-windows-11-wallpaper",
-     "comments": "",
-     "date": "2026-12-11T18:10:38Z",
-     "description": "Earlier this month I revealed that Microsoft was planning to change the default wallpaper in Windows 11, five years after the operating system first debuted. Today, Microsoft is showing off its new collection of Windows…",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/windows11prowallpaper.jpg?quality=90&strip=all&crop=0,0,100,100"
-    },
-    {
-     "title": "Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue",
-     "link": "https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google",
-     "comments": "",
-     "date": "2026-12-11T18:09:24Z",
-     "description": "Over the past two days the Logitech Harmony subreddit has filled with reports from users suddenly finding their universal remotes functioning slowly, or not at all, including smart home integrations through Alexa and…",
-     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/4119046/logitech-harmony-elite-9741.0.jpg?quality=90&strip=all&crop=0,0,100,100"
     }
    ]
   },
   {
    "source": "Ars Technica",
    "stories": [
+    {
+     "title": "For sale: Custom space program, ready to launch",
+     "link": "https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/",
+     "comments": "",
+     "date": "2026-12-12T12:11:14Z",
+     "description": "Countries no longer need a national space program. What does that mean for geopolitics?",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/10/hst_vantor-1080x648.jpg"
+    },
+    {
+     "title": "Astronaut, others' letters to Arthur C. Clarke need your help digitizing",
+     "link": "https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/",
+     "comments": "",
+     "date": "2026-12-12T11:00:57Z",
+     "description": "95,000 pages: A transcription odyssey.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/news-120926a-lg-1152x648.jpg"
+    },
     {
      "title": "As medical bills crush Americans, healthcare CEOs take home $4.3B: Report",
      "link": "https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/",
@@ -388,28 +388,60 @@
      "date": "2026-12-11T16:08:58Z",
      "description": "We're not sure if the planet they're orbiting orbits a star.",
      "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/image-1000x648.jpeg"
-    },
-    {
-     "title": "Rocket Report: Starlink no longer relies on Falcon 9; Super Heavy heads to KSC",
-     "link": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/",
-     "comments": "https://arstechnica.com/space/2026/12/rocket-report-super-heavy-on-the-way-to-florida-lockheed-to-test-kill-vehicle/#comments",
-     "date": "2026-12-11T13:34:23Z",
-     "description": "A party contending in next year's French presidential election wants to nationalize ArianeGroup.",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/booster_port_brownsville-1152x648.jpg"
-    },
-    {
-     "title": "The passport data of world leaders was exposed by flaws in border systems",
-     "link": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/",
-     "comments": "https://arstechnica.com/security/2026/12/the-passport-data-of-world-leaders-was-exposed-by-flaws-in-border-systems/#comments",
-     "date": "2026-12-11T11:00:59Z",
-     "description": "Sensitive data of millions of travelers exposed, including gov. officials, top execs, celebrities.",
-     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-74618124-1152x648.jpg"
     }
    ]
   },
   {
    "source": "Wired",
    "stories": [
+    {
+     "title": "AI Security Risks Have Created a ‘Closing Window of Peril’",
+     "link": "https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/",
+     "comments": "",
+     "date": "2026-12-12T13:00:00Z",
+     "description": "Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.",
+     "image": "https://media.wired.com/photos/67925ac5052044c5d6f2eda1/master/pass/JENEASTERLY-DSC01886cl-3grn-4-2clcropsep.jpg"
+    },
+    {
+     "title": "‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion",
+     "link": "https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
+     "comments": "",
+     "date": "2026-12-12T12:00:00Z",
+     "description": "Gases considered signs of biological activity are a key tool in the search for extraterrestrial life. However, a new study suggests that our readings of a planet’s atmosphere can be deceiving.",
+     "image": "https://media.wired.com/photos/6b1c397c19fa7afdd64a1314/master/pass/trappist.jpg"
+    },
+    {
+     "title": "The Arctic Gets a Failing Report Card for 2026",
+     "link": "https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/",
+     "comments": "",
+     "date": "2026-12-12T11:30:00Z",
+     "description": "Despite losing federal support for the monitoring project, researchers recorded unprecedented greening and worsening ocean acidification, including the first extensively corrosive ocean basin.",
+     "image": "https://media.wired.com/photos/6b1a63147618cd7046ba42b2/master/pass/GettyImages-1288858789.jpg"
+    },
+    {
+     "title": "The Best Gifts for Book Lovers (2026): E-Readers, Handy Accessories, Book Sets",
+     "link": "https://www.wired.com/story/gifts-for-book-lovers/",
+     "comments": "",
+     "date": "2026-12-12T11:04:00Z",
+     "description": "Any one of these gift ideas will make your favorite bookworm very happy, from e-readers and accessories to handy reading essentials.",
+     "image": "https://media.wired.com/photos/6b1c5006ed0a34c06bb348b8/master/pass/The-Best-Gifts-for-Book-Lovers,-According-to-an-Avid-Reader.jpg"
+    },
+    {
+     "title": "Cozy Earth Cuddle Blanket Sale: Save 25 Percent",
+     "link": "https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/",
+     "comments": "",
+     "date": "2026-12-12T10:30:00Z",
+     "description": "Cozy Earth’s Cuddle Blanket has been in heavy rotation at my house for a year. It’s still soft, and Cozy Earth’s Black Friday sale is still going.",
+     "image": "https://media.wired.com/photos/6b1c3c41068bd785f691179b/master/pass/My-Family-Has-Put-This-Blanket-Through-a-Year-of-Hard-Use.-I%E2%80%99d-Buy-It-Again.jpg"
+    },
+    {
+     "title": "WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works",
+     "link": "https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/",
+     "comments": "",
+     "date": "2026-12-12T10:30:00Z",
+     "description": "The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.",
+     "image": "https://media.wired.com/photos/6b19aade10ed784e464d09ef/master/pass/WhatsApp%20estafa%20alerta%202306019851.jpg"
+    },
     {
      "title": "Uber Eats Promo Codes: $15 Off│December 2026",
      "link": "https://www.wired.com/story/uber-eats-promo-code/",
@@ -419,12 +451,20 @@
      "image": "https://media.wired.com/photos/66ea077283cd4f2fbb17d478/master/pass/WIRED-Coupons-2.jpg"
     },
     {
-     "title": "We-Vibe Discount Codes and Deals: Up to 60% Off",
-     "link": "https://www.wired.com/story/we-vibe-discount-code/",
+     "title": "Adorama Camera Coupon Codes & Promo Codes: December 2026",
+     "link": "https://www.wired.com/story/adorama-promo-code/",
      "comments": "",
      "date": "2026-12-12T06:00:00Z",
-     "description": "Save on We-Vibe, including app-controlled bestsellers and popular gift sets designed for couples, connection, and shared pleasure.",
-     "image": "https://media.wired.com/photos/67b63b98fb14553f0ebd9ffd/master/pass/WIRED-Coupons-R2_15.png"
+     "description": "Upgrade your photography setup for less. Save up to 20% on cameras, lenses, and Apple gear with these verified Adorama promo codes and clearance deals.",
+     "image": "https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png"
+    },
+    {
+     "title": "Staples Promo Codes 40% Off in December 2026",
+     "link": "https://www.wired.com/story/staples-promo-codes/",
+     "comments": "",
+     "date": "2026-12-12T06:00:00Z",
+     "description": "Maximize your savings on office supplies, printing services, paper, and business cards with the latest Staples discount codes and promotions.",
+     "image": "https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png"
     },
     {
      "title": "Sportsman's Warehouse Promo Code: Save in December 2026",
@@ -467,74 +507,82 @@
      "image": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png"
     },
     {
-     "title": "Adorama Camera Coupon Codes & Promo Codes: December 2026",
-     "link": "https://www.wired.com/story/adorama-promo-code/",
+     "title": "We-Vibe Discount Codes and Deals: Up to 60% Off",
+     "link": "https://www.wired.com/story/we-vibe-discount-code/",
      "comments": "",
      "date": "2026-12-12T06:00:00Z",
-     "description": "Upgrade your photography setup for less. Save up to 20% on cameras, lenses, and Apple gear with these verified Adorama promo codes and clearance deals.",
-     "image": "https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png"
-    },
-    {
-     "title": "Staples Promo Codes 40% Off in December 2026",
-     "link": "https://www.wired.com/story/staples-promo-codes/",
-     "comments": "",
-     "date": "2026-12-12T06:00:00Z",
-     "description": "Maximize your savings on office supplies, printing services, paper, and business cards with the latest Staples discount codes and promotions.",
-     "image": "https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png"
-    },
-    {
-     "title": "Castlery Promo Codes: $600 Off for December 2026",
-     "link": "https://www.wired.com/story/castlery-promo-code/",
-     "comments": "",
-     "date": "2026-12-12T06:00:00Z",
-     "description": "Refresh your living space for less with these verified Castlery coupons, including free shipping offers and furniture set discounts.",
-     "image": "https://media.wired.com/photos/67b63b9a4816461befb48207/master/pass/WIRED-Coupons-R2_12.png"
-    },
-    {
-     "title": "Home Chef Promo Codes for December 2026",
-     "link": "https://www.wired.com/story/home-chef-promo-code/",
-     "comments": "",
-     "date": "2026-12-12T06:00:00Z",
-     "description": "Enjoy up to 50% off deliveries, free meals, and more with the latest Home Chef coupons.",
-     "image": "https://media.wired.com/photos/66ea07715f7a3326e9fe7ca3/master/pass/WIRED-Coupons-5.jpg"
-    },
-    {
-     "title": "Ancestry Coupons│50% Off│December 2026",
-     "link": "https://www.wired.com/story/ancestry-coupon-codes/",
-     "comments": "",
-     "date": "2026-12-12T06:00:00Z",
-     "description": "Save on family history memberships and DNA kits with the latest Ancestry coupon codes, special offers, and seasonal discounts.",
-     "image": "https://media.wired.com/photos/67b63b919468ebbf8f0cbc7a/master/pass/WIRED-Coupons-R2_9.png"
-    },
-    {
-     "title": "iRobot Promo Code: 15% Off",
-     "link": "https://www.wired.com/story/irobot-promo-code/",
-     "comments": "",
-     "date": "2026-12-12T06:00:00Z",
-     "description": "Save on iRobot products, including robot vacuums and mops designed to handle pet hair, daily messes, and hands-free cleaning with smart home integration.",
-     "image": "https://media.wired.com/photos/67b63b917d355db73b38e0c0/master/pass/WIRED-Coupons-R2_1.png"
-    },
-    {
-     "title": "Herman Miller Promo Codes: 40% Off December 2026",
-     "link": "https://www.wired.com/story/herman-miller-promo-code/",
-     "comments": "",
-     "date": "2026-12-12T06:00:00Z",
-     "description": "Whether you’re looking for a Herman Miller promo code or discounts in their sale, here is how to save on the world's best ergonomic office furniture in December 2026.",
-     "image": "https://media.wired.com/photos/66ea03340e63ccab6b8add4b/master/pass/WIRED-Coupons-1.jpg"
-    },
-    {
-     "title": "Walgreens Photo Coupons: Up to 70% Off This December 2026",
-     "link": "https://www.wired.com/story/walgreens-photo-coupon/",
-     "comments": "",
-     "date": "2026-12-12T06:00:00Z",
-     "description": "Preserving your memories doesn't have to be expensive. Use a verified Walgreens coupon code for discounts of up to 70% off premium wall decor, stationery, and personalized gifts, as well as beauty, lenses, and health…",
-     "image": "https://media.wired.com/photos/67b63b909468ebbf8f0cbc77/master/pass/WIRED-Coupons-R2_8.png"
+     "description": "Save on We-Vibe, including app-controlled bestsellers and popular gift sets designed for couples, connection, and shared pleasure.",
+     "image": "https://media.wired.com/photos/67b63b98fb14553f0ebd9ffd/master/pass/WIRED-Coupons-R2_15.png"
     }
    ]
   },
   {
    "source": "Engadget",
    "stories": [
+    {
+     "title": "How to use your phone to digitize old film negatives",
+     "link": "https://www.engadget.com/2337918/how-to-use-phone-digitize-old-film-negatives/",
+     "comments": "",
+     "date": "2026-12-12T14:45:00Z",
+     "description": "With common household items and a phone, you can give film negatives new life.",
+     "image": "https://www.engadget.com/img/gallery/how-to-use-your-phone-to-digitize-old-film-negatives/l-intro-1796412773.jpg"
+    },
+    {
+     "title": "ChatGPT Plus vs Pro: What do you get with these pricy subscription plans?",
+     "link": "https://www.engadget.com/2337907/chatgpt-plus-vs-pro-what-get-with-subscription-plans/",
+     "comments": "",
+     "date": "2026-12-12T14:30:00Z",
+     "description": "While ChatGPT Plus and Pro subscriptions offer access to OpenAI's latest AI models and premium features, higher-priced tiers greatly expand what's included.",
+     "image": "https://www.engadget.com/img/gallery/chatgpt-plus-vs-pro-what-do-you-get-with-these-pricy-subscription-plans/l-intro-1796414692.jpg"
+    },
+    {
+     "title": "4 new Googlebook features coming in the December 2026 software update",
+     "link": "https://www.engadget.com/2338954/googlebook-december-2026-software-update-features/",
+     "comments": "",
+     "date": "2026-12-12T14:15:00Z",
+     "description": "Google's new Googlebooks didn't get off to the best start, but the company is quickly addressing some big issues with a December 2026 update.",
+     "image": "https://www.engadget.com/img/gallery/4-new-googlebook-features-coming-in-the-december-2026-software-update/l-intro-1796706452.jpg"
+    },
+    {
+     "title": "What actually shows up on TSA's airport security body scanners?",
+     "link": "https://www.engadget.com/2337895/tsa-airport-body-scanners-what-shows-up/",
+     "comments": "",
+     "date": "2026-12-12T14:00:00Z",
+     "description": "If you've ever been suspicious about what the TSA can see, the truth is much less obscene than you might think.",
+     "image": "https://www.engadget.com/img/gallery/what-actually-shows-up-on-tsas-airport-security-body-scanners/l-intro-1796411349.jpg"
+    },
+    {
+     "title": "Why your Windows laptop has the 'ran into a problem' screen and how to fix it",
+     "link": "https://www.engadget.com/2337889/windows-laptop-ran-into-problem-screen-fix/",
+     "comments": "",
+     "date": "2026-12-12T13:45:00Z",
+     "description": "Here are some common issues that can cause it.",
+     "image": "https://www.engadget.com/img/gallery/why-your-windows-laptop-has-the-ran-into-a-problem-screen-and-how-to-fix-it/l-intro-1796506333.jpg"
+    },
+    {
+     "title": "How much energy does one AI question actually use?",
+     "link": "https://www.engadget.com/2337885/how-much-energy-one-ai-question-uses/",
+     "comments": "",
+     "date": "2026-12-12T13:30:00Z",
+     "description": "Wondering how much electricity one AI question actually uses? We break down per-prompt energy and water stats for ChatGPT, Gemini and Claude.",
+     "image": "https://www.engadget.com/img/gallery/how-much-energy-does-one-ai-question-actually-use/l-intro-1796643182.jpg"
+    },
+    {
+     "title": "7 great gifts for any iPhone user",
+     "link": "https://www.engadget.com/2343844/best-gifts-for-iphone-users/",
+     "comments": "",
+     "date": "2026-12-12T13:15:00Z",
+     "description": "If you're shopping for an iPhone owner, you have plenty of gift options they'll love, at a range of prices.",
+     "image": "https://www.engadget.com/img/gallery/7-great-gifts-for-any-iphone-user/l-intro-1797015945.jpg"
+    },
+    {
+     "title": "Want to find your Spotify Wrapped Audio Twin? So do many others, and they're petitioning for it",
+     "link": "https://www.engadget.com/2341930/spotify-wrapped-audio-twin-find-yours-petitions/",
+     "comments": "",
+     "date": "2026-12-12T13:15:00Z",
+     "description": "Spotify says it has no plans to let matched listeners connect.",
+     "image": "https://www.engadget.com/img/gallery/want-to-find-your-spotify-wrapped-audio-twin-so-do-many-others-and-theyre-petitioning-for-it/l-intro-1796911476.jpg"
+    },
     {
      "title": "Meta's Oversight Board wades into 'creep glasses' debate after creator films himself harassing others",
      "link": "https://www.engadget.com/2344099/meta-oversight-board-wades-into-creep-glasses-debate-after-creator-films-himself-harassing-others/",
@@ -590,46 +638,6 @@
      "date": "2026-12-11T16:56:07Z",
      "description": "The company also says it'll ask before training its AI systems on videos of your home.",
      "image": "https://www.engadget.com/img/gallery/garage-door-accessory-maker-chamberlain-has-backtracked-on-its-plans-to-gorge-on-customer-data/l-intro-1797008054.jpg"
-    },
-    {
-     "title": "Google brings 12 more workouts and swim heart rate tracking to the Fitbit Air",
-     "link": "https://www.engadget.com/2343394/google-brings-12-more-workouts-and-swim-heart-rate-tracking-to-the-fitbit-air/",
-     "comments": "",
-     "date": "2026-12-11T15:49:41Z",
-     "description": "The latest update enables more consistent step counting, Google said.",
-     "image": "https://www.engadget.com/img/gallery/google-brings-12-more-workouts-and-swim-heart-rate-tracking-to-the-fitbit-air/l-intro-1797003982.jpg"
-    },
-    {
-     "title": "The simple way to fix the brightness problem on your Samsung TV",
-     "link": "https://www.engadget.com/2342110/how-to-fix-brightness-problem-samsung-smart-tv/",
-     "comments": "",
-     "date": "2026-12-11T15:45:00Z",
-     "description": "When a TV is too bright or too dim, it can hinder the user experience and make shows unwatchable. Luckily, for Samsung TVs, there's a few fixes.",
-     "image": "https://www.engadget.com/img/gallery/the-simple-way-to-fix-the-brightness-problem-on-your-samsung-tv/l-intro-1796855835.jpg"
-    },
-    {
-     "title": "7 of the best tech gifts that deserve a spot under the tree",
-     "link": "https://www.engadget.com/2343253/best-tech-gifts-deserve-spot-under-christmas-tree/",
-     "comments": "",
-     "date": "2026-12-11T14:23:29Z",
-     "description": "Here's the best tech under $500 we tested this year.",
-     "image": "https://www.engadget.com/img/gallery/7-of-the-best-tech-gifts-that-deserve-a-spot-under-the-tree/l-intro-1796998990.jpg"
-    },
-    {
-     "title": "Boox Palma 3 review: A snappy smartphone-sized ereader with Android versatility",
-     "link": "https://www.engadget.com/2343173/boox-palma-3-review/",
-     "comments": "",
-     "date": "2026-12-11T13:30:00Z",
-     "description": "The Palma 3 offers the ease of e-paper reading and the versatility of Android, all in the size of a smartphone.",
-     "image": "https://www.engadget.com/img/gallery/boox-palma-3-review-a-snappy-smartphone-sized-ereader-with-android-versatility/l-intro-1796994691.jpg"
-    },
-    {
-     "title": "How to block someone on TikTok",
-     "link": "https://www.engadget.com/2342107/block-someone-on-tiktok-how-to/",
-     "comments": "",
-     "date": "2026-12-11T13:15:00Z",
-     "description": "Learn how to block or unblock someone on TikTok without alerting them, bulk-block accounts from your comments and use Restricted Mode to filter your feed.",
-     "image": "https://www.engadget.com/img/gallery/how-to-block-someone-on-tiktok/l-intro-1796897825.jpg"
     }
    ]
   },
@@ -637,7 +645,31 @@
    "source": "Substack",
    "stories": [
     {
-     "title": "🔥 I am an optimist. The bad news comes first",
+     "title": "The Ultimate Guide to Cutting Your AI Bill",
+     "link": "https://www.news.aakashg.com/p/how-to-cut-your-ai-bill",
+     "comments": "",
+     "date": "2026-12-12T09:14:01Z",
+     "description": "Product Growth — I priced 30 days of my Claude Code use at $5,929 on a $200 plan. Here's how to baseline your AI bill and the six levers that cut it without losing quality.",
+     "image": "https://substack-post-media.s3.amazonaws.com/public/images/d5dbfeb9-c9d1-47cd-ba3d-a2e407e6df10_1456x971.png"
+    },
+    {
+     "title": "Weekend Q&A Sessions: Help, I Feel Clogged",
+     "link": "https://tmindset.substack.com/p/weekend-q-and-a-sessions-help-i-feel",
+     "comments": "",
+     "date": "2026-12-12T08:39:58Z",
+     "description": "Growth Mindset — When good ideas just aren’t coming",
+     "image": "https://substackcdn.com/image/fetch/$s_!QoEC!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3333414b-ad5d-44e5-82fa-4d9400ffb931_6000x4000.jpeg"
+    },
+    {
+     "title": "Is the US Running Out of People to Build Datacenters?",
+     "link": "https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to",
+     "comments": "",
+     "date": "2026-12-12T08:22:29Z",
+     "description": "SemiAnalysis — The Labor Is There, Can You Get It On Site? How Many Electricians Are Needed, Wage Premiums, The Million-Dollar Electrician, Labor and Capex/MW by State",
+     "image": "https://substack-post-media.s3.amazonaws.com/public/images/95a7016e-684d-4afb-85e5-4be70d96d29c_1456x819.jpeg"
+    },
+    {
+     "title": "🔥 The bad news years of artificial intelligence",
      "link": "https://www.exponentialview.co/p/i-am-an-optimist-the-bad-news-comes",
      "comments": "",
      "date": "2026-12-12T05:14:27Z",
@@ -653,12 +685,36 @@
      "image": "https://substack-post-media.s3.amazonaws.com/public/images/8bad60ed-10da-48da-b9f3-9d53dca14c04_2912x1528.jpeg"
     },
     {
+     "title": "Zohran Blames NYC Crime On Billionaires",
+     "link": "https://piratewires.substack.com/p/zohran-blames-nyc-crime-on-billionaires",
+     "comments": "",
+     "date": "2026-12-11T22:33:56Z",
+     "description": "Pirate Wires — Welcome back to the pod!",
+     "image": ""
+    },
+    {
      "title": "I Edit Unlimited Videos With AI for Free. Here’s My Exact Setup",
      "link": "https://www.sabrina.dev/p/i-edit-unlimited-videos-with-ai-for",
      "comments": "",
      "date": "2026-12-11T17:17:37Z",
-     "description": "Sabrina Ramonov — Claude Code plus 1 free tool: faceless videos, raw footage into shorts, and remixing any viral reel. Beginner friendly, step by step.",
+     "description": "Sabrina Ramonov 🍄 — Claude Code plus 1 free tool: faceless videos, raw footage into shorts, and remixing any viral reel. Beginner friendly, step by step.",
      "image": "https://substack-post-media.s3.amazonaws.com/public/images/29045fb4-80c9-4974-9dc8-ff6a0695511d_1280x720.jpeg"
+    },
+    {
+     "title": "Tacit Labs just raised $48M to teach AI models science, plus open roles at Kaon, Valkai, and World Mechanics",
+     "link": "https://a16zjobs.substack.com/p/tacit-labs-just-raised-48m-to-teach",
+     "comments": "",
+     "date": "2026-12-11T16:54:08Z",
+     "description": "a16z Jobs — Plus, a list of open roles at early-stage startups building their founding teams",
+     "image": "https://substack-post-media.s3.amazonaws.com/public/images/c89e5671-c6f3-4129-9b04-94b8d4e24fb7_1024x682.webp"
+    },
+    {
+     "title": "The $3.65 Billion Startup Making Engineering Hot Again",
+     "link": "https://piratewires.substack.com/p/what-is-amca-fundraise-960-million",
+     "comments": "",
+     "date": "2026-12-11T16:34:23Z",
+     "description": "Pirate Wires — inside amca’s vibey headquarters — where the young guns of american aerospace are redesigning parts that haven’t improved in 50 years",
+     "image": "https://substackcdn.com/image/fetch/$s_!9wQB!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F442b0f4e-a3c0-4720-aebe-9b63a634798f_2496x1659.jpeg"
     },
     {
      "title": "Domain-Driven Design (DDD) Demystified",
@@ -675,14 +731,6 @@
      "date": "2026-12-11T15:08:04Z",
      "description": "a16z — SMBs On AI Rocketfuel; Another Theory of Junior Hiring Malaise; Tepid hiring with rock-bottom unemployment…what does it mean?",
      "image": "https://substack-post-media.s3.amazonaws.com/public/images/adaed4e4-e6f6-498b-8c40-2ecca79af6b0_5688x2990.png"
-    },
-    {
-     "title": "The End of the AI Optimism",
-     "link": "https://www.ai-supremacy.com/p/the-end-of-the-ai-optimism",
-     "comments": "",
-     "date": "2026-12-11T10:35:27Z",
-     "description": "AI Supremacy — Is the next AI winter right around the corner? Jevons Paradox has reversed and broken down.",
-     "image": "https://substackcdn.com/image/fetch/$s_!8HZ3!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F5910ba59-c873-4b4d-a589-af7d3d3469ee_933x1149.png"
     }
    ]
   }
