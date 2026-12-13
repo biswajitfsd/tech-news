@@ -1,37 +1,35 @@
 # Tech News — 2026-12-13
 
-Stories published between 2026-12-12 04:49 and 2026-12-13 04:49 UTC.
+Stories published between 2026-12-12 13:40 and 2026-12-13 13:40 UTC.
 
 ## Hacker News
 
-- [Unblockable Communication with Gravity (pdf)](https://arxiv.org/abs/2511.16710) — 03:09 UTC
-  All modern wireless communication technologies are based on electromagnetism. However, electromagnetic signals are susceptible to screening and blocking, so their availability cannot be guaranteed in adverse…
-- [Where does P-256 live in a passport?](https://unmitigatedrisk.com/2026/12/where-does-p-256-live-in-a-passport/) — 02:51 UTC
-  Fourteen passport issuers have a still-valid 256-bit signing root. A root can be replaced in a key ceremony. The keys built into a passport stay in use for up to ten years.
-- [Seagate has sold out all of next years HDD supply, raising prices to test demand](https://www.tomshardware.com/pc-components/hdds/seagate-has-sold-out-all-of-next-years-hdd-supply-keeps-raising-prices-to-test-demand-and-still-hasnt-hit-a-price-ceiling-margins-surge-from-20-percent-to-60-percent-amid-14-quarter-shortage) — 01:05 UTC
-  Seagate has already committed the HDD capacity it expects to produce over the next four quarters, but it continues to offer additional production at higher prices to gauge customer demands.
+- [As medical bills crush Americans, healthcare CEOs take home $4.3B](https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/) — 13:10 UTC
+  Stat reporters analyzed "actual realized gains" of more than 350 CEOs.
+- [Engineered fabric cools skin by up to 12°C in extreme heat](https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat) — 11:30 UTC
+  Researchers at King Abdullah University of Science and Technology (KAUST) have developed a textile that keeps skin cooler than cotton in extreme heat while suppressing bacteria associated with sweat-s...
+- [Disappearing White Christmas](https://www.adriankrebs.ch/blog/white-christmas/) — 10:33 UTC
+  It’s this time of the year again when we hear this question a lot: “Will we have a white Christmas this year?” So I looked at the historical data :)
+- [Tracing PostgreSQL Production Builds with eBPF and Dwarf](https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html) — 08:54 UTC
+  Tracing PostgreSQL with eBPF is a powerful technique to understand the internals of the database. However, tracing production builds of PostgreSQL (i.e., the optimized and stripped binaries that distributions ship) can…
+- [Oxford Handbooks](https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk) — 06:54 UTC
+- [Memory safe C and C++, checked at compile time](https://safe-c-project.github.io/) — 05:21 UTC
+  A static analyzer built into Clang that checks C and C++ for memory safety at compile time.
+- [OriDomi – fold the DOM like paper](https://oridomi.dmotz.net/) — 05:05 UTC
+  OriDomi - origami for the web
+- [Inside Nokia's 60 KB General MIDI Soundbank](https://www.mattmontag.com/music/nokia-chippy-soundbank) — 04:45 UTC
+- [RScode: A VSCode Clone in Rust](https://github.com/rokartur/rscode) — 04:45 UTC
+  Visual Studio Code, rebuilt in Rust. Contribute to rokartur/rscode development by creating an account on GitHub.
+- [Extracting Smart Home Device Firmware with Electromagnetic Fault Injection](https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md) — 04:34 UTC
+  Bosch Smart Home Hacks. Contribute to vegantransistor/BoschSmartHome development by creating an account on GitHub.
+- [Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798) — 04:16 UTC
+- [SSH-only operating system for the Macintosh SE](https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/) — 03:11 UTC
+  This is SSH OS, something I've been building for my SE FDHD (4 MB) with an internal BlueSCSI v2 and a Pico W. It isn't a Mac OS application. The SE boots it straight from the BlueSCSI, and the ROM is only used to read…
 - [S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors](https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/) — 01:03 UTC
   S-Transistors achieved a 99.86% yield on a 150mm pilot-line wafer of graphene-based superconducting transistors, with 2,175 out of 2,178 devices passing verification. These JoFETs are designed for cryogenic quantum…
 - [Installing PWA just became way easier](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/) — 00:21 UTC
   The web is a great platform for building, discovering, and using applications. That's why we've been working with the Chromium open-source community to make web app installation simpler and more flexible. We're excited…
-- [OpenAI's proof of the Extended Riemann Hypothesis passes lean checks](https://math.mit.edu/~drew/erh/) — 22:48 UTC
-- [Algebraic Independence of Odd Zeta Values (pdf)](https://github.com/openai/math/blob/main/preprints/Algebraic-independence-of-odd-zeta-values-December-11-2026/paper.pdf) — 22:26 UTC
-  Contribute to openai/math development by creating an account on GitHub.
-- [BMDS – Bare Metal Do Stuff](https://github.com/jthwho/bmds) — 22:17 UTC
-  BMDS (Bare Metal Do Stuff): a small DOS-like operating system for the ESP32-P4, on the Olimex ESP32-P4-PC - jthwho/bmds
-- [I found re-used images in Alzheimer's papers](https://science.caseyhandmer.com/alzheimers/) — 21:44 UTC
-  While I'm working mostly on a thorough audit of the astrophysics literature, I decided to point my science error discovery engine at another field, and picked Alzheimer's research. Already wracked by scandal, I thought…
-- [Zinc: An OCaml Bytecode CPU on FPGA](https://www.tunbury.org/2026/12/02/zinc-fpga/) — 21:13 UTC
-  I’ve had a Digilent Nexys A7-100T sitting in its box for a while. The reason it was still in the box is that I couldn’t think of what to do with it. LED counters, VGA, UARTs, soft RISC-V cores and retro CPUs on FPGAs…
-- [The Making of a Market Maker (2025)](https://colossus.com/article/thomas-peterffy-market-maker/) — 20:57 UTC
-  How Thomas Peterffy built the machines that killed the trading floor and made Interactive Brokers into a $100 billion business
-- [Debian Linux on 2020 iPad Pro with A12Z SoC](https://github.com/Pauli1Go/a12z-linux) — 20:33 UTC
-  Linux (Debian 13, GNOME) on the iPad Pro 2020 (A12Z): patch stacks, build, install and boot scripts, documentation - Pauli1Go/a12z-linux
-- [Cat Petting Simulator](https://pet-the-cat.pages.dev/) — 20:19 UTC
-- [Show HN: Fixing IKEA's locked air monitor by writing to its sensor's I²C bus](https://github.com/tuct/alpstuga-esphome) — 18:35 UTC
-  IKEA ALPSTUGA air quality sensor: settable temperature offset and all values over Wi-Fi via ESPHome, with a XIAO ESP32-C3 on the SEN63C I²C bus - tuct/alpstuga-esphome
-- [The abc conjecture (pdf)](https://github.com/openai/math/blob/main/preprints/The-abc-conjecture-December-11-2026/paper.pdf) — 18:11 UTC
-  Contribute to openai/math development by creating an account on GitHub.
+- [Why JRR Tolkien never goes out of date](https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date) — 23:24 UTC
 
 ## TechCrunch
 
@@ -54,6 +52,8 @@ Stories published between 2026-12-12 04:49 and 2026-12-13 04:49 UTC.
 
 ## The Verge
 
+- [Dune vs. Avengers is a fight for the soul of blockbuster movies](https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend) — 13:00 UTC
+  This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the constantly changing world of entertainment, follow Andrew Webster. The Stepback arrives in our…
 - [Researchers derailed AI cyberattacks with video games](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games) — 19:13 UTC
   Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security…
 - [I tested a bunch of Switch 2 screen protectors, and these are the best](https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte) — 18:00 UTC
@@ -68,53 +68,35 @@ Stories published between 2026-12-12 04:49 and 2026-12-13 04:49 UTC.
   Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises in Elon Musk’s world in a while: the…
 - [Teenage Engineering’s KO-Amp is almost a knockout](https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review) — 14:00 UTC
   The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of…
-- [Time to get back into Fortnite](https://www.theverge.com/tech/1054968/fortnite-infinite-timberlake-ink-installer) — 13:00 UTC
-  Hi, friends! Welcome to Installer No. 155, your guide to the best and Verge-iest stuff in the world. (If you're new here, welcome, happy 12-12, and also you can read all the old editions at the Installer homepage.) This…
-- [AI fan films have none of their low-budget predecessors’ human charm](https://www.theverge.com/ai-artificial-intelligence/1055263/ai-desi-batman) — 12:00 UTC
-  Most of this year's bigger AI "films" like Odysseus: The Fall have just been pale imitations of studio blockbusters. They've been sloppy, but you could see how their creators were trying to mimic the look and feel of…
 
 ## Ars Technica
 
-- [For sale: Custom space program, ready to launch](https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/) — 12:11 UTC
-  Countries no longer need a national space program. What does that mean for geopolitics?
-- [Astronaut, others' letters to Arthur C. Clarke need your help digitizing](https://arstechnica.com/space/2026/12/astronaut-others-letters-to-arthur-c-clarke-need-your-help-digitizing/) — 11:00 UTC
-  95,000 pages: A transcription odyssey.
+- [El Niños can trigger disease outbreaks. Can surveillance get ahead of it?](https://arstechnica.com/science/2026/12/el-ninos-can-trigger-disease-outbreaks-can-surveillance-get-ahead-of-it/) — 12:05 UTC
+  As "Super El Niño” breaks records, an early-warning model can help detect disease.
 
 ## Wired
 
-- [AI Security Risks Have Created a ‘Closing Window of Peril’](https://www.wired.com/story/kernel-panic-jen-easterly-ai-encryption-security/) — 13:00 UTC
-  Former CISA chief Jen Easterly sits down with WIRED to reveal how she’s thinking about this moment of hacks, outages, and fear.
-- [‘Zombie Planets’ Appear to Harbor Life, but That May Be an Illusion](https://www.wired.com/story/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/) — 12:00 UTC
-  Gases considered signs of biological activity are a key tool in the search for extraterrestrial life. However, a new study suggests that our readings of a planet’s atmosphere can be deceiving.
-- [The Arctic Gets a Failing Report Card for 2026](https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/) — 11:30 UTC
-  Despite losing federal support for the monitoring project, researchers recorded unprecedented greening and worsening ocean acidification, including the first extensively corrosive ocean basin.
-- [The Best Gifts for Book Lovers (2026): E-Readers, Handy Accessories, Book Sets](https://www.wired.com/story/gifts-for-book-lovers/) — 11:04 UTC
-  Any one of these gift ideas will make your favorite bookworm very happy, from e-readers and accessories to handy reading essentials.
-- [Cozy Earth Cuddle Blanket Sale: Save 25 Percent](https://www.wired.com/story/cozy-earth-cuddle-blanket-sale-12-2026/) — 10:30 UTC
-  Cozy Earth’s Cuddle Blanket has been in heavy rotation at my house for a year. It’s still soft, and Cozy Earth’s Black Friday sale is still going.
-- [WhatsApp Is Launching a Scam Alert Tool. Here’s How It Works](https://www.wired.com/story/whatsapp-launches-a-scam-alert-tool-heres-how-it-works-and-how-to-turn-it-on/) — 10:30 UTC
-  The new feature uses AI running locally on the device to detect potential scams, temporarily suspend chats, and offer alternatives to protect users.
-- [Sportsman's Warehouse Promo Code: Save in December 2026](https://www.wired.com/story/sportsmans-warehouse-promo-code/) — 06:00 UTC
-  Whether you are hunting for firearms, camping supplies, or boating gear, use these Sportsman’s Warehouse coupons to maximize your savings in December 2026.
-- [Booking.com Promo Codes: 20% Off | December 2026](https://www.wired.com/story/booking-com-promo-code/) — 06:00 UTC
-  Enjoy big savings on your next adventure with our Booking.com promo codes, coupons, and handpicked travel deals.
-- [Anker Solix Discount Code: 5% Off](https://www.wired.com/story/anker-solix-discount-code/) — 06:00 UTC
-  Maximizing your savings on Anker Solix power stations, solar panels, and expansion batteries with validated promo codes, bundle offers, and seasonal sales.
-- [Lowe’s Promo Codes and Deals: Up to $300 Off Appliances](https://www.wired.com/story/lowes-promo-code/) — 06:00 UTC
-  Find the latest Lowe’s promo codes and offers, including up to $300 off select major appliances and $5 off $50 with sign-up, here at WIRED.
-- [Reebok Discount Code: 15% Off: December 2026](https://www.wired.com/story/reebok-discount-code/) — 06:00 UTC
-  Score deep discounts on running shoes, athletic apparel, and classics with the latest verified Reebok promo codes, student discounts, and member-only savings.
-- [Adorama Camera Coupon Codes & Promo Codes: December 2026](https://www.wired.com/story/adorama-promo-code/) — 06:00 UTC
-  Upgrade your photography setup for less. Save up to 20% on cameras, lenses, and Apple gear with these verified Adorama promo codes and clearance deals.
-- [Staples Promo Codes 40% Off in December 2026](https://www.wired.com/story/staples-promo-codes/) — 06:00 UTC
-  Maximize your savings on office supplies, printing services, paper, and business cards with the latest Staples discount codes and promotions.
-- [Uber Eats Promo Codes: $15 Off│December 2026](https://www.wired.com/story/uber-eats-promo-code/) — 06:00 UTC
-  Hunger meets savings. Discover verified Uber Eats promo codes, new user offers, and Uber One discounts to slash your delivery fees and meal costs.
-- [We-Vibe Discount Codes and Deals: Up to 60% Off](https://www.wired.com/story/we-vibe-discount-code/) — 06:00 UTC
-  Save on We-Vibe, including app-controlled bestsellers and popular gift sets designed for couples, connection, and shared pleasure.
+- [Rocco Essential Fridge Review: Is the New Model Worth It?](https://www.wired.com/review/rocco-essential-fridge/) — 12:04 UTC
+  The brand’s new, less expensive beverage fridge looks great and improves on some basics. I just wish its smart tech could accurately keep track of my drinks.
+- [They Started a Threads Community for Black ‘Gilded Age’ Fans. They Want to Keep It That Way](https://www.wired.com/story/threads-community-da-gild-for-black-gilded-age-fans/) — 12:00 UTC
+  Da Gild is one of the most influential social media spaces for The Gilded Age commentary. It was started by Black users—but white people want in.
+- [I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here](https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/) — 11:30 UTC
+  Google’s latest image model lets you adjust lighting, separate layers, and edit text with surgical precision—making it easier than ever to pass off synthetic tweaks as the real thing.
+- [Dyson Gifting Sale (2026): Deals on Cordless Vacuums and Hair Tools](https://www.wired.com/story/dyson-holiday-sale-december-2026/) — 10:45 UTC
+  This holiday season, get a gift they will actually use (and love). Plus, get an extra 20 percent off for a limited time with this Dyson promo code.
+- [In the Hot Debate on the Origins of Life, Scientists May Have Been Asking the Wrong Question](https://www.wired.com/story/in-the-hot-debate-on-the-origins-of-life-scientists-may-have-been-asking-the-wrong-question/) — 10:00 UTC
+  “There’s nothing more exciting for a scientific field than a moment of crisis,” said one origins-of-life expert. “That’s when I think breakthroughs happen.”
 
 ## Engadget
 
+- [You can give your iPad an iPhone Duo-like experience with this update](https://www.engadget.com/2338766/give-ipad-an-iphone-duo-experience-with-ipados-27-2-update/) — 13:30 UTC
+  A small change in iPadOS 27.2 brings iPhone Duo-style multitasking to your iPad. Find out how it works and which iPad sizes get the most out of it.
+- [3 cool ways you can use Shortcuts for Apple CarPlay](https://www.engadget.com/2338765/cool-ways-use-carplay-shortcuts/) — 13:15 UTC
+  Setting a Shortcut that navigates to work every morning is the obvious one, but here are a couple more ways Apple's automations can streamline your drive.
+- [How the iPhone user experience has changed from 2007 to today](https://www.engadget.com/2337719/iphone-2007-vs-2026-user-experience-changes/) — 13:15 UTC
+  The iPhone changed phones in 2007, while the experience on today's models has evolved so much that it's barely recognizable next to the original.
+- [When is buying a smartwatch with a data plan worth the extra cost?](https://www.engadget.com/2335235/when-is-cellular-smartwatch-worth-it/) — 01:30 UTC
+  Before you add another monthly bill, see what a smartwatch can do on its own and which activities might make a data plan worth the extra money.
 - [The biggest issues with using OLED TVs as PC monitors](https://www.engadget.com/2338756/biggest-issues-using-oled-tvs-as-pc-monitors/) — 01:00 UTC
   An OLED TV is great for watching action movies and playing video games, but unless you want to ruin both it and your posture, it's not the best PC monitor.
 - [Which NVIDIA GPU is closest to the Xbox Series X? The answer isn't that simple](https://www.engadget.com/2338754/nvidia-gpu-closest-to-xbox-series-x/) — 00:45 UTC
@@ -137,28 +119,18 @@ Stories published between 2026-12-12 04:49 and 2026-12-13 04:49 UTC.
   Nothing put three drivers in each ear cup, while Apple pairs one driver with its H2 chip.
 - [How much does it cost to replace an out-of-warranty MacBook Pro battery?](https://www.engadget.com/2338469/how-much-replace-macbook-pro-battery-out-of-warranty/) — 22:00 UTC
   Is your MacBook Pro's battery draining faster than it used to? Find out what Apple charges for a replacement and how to slow future wear on your battery.
-- [Computers hit a speed wall in the '00s but the tech industry adapted – here's how](https://www.engadget.com/2338468/how-computers-keep-getting-faster/) — 21:45 UTC
-  In the early '00s, a looming engineering problem forced a major shift in computing, reshaping processor design and influencing the devices we use today.
-- [5 of the most useful One UI apps built into your Samsung Galaxy phone](https://www.engadget.com/2338466/most-useful-samsung-galaxy-one-ui-apps/) — 21:30 UTC
-  These apps come pre-loaded on many newer Samsung devices, and they often outperform alternatives from Google and Apple.
-- [The pros and cons of using DDR4 RAM over DDR5 for your next PC](https://www.engadget.com/2338426/using-ddr4-ram-over-ddr5-next-pc-pros-and-cons/) — 21:15 UTC
-  With the memory market continuing to price out users, some are considering going with older hardware like DDR4 RAM, but are the savings worth it?
-- [Are your smart home devices increasing your electric bill?](https://www.engadget.com/2338408/do-smart-home-devices-raise-electric-bill/) — 21:00 UTC
-  Smart home gadgets add convenience, but they may also add to your power bill. Find out why and what you can do to keep your energy costs in check.
 
 ## Substack
 
+- [🔮 Six futures for AI; the cost of computing in space; the VC handing out survival kits, safe Waymo & a new planet++](https://www.exponentialview.co/p/ev-614) — 08:30 UTC
+  Exponential View — Your Sunday briefing on AI and the exponential age
+- [Claude just found a way to make money](https://www.coworkoperator.com/p/claude-just-found-a-way-to-make-money) — 21:54 UTC
+  Claude Cowork — The overlooked opportunity behind Claude Duet and how to use Cowork to recover business from conversations you probably forgot existed.
 - [LIVE Tuesday: How to Build Your $1M AI Avatar Brand](https://www.sabrina.dev/p/live-tuesday-how-to-build-your-1m) — 18:31 UTC
-  Sabrina Ramonov — Step-by-step masterclass where I’ll show you how to build AI Avatars that you can actually make money with.
+  Sabrina Ramonov 🍄 — Step-by-step masterclass where I’ll show you how to build AI Avatars that you can actually make money with.
 - [GPT-6.3 Astra Can Work 24 Hours on One Task. Here Is the Playbook.](https://www.the-ai-corner.com/p/gpt-6-3-astra-playbook-persistent-mode-prompts-2026) — 18:09 UTC
   The AI Corner — 36 prompts, 6 Persistent mode recipes and a cost calculator for OpenAI's new flagship
 - [EP236: 9 Popular MCP Servers Every Engineer Should Know](https://blog.bytebytego.com/p/ep236-9-popular-mcp-servers-every) — 16:30 UTC
   ByteByteGo Newsletter — MCP gives your agent access to external tools. This is powerful because more tools often translate to more capability.
-- [The Ultimate Guide to Cutting Your AI Bill](https://www.news.aakashg.com/p/how-to-cut-your-ai-bill) — 09:14 UTC
-  Product Growth — I priced 30 days of my Claude Code use at $5,929 on a $200 plan. Here's how to baseline your AI bill and the six levers that cut it without losing quality.
-- [Is the US Running Out of People to Build Datacenters?](https://newsletter.semianalysis.com/p/is-the-us-running-out-of-people-to) — 08:22 UTC
-  SemiAnalysis — The Labor Is There, Can You Get It On Site? How Many Electricians Are Needed, Wage Premiums, The Million-Dollar Electrician, Labor and Capex/MW by State
-- [🔥 The bad news years of artificial intelligence](https://www.exponentialview.co/p/i-am-an-optimist-the-bad-news-comes) — 05:14 UTC
-  Exponential View — AI's harms move at machine speed, its gains at the pace of institutions. That makes for some turbulence.
 
-_70 stories from 7 of 7 feeds._
+_57 stories from 7 of 7 feeds._
