@@ -1,73 +1,69 @@
-# Tech News — 2026-12-13
+# Tech News — 2026-12-14
 
-Stories published between 2026-12-12 13:40 and 2026-12-13 13:40 UTC.
+Stories published between 2026-12-13 03:57 and 2026-12-14 03:57 UTC.
 
 ## Hacker News
 
-- [As medical bills crush Americans, healthcare CEOs take home $4.3B](https://arstechnica.com/health/2026/12/report-healthcare-ceos-made-17m-on-average-last-year-a-19-increase/) — 13:10 UTC
-  Stat reporters analyzed "actual realized gains" of more than 350 CEOs.
-- [Engineered fabric cools skin by up to 12°C in extreme heat](https://www.kaust.edu.sa/en/news/engineered-fabric-cools-skin-by-up-to-12-degrees-celsius-in-extreme-heat) — 11:30 UTC
-  Researchers at King Abdullah University of Science and Technology (KAUST) have developed a textile that keeps skin cooler than cotton in extreme heat while suppressing bacteria associated with sweat-s...
-- [Disappearing White Christmas](https://www.adriankrebs.ch/blog/white-christmas/) — 10:33 UTC
-  It’s this time of the year again when we hear this question a lot: “Will we have a white Christmas this year?” So I looked at the historical data :)
-- [Tracing PostgreSQL Production Builds with eBPF and Dwarf](https://jnidzwetzki.github.io/2026/12/12/tracing-postgresql-production-builds-ebpf-dwarf.html) — 08:54 UTC
-  Tracing PostgreSQL with eBPF is a powerful technique to understand the internals of the database. However, tracing production builds of PostgreSQL (i.e., the optimized and stripped binaries that distributions ship) can…
-- [Oxford Handbooks](https://global.oup.com/academic/content/series/o/oxford-handbooks-ohbk) — 06:54 UTC
-- [Memory safe C and C++, checked at compile time](https://safe-c-project.github.io/) — 05:21 UTC
-  A static analyzer built into Clang that checks C and C++ for memory safety at compile time.
-- [OriDomi – fold the DOM like paper](https://oridomi.dmotz.net/) — 05:05 UTC
-  OriDomi - origami for the web
-- [Inside Nokia's 60 KB General MIDI Soundbank](https://www.mattmontag.com/music/nokia-chippy-soundbank) — 04:45 UTC
-- [RScode: A VSCode Clone in Rust](https://github.com/rokartur/rscode) — 04:45 UTC
-  Visual Studio Code, rebuilt in Rust. Contribute to rokartur/rscode development by creating an account on GitHub.
-- [Extracting Smart Home Device Firmware with Electromagnetic Fault Injection](https://github.com/vegantransistor/BoschSmartHome/blob/main/P2/README.md) — 04:34 UTC
-  Bosch Smart Home Hacks. Contribute to vegantransistor/BoschSmartHome development by creating an account on GitHub.
-- [Ask HN: What are you optimistic about?](https://news.ycombinator.com/item?id=50872798) — 04:16 UTC
-- [SSH-only operating system for the Macintosh SE](https://tinkerdifferent.com/threads/i-wrote-an-ssh-only-operating-system-for-the-macintosh-se-no-mac-os-underneath.5766/) — 03:11 UTC
-  This is SSH OS, something I've been building for my SE FDHD (4 MB) with an internal BlueSCSI v2 and a Pico W. It isn't a Mac OS application. The SE boots it straight from the BlueSCSI, and the ROM is only used to read…
-- [S-Transistors Reports 99.86% Pilot-Line Wafer Yield for Graphene Transistors](https://quantumcomputingreport.com/s-transistors-reports-99-86-pilot-line-wafer-yield-for-graphene-based-superconducting-transistors/) — 01:03 UTC
-  S-Transistors achieved a 99.86% yield on a 150mm pilot-line wafer of graphene-based superconducting transistors, with 2,175 out of 2,178 devices passing verification. These JoFETs are designed for cryogenic quantum…
-- [Installing PWA just became way easier](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/) — 00:21 UTC
-  The web is a great platform for building, discovering, and using applications. That's why we've been working with the Chromium open-source community to make web app installation simpler and more flexible. We're excited…
-- [Why JRR Tolkien never goes out of date](https://economist.com/culture/2026/12/10/why-jrr-tolkien-never-goes-out-of-date) — 23:24 UTC
+- [Show HN: A robot that physically operate an iPhone](https://github.com/physiclaw/PhysiClaw) — 01:54 UTC
+  The AI agent that physically operates a phone the way you do. - physiclaw/PhysiClaw
+- [Young viewers are losing interest in AI-made content](https://kidscreen.com/2026/05/04/report-young-viewers-are-rapidly-losing-interest-in-ai-made-content/) — 01:37 UTC
+  A study finds Gen Alpha and Gen Z don’t want to see AI-generated film or TV, and it's only gotten more pronounced over the past year.
+- [At 17, Hannah Cairo Solved a Major Math Mystery (2025)](https://www.quantamagazine.org/at-17-hannah-cairo-solved-a-major-math-mystery-20250801/) — 01:18 UTC
+  After finding the homeschooling life confining, the teen petitioned her way into a graduate class at Berkeley, where she ended up disproving a 40-year-old conjecture.
+- [Photographic VR at 30 FPS on a 90 MHz Pentium in 1994](https://colo.to/vtv.html) — 00:45 UTC
+  A firsthand account of building VTV: spherical video and virtual-reality dewarping on a Pentium laptop in the 1990s.
+- [Blood: A memory-safe systems language](https://blood-lang.org/) — 00:34 UTC
+  Blood compiles to native code and WebAssembly without a garbage collector. It checks typed effects and refinement types and rechecks edits in milliseconds.
+- [Be sure to clean up your SPF records when moving hosts](https://darrelherbst.com/post/be-sure-to-clean-up-your-spf-records-when-moving-hosts/) — 00:33 UTC
+  Got an email today from a real organization, however the email wasn’t real. They had previously been on a hosting platform that also let them send email. Let’s say the platform was example.com. So they had added an SPF…
+- [CVE-2026-146431: Dropbear SSH Timing Leak Allows Extraction of Ecdsa Private Key](https://nvd.nist.gov/vuln/detail/cve-2026-146431) — 00:31 UTC
+- [MIT CADR Lisp Machine Emulator in the Browser](https://stass.github.io/webcadr/) — 00:25 UTC
+- [I’m leaving Canonical and planning to support open source software in Namibia](https://vurt.org/articles/leaving-canonical/) — 23:31 UTC
+- [Native macOS on OnePlus Pad 2 Pro](https://github.com/yzddmr6/onepluspad-2pro-macos/blob/main/README.en.md) — 21:00 UTC
+  在一加平板 2 Pro（骁龙 8 至尊版）上原生运行 macOS · Native macOS on the OnePlus Pad 2 Pro (Snapdragon 8 Elite) - yzddmr6/onepluspad-2pro-macos
+- [Bild AI (YC W25) Is a Founding Product Engineer](https://jobs.ashbyhq.com/bild-ai/f147abf8-7548-46e4-bf0f-5873fdf16036) — 21:00 UTC
+  Founding Product Engineer
+- [Ask HN: What are you working on? (December 2026)](https://news.ycombinator.com/item?id=50880426) — 19:58 UTC
+- [Linux for M4 Macs with Vulkan 1.4; M5 Launch Imminent; Gravity Linux Release](https://gravitylinux.org/blog/m4-release/) — 19:39 UTC
+  Gravity Linux is a Fedora remix bringing a fast, modern Linux desktop to Apple Silicon Macs.
+- [AI is writing the equivalent of the public internet every 15 days](https://www.sid.ai/research/llm-output-vs-human-text) — 19:06 UTC
+  We estimate that LLMs generated an indexed public web’s worth of output tokens every 15 days in 2026, and about 1.7x as many output tokens this year as humans have written across all digital sources. This paper explains…
+- [Google Fi adds Verizon as a second 5G network](https://blog.google/products-and-platforms/products/google-fi-wireless/super-network/) — 18:56 UTC
+  Google Fi Wireless is launching a new super network, combining two 5G networks with millions of Wi-Fi networks in one phone plan.
 
 ## TechCrunch
 
-- [Brooklyn’s Pioneer Works says it’s ‘deeply sorry’ for hosting Palantir party](https://techcrunch.com/2026/12/12/brooklyns-pioneer-works-says-its-deeply-sorry-for-hosting-palantir-party/) — 22:10 UTC
-  Pioneer Works continues to deal with the fallout from hosting a holiday party for Palantir.
-- [Google may have paused its work with data labeling startup Mercor](https://techcrunch.com/2026/12/12/google-may-have-paused-its-work-with-data-labeling-startup-mercor/) — 20:50 UTC
-  The news is ostensibly unrelated to accusations about Mercor's business in China.
-- [Done obsessing over Spotify Wrapped? Meet the copycats](https://techcrunch.com/2026/12/12/done-obsessing-over-spotify-wrapped-meet-the-copycats/) — 20:00 UTC
-  Once you're done obsessing over Spotify Wrapped 2026, and that mysterious audio twin of yours, here are other copycats to check out.
-- [Can Rivian’s adventurous spirit survive the robotaxi era?](https://techcrunch.com/2026/12/12/can-rivians-adventurous-spirit-survive-the-robotaxi-era/) — 18:06 UTC
-  Rivian's outdoorsy brand is the antithesis of it's new autonomous Uber, the D2. Here’s how it could evolve.
-- [Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers](https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/) — 18:00 UTC
-  Former OpenAI and Anthropic safety employees are pushing for legislation to slow frontier AI development, citing concerns that competitive pressures inside the labs have undermined efforts to ensure AI safety.
-- [OpenAI reportedly sees major revenue slowdown](https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/) — 17:27 UTC
-  OpenAI reportedly missed most of its revenue targets in November.
-- [The best apps for tracking your reading and discovering new books](https://techcrunch.com/2026/12/12/5-best-apps-track-reading-discover-new-books/) — 16:35 UTC
-  There are numerous apps on the market that promise to do just that, so we’ve compiled a list of some of the best ones to help you pick the right one for you.
-- [Skylight Buddy is a kid-friendly gadget that turns chores and routines into a game](https://techcrunch.com/2026/12/12/skylight-buddy-is-a-kid-friendly-gadget-that-turns-chores-and-routines-into-a-game/) — 16:12 UTC
-  Skylight Buddy is a new device that acts like a routine coach for kids, reminding them to brush their teeth and make the bed.
+- [In 2027, Apple could launch smart glasses and so many iPhones](https://techcrunch.com/2026/12/13/next-year-apple-could-launch-smart-glasses-and-so-many-iphones/) — 21:51 UTC
+  Apple will mark the 20-year anniversary of the iPhone with a barrage of new products.
+- [The best apps to make new friends right now](https://techcrunch.com/2026/12/13/as-people-look-for-ways-to-make-new-friends-here-are-the-apps-promising-to-help/) — 20:00 UTC
+  We've compiled a list of friendship apps, from friend discovery platforms like BFF to event-focused ones like Timeleft.
+- [Claude users’ biggest request is AI safety](https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/) — 19:33 UTC
+  Anthropic asked 490,074 Claude and Claude Code users about how AI has affected their lives and what they want from the company.
+- [The quiet DC outfit that helped crack open Megaspeed says it’s ‘just the tip of the iceberg’](https://techcrunch.com/2026/12/13/the-quiet-dc-outfit-that-helped-crack-open-megaspeed-says-its-just-the-tip-of-the-iceberg/) — 18:46 UTC
+  A 60-person DC group helped crack open Megaspeed, and its leader, who runs it like a startup, says the chip-smuggling problem is much bigger than people appreciate.
+- [TechCrunch Mobility: Rivian’s big autonomy bet is starting to pay off](https://techcrunch.com/2026/12/13/techcrunch-mobility-rivians-big-autonomy-bet-is-starting-to-pay-off/) — 17:05 UTC
+  Welcome back to TechCrunch Mobility, your hub for the future of transportation and, now more than ever, the role AI is playing in it.
+- [There’s more to the AI viking slop that’s circulating the internet](https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/) — 16:00 UTC
+  These videos echo Viking-inspired imagery that lingers around far-right political movements.
+- [Researchers found that video games like Tetris can hinder AI cyberattacks](https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/) — 15:00 UTC
+  Researchers identified an unusual tool that could help combat the growing threat of AI-powered cyberattacks.
 
 ## The Verge
 
+- [Justice made more music for GTA VI than the rest of their albums combined](https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview) — 19:43 UTC
+  Justice have already had a storied career, but now the French electronic duo can add scoring the biggest video game ever to their resume. Xavier de Rosnay and Gaspard Augé created the score for Grand Theft Auto VI…
+- [Nintendo’s Switch 2 Sports Resort bundle is $30 off for the holidays](https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026) — 15:34 UTC
+  If you’re looking for last-minute deals on Nintendo games and consoles ahead of the holidays, you’re in luck. Now through December 19th, the Nintendo Switch 2 and Switch Sports Resort Bundle, which includes a…
+- [My favorite albums of 2026](https://www.theverge.com/entertainment/1055235/best-albums-of-2026) — 15:30 UTC
+  Every year I sit down and put together a list of my personal favorite albums. It's a thing I've done pretty regularly since high school (I can't help that I love a list). So, please indulge me for my final weekend media…
+- [Sega wants players to vote on what franchise to bring back in 2027](https://www.theverge.com/games/1055481/sega-wants-players-to-vote-on-what-franchise-to-bring-back-in-2027) — 15:28 UTC
+  Alex Kidd? Space Harrier? D? Ecco? Sega is asking the public which classic franchise it should bring back. The company is running a poll on the Sega Universe site giving people the opportunity to vote on their…
+- [Boox’s Picco takes the tiny e-reader crown](https://www.theverge.com/tech/1051683/boox-picco-e-ink-reader-crosspoint-reader-epub-ebook-hands-on) — 15:00 UTC
+  Boox’s phone-sized Palma was one of the first pocketable e-readers, and Xteink’s devices quickly became a popular alternative over the past year for being smaller and cheaper. The Picco is Boox’s attempt to compete with…
+- [Why I’m returning the hottest cameras of the year](https://www.theverge.com/tech/1055366/dji-osmo-pocket-4p-vs-insta360-luna-ultra-neither-wins) — 14:00 UTC
+  Last weekend, I put 2026's hottest new cameras to the ultimate test - a kids' ballet recital. Can you really call yourself a techy parent until you've fought for grainy footage of tutu-wearing 6-year-olds in a poorly…
 - [Dune vs. Avengers is a fight for the soul of blockbuster movies](https://www.theverge.com/column/1054706/dune-iii-avengers-doomsday-blockbuster-opening-weekend) — 13:00 UTC
   This is The Stepback, a weekly newsletter breaking down one essential story from the tech world. For more on the constantly changing world of entertainment, follow Andrew Webster. The Stepback arrives in our…
-- [Researchers derailed AI cyberattacks with video games](https://www.theverge.com/ai-artificial-intelligence/1055420/researchers-derailed-ai-cyberattacks-with-video-games) — 19:13 UTC
-  Security firm Tracebit demonstrated that, in some cases, video games could distract AI agents tasked with executing cyberattacks. In an experimental setting, researchers asked several agents to perform a security…
-- [I tested a bunch of Switch 2 screen protectors, and these are the best](https://www.theverge.com/reviews/694948/best-switch-2-glass-screen-protector-glossy-matte) — 18:00 UTC
-  A glass screen protector is one of the few essentials that I strongly recommend to every Nintendo Switch 2 owner. In fact, it should be a priority to stick one onto the console’s screen as soon as possible to avoid…
-- [OpenAI’s new water and power numbers are missing the big picture](https://www.theverge.com/report/1055225/openai-chatgpt-water-electricity-disclosures) — 17:24 UTC
-  OpenAI is measuring its environmental impact in sesame seeds and seconds of TV watched, not the toll data centers actually take in communities. In a new technical report and blog post published this week, OpenAI…
-- [Ledger tells Taproot users to move funds](https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds) — 17:20 UTC
-  Crypto wallet maker Ledger has confirmed a flaw in older versions of its Bitcoin app that left users with Taproot addresses vulnerable. In a post on X, the company said: If you use Bitcoin Taproot (bc1p) and have sent…
-- [Boys Noize on his tech obsessions and investing in yourself](https://www.theverge.com/entertainment/1053338/alex-ridha-boys-noize-interview-questionnaire) — 16:00 UTC
-  Alex Ridha, better known as Boys Noize, has had a busy year, touring with Nine Inch Nails, releasing a collaborative album with the band called Nine Inch Noize, and dropping his sixth solo studio record, 7llvsion. Now…
-- [Why the SpaceX-Tesla merger fell apart](https://www.theverge.com/podcast/1049445/why-the-spacex-tesla-merger-fell-apart) — 15:00 UTC
-  Today, I’m talking with former superstar Verge reporter Sean O’Kane, who just joined The Wall Street Journal to cover Tesla. He’s here to talk about one of the biggest surprises in Elon Musk’s world in a while: the…
-- [Teenage Engineering’s KO-Amp is almost a knockout](https://www.theverge.com/tech/1054701/teenage-engineering-ko-amp-35-review) — 14:00 UTC
-  The KO-Amp 35 is your typical Teenage Engineering product. In some ways it's much better than it has any right to be. And in others, it's a head-scratcher the way only a Teenage Engineering product can be. And, of…
 
 ## Ars Technica
 
@@ -89,48 +85,46 @@ Stories published between 2026-12-12 13:40 and 2026-12-13 13:40 UTC.
 
 ## Engadget
 
-- [You can give your iPad an iPhone Duo-like experience with this update](https://www.engadget.com/2338766/give-ipad-an-iphone-duo-experience-with-ipados-27-2-update/) — 13:30 UTC
-  A small change in iPadOS 27.2 brings iPhone Duo-style multitasking to your iPad. Find out how it works and which iPad sizes get the most out of it.
-- [3 cool ways you can use Shortcuts for Apple CarPlay](https://www.engadget.com/2338765/cool-ways-use-carplay-shortcuts/) — 13:15 UTC
-  Setting a Shortcut that navigates to work every morning is the obvious one, but here are a couple more ways Apple's automations can streamline your drive.
-- [How the iPhone user experience has changed from 2007 to today](https://www.engadget.com/2337719/iphone-2007-vs-2026-user-experience-changes/) — 13:15 UTC
-  The iPhone changed phones in 2007, while the experience on today's models has evolved so much that it's barely recognizable next to the original.
-- [When is buying a smartwatch with a data plan worth the extra cost?](https://www.engadget.com/2335235/when-is-cellular-smartwatch-worth-it/) — 01:30 UTC
-  Before you add another monthly bill, see what a smartwatch can do on its own and which activities might make a data plan worth the extra money.
-- [The biggest issues with using OLED TVs as PC monitors](https://www.engadget.com/2338756/biggest-issues-using-oled-tvs-as-pc-monitors/) — 01:00 UTC
-  An OLED TV is great for watching action movies and playing video games, but unless you want to ruin both it and your posture, it's not the best PC monitor.
-- [Which NVIDIA GPU is closest to the Xbox Series X? The answer isn't that simple](https://www.engadget.com/2338754/nvidia-gpu-closest-to-xbox-series-x/) — 00:45 UTC
-  The Series X has matched an RTX 2080 in one game and lost to an RTX 2060 Super in another.
-- [How cold is too cold for lithium-ion batteries?](https://www.engadget.com/2338753/what-temperature-is-too-cold-for-lithium-ion-batteries/) — 00:30 UTC
-  Lithium-ion batteries degrade over time anyway, but repeated cold exposure only accelerates that wear. Charging when it's too cold could even be dangerous.
-- [8 iconic '90s and '00s phones every millennial remembers](https://www.engadget.com/2337718/iconic-phones-every-millennial-remembers/) — 00:15 UTC
-  Before today's standardized smartphone world, cell phones had tons of cool and varied designs.
-- [4 things you need to know before buying a drone](https://www.engadget.com/2338746/things-to-know-before-buying-drone/) — 00:00 UTC
-  Shopping for a drone? See how the 250-gram registration rule, Remote ID, Part 107 and FCC restrictions affect what you can buy and fly.
-- [Ways to make your PlayStation 5 run faster](https://www.engadget.com/2331625/how-to-make-playstation-5-run-faster/) — 23:45 UTC
-  Your PlayStation 5 isn't broken. It just needs a few tweaks in the settings to run faster.
-- [Change these accessibility settings on your MacBook for better pointer control](https://www.engadget.com/2338628/change-these-macbook-accessibility-settings-better-pointer-control/) — 23:30 UTC
-  Your MacBook's Accessibility settings hide pointer tools that make your trackpad and mouse easier to see and control. Here's where to find them.
-- [What 'Ti' means on an NVIDIA graphics card](https://www.engadget.com/2338739/nvidia-graphics-card-ti-meaning/) — 23:00 UTC
-  That small label on NVIDIA's graphics cards says more than you might think. Here's how to read it so you can pick the right GPU for your budget.
-- [How to recognize and stop spam Calendar invites on your Apple devices](https://www.engadget.com/2338551/how-recognize-stop-spam-calendar-invites-apple-devices/) — 22:30 UTC
-  Spam Calendar invites are on the rise, and they can put your accounts at risk. Learn how to spot the scams and keep your iPhone and Mac protected.
-- [Nothing Headphone 1 Pro vs. Apple AirPods Max 2: How do they compare?](https://www.engadget.com/2338692/nothing-headphone-1-pro-vs-apple-airpods-max-comparison/) — 22:15 UTC
-  Nothing put three drivers in each ear cup, while Apple pairs one driver with its H2 chip.
-- [How much does it cost to replace an out-of-warranty MacBook Pro battery?](https://www.engadget.com/2338469/how-much-replace-macbook-pro-battery-out-of-warranty/) — 22:00 UTC
-  Is your MacBook Pro's battery draining faster than it used to? Find out what Apple charges for a replacement and how to slow future wear on your battery.
+- [How to find Wi-Fi dead zones in your home using a Samsung Galaxy phone](https://www.engadget.com/2338832/how-to-find-wi-fi-dead-zones-in-your-home-using-a-samsung-galaxy-phone/) — 01:30 UTC
+  A hidden tool can help you locate spots your network doesn't reach.
+- [What personal computers looked like in the '80s vs. today](https://www.engadget.com/2338830/what-computers-looked-like-1980s-vs-today/) — 01:00 UTC
+  PC pricing, power and aesthetics have changed drastically since the 1980s.
+- [One leftover folder could be hogging gigabytes after a Windows 11 update](https://www.engadget.com/2339178/one-leftover-folder-hogging-gigabytes-windows-11-update/) — 00:45 UTC
+  Windows.old is likely the culprit.
+- [The clever way you can turn any smartphone into a pocket-sized thermal camera](https://www.engadget.com/2339400/how-to-turn-smartphone-into-thermal-camera/) — 00:30 UTC
+  Apps can't actually see heat, but a plug-in infrared sensor can. See what smartphone thermal cameras do well, what they cost and where they fall short.
+- [Never do these 10 things while on public Wi-Fi](https://www.engadget.com/2337722/never-do-these-things-on-public-wifi/) — 00:15 UTC
+  Before using public Wi-Fi, you should know how to check for basic signs of security and configure your devices for safety.
+- [What happens when you plug too many things into your USB ports](https://www.engadget.com/2339216/usb-ports-what-happens-when-you-plug-too-many-things/) — 00:00 UTC
+  You'll want to use powered USB hubs if you have a lot of devices to connect.
+- [Why you need to stop blindly scanning public QR codes (and what to check first)](https://www.engadget.com/2339150/stop-blindly-scanning-qr-codes/) — 23:45 UTC
+  Tempted to scan a mystery QR code you spot in the wild? Maybe don't.
+- [5 downsides of switching from Google to Microsoft](https://www.engadget.com/2339152/downsides-switching-from-google-to-microsoft/) — 23:30 UTC
+  Moving from Google's platform to Microsoft's isn't as simple as you'd hope. Here are some common hang-ups to consider.
+- [The useful food apps you probably never knew were available on Apple CarPlay](https://www.engadget.com/2338829/useful-food-apps-never-knew-apple-carplay/) — 23:00 UTC
+  If you absolutely need to order lunch without taking your eyes off the road, a handful of chains have apps that can be used right in your car's touchscreen.
+- [What to consider when using a portable projector in your home theater](https://www.engadget.com/2338827/portable-projector-home-theater-considerations/) — 22:30 UTC
+  There's more to setting up a portable home theater than finding a blank wall and pressing play.
+- [How to get better results from Claude](https://www.engadget.com/2338825/how-get-better-results-claude/) — 22:15 UTC
+  With these tips, you'll be a Claude pro before long.
+- [5 Android phones with more RAM than the Samsung Galaxy S26](https://www.engadget.com/2337903/android-phones-more-ram-than-samsung-galaxy-s26/) — 22:00 UTC
+  The Samsung Galaxy S26's 12GB of RAM is adequate for most, but there are plenty of good reasons to need more. If so, these are some phones to consider.
+- [Is Amazon down or is it just your network? Here's how to check](https://www.engadget.com/2339168/check-if-amazon-is-experiencing-issues/) — 21:45 UTC
+  Find out if an Amazon outage is behind your loading errors by checking user reports and official status pages, then work through simple fixes for your setup.
+- [What to do if your Samsung Weather app is showing the wrong location](https://www.engadget.com/2339132/samsung-weather-app-wrong-location-what-to-do/) — 21:30 UTC
+  Stuck with the wrong forecast on your Galaxy phone? Here's how to fix Samsung Weather's location by adjusting permissions, GPS, battery and widgets.
+- [Don't overspend on an expensive PC case when a cheaper one works just as well](https://www.engadget.com/2339062/dont-overspend-on-expensive-pc-case-cheaper-works-just-as-well/) — 21:15 UTC
+  Don't let a flashy chassis eat your PC build budget. Learn how to pick an affordable case with strong airflow, modern I/O and plenty of hardware clearance.
 
 ## Substack
 
+- [Elon Musk's AI Lab Just Opened a Free University. Here Are All 22 Courses (With Links)](https://www.the-ai-corner.com/p/grok-university-free-ai-courses-links-2026) — 18:46 UTC
+  The AI Corner — 22 free courses on AI agents, 4 badges for your LinkedIn and where to start for your job
+- [Free workshop: How to Evaluate an AI Agent (Muse)](https://blog.bytebytego.com/p/free-workshop-how-to-evaluate-an) — 17:11 UTC
+  ByteByteGo Newsletter — “If there is one thing we can teach people, it’s that writing evals is probably the most important thing.” — Mike Krieger (Anthropic CPO)
+- [This AI Monk Made $213K in 90 Days. Here’s How I Built My Own in 5 Steps](https://www.sabrina.dev/p/this-ai-monk-made-213k-in-90-days) — 17:04 UTC
+  Sabrina Ramonov — The MONKS method: build an AI avatar brand with HeyGen, ChatGPT and Blotato. No camera, no studio, no tech skills.
 - [🔮 Six futures for AI; the cost of computing in space; the VC handing out survival kits, safe Waymo & a new planet++](https://www.exponentialview.co/p/ev-614) — 08:30 UTC
   Exponential View — Your Sunday briefing on AI and the exponential age
-- [Claude just found a way to make money](https://www.coworkoperator.com/p/claude-just-found-a-way-to-make-money) — 21:54 UTC
-  Claude Cowork — The overlooked opportunity behind Claude Duet and how to use Cowork to recover business from conversations you probably forgot existed.
-- [LIVE Tuesday: How to Build Your $1M AI Avatar Brand](https://www.sabrina.dev/p/live-tuesday-how-to-build-your-1m) — 18:31 UTC
-  Sabrina Ramonov 🍄 — Step-by-step masterclass where I’ll show you how to build AI Avatars that you can actually make money with.
-- [GPT-6.3 Astra Can Work 24 Hours on One Task. Here Is the Playbook.](https://www.the-ai-corner.com/p/gpt-6-3-astra-playbook-persistent-mode-prompts-2026) — 18:09 UTC
-  The AI Corner — 36 prompts, 6 Persistent mode recipes and a cost calculator for OpenAI's new flagship
-- [EP236: 9 Popular MCP Servers Every Engineer Should Know](https://blog.bytebytego.com/p/ep236-9-popular-mcp-servers-every) — 16:30 UTC
-  ByteByteGo Newsletter — MCP gives your agent access to external tools. This is powerful because more tools often translate to more capability.
 
-_57 stories from 7 of 7 feeds._
+_54 stories from 7 of 7 feeds._
