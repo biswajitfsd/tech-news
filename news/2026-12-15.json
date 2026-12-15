@@ -1,0 +1,771 @@
+{
+ "date": "2026-12-15",
+ "generated": "2026-12-15T10:16:30Z",
+ "window_start": "2026-12-14T10:16:30Z",
+ "sections": [
+  {
+   "source": "Hacker News",
+   "stories": [
+    {
+     "title": "Beal's Conjecture Solved [pdf]",
+     "link": "https://github.com/openai/math/blob/main/preprints/Beals-conjecture-and-primes-of-order-three-December-14-2026/paper.pdf",
+     "comments": "https://news.ycombinator.com/item?id=50902382",
+     "date": "2026-12-15T08:37:12Z",
+     "description": "Contribute to openai/math development by creating an account on GitHub.",
+     "image": "https://opengraph.githubassets.com/d4c76f407899151941a10af0d07c211619f705d88c71151bdbc6bbc1455dc25f/openai/math"
+    },
+    {
+     "title": "Why Scientists Can't Recreate the Sound of Stradivarius Violins",
+     "link": "https://www.openculture.com/2026/12/why-scientists-cant-recreate-the-sound-of-stradivarius-violins-the-mystery-of-their-inimitable-sound.html",
+     "comments": "https://news.ycombinator.com/item?id=50901760",
+     "date": "2026-12-15T06:54:54Z",
+     "description": "Age of Mechanical Reproduction,” critic Walter Benjamin used the word “aura” to describe an artwork’s “presence in time and space” — an explanation of the thrill, or chill, we get from standing before a Jackson Pollock…",
+     "image": "https://cdn8.openculture.com/2026/12/13194425/stradivarius-1-1024x576.jpg"
+    },
+    {
+     "title": "Kill Your Darlings: Your Network Edge Needs to Go",
+     "link": "https://taggart-tech.com/edge/",
+     "comments": "https://news.ycombinator.com/item?id=50899866",
+     "date": "2026-12-15T01:44:10Z",
+     "description": "Shows up in preview card",
+     "image": "https://taggart-tech.com/bad-cables.webp"
+    },
+    {
+     "title": "Haiku Activity and Contract Report, November 2026",
+     "link": "https://www.haiku-os.org/blog/waddlesplash/2026-12-14-haiku_activity_contract_report_november_2026",
+     "comments": "https://news.ycombinator.com/item?id=50899849",
+     "date": "2026-12-15T01:41:33Z",
+     "description": "This report covers hrev60317 through hrev60523. There was a Haiku coding sprint in Poland the first week of November; you can read all about it in PulkoMandy’s report. Since there’s no need to be redundant, this report…",
+     "image": ""
+    },
+    {
+     "title": "Brazil's Nubank will provide an MCP server for AI agents",
+     "link": "https://nu-mcp.nubank.com.br/?lang=en",
+     "comments": "https://news.ycombinator.com/item?id=50899739",
+     "date": "2026-12-15T01:24:02Z",
+     "description": "Conecte sua IA ao Nubank para pagar e organizar suas finanças, com a segurança e autonomia de sempre.",
+     "image": "https://nu-mcp.nubank.com.br/assets/social/nubank-para-ias.png"
+    },
+    {
+     "title": "GPT-6.3 Astra is a beast at video creation and 3D modeling",
+     "link": "https://simonwillison.net/2026/Dec/13/astra-is-a-beast/",
+     "comments": "https://news.ycombinator.com/item?id=50899404",
+     "date": "2026-12-15T00:41:50Z",
+     "description": "It’s only been generally available for about 48 hours, but it’s quickly becoming apparent that one of the most impressive capabilities of OpenAI’s new GPT-6.3 Astra is its talent for …",
+     "image": "https://static.simonwillison.net/static/2026/triptych.jpg"
+    },
+    {
+     "title": "Verification of the Alpöge–Anonymous–Claude Lean Proofs",
+     "link": "https://math.mit.edu/~drew/alpoge-anon-claude/index.html",
+     "comments": "https://news.ycombinator.com/item?id=50899093",
+     "date": "2026-12-15T00:05:28Z",
+     "description": "",
+     "image": ""
+    },
+    {
+     "title": "Unauthorized access to the information system of France's Ministry of Finance",
+     "link": "https://presse.economie.gouv.fr/acces-illegitime-au-systeme-dinformation-de-la-direction-generale-du-tresor/",
+     "comments": "https://news.ycombinator.com/item?id=50897197",
+     "date": "2026-12-14T21:12:33Z",
+     "description": "COMMUNIQUÉ DE PRESSE Paris, le 11 décembre 2026 N°1323 Accès illégitime au système d’informationde la direction générale du Trésor Le système informatique de la direction générale du Trésor fait actuellement face à une…",
+     "image": "https://economie-gouv.epresspack.me/storage/clients/125/min-mefsien_1797035766.jpg"
+    },
+    {
+     "title": "MacBooks can feel what you type: read keystrokes from the built-in motion sensor",
+     "link": "https://github.com/ds-kimi/keytremor",
+     "comments": "https://news.ycombinator.com/item?id=50896804",
+     "date": "2026-12-14T20:43:21Z",
+     "description": "Your MacBook can feel what you type: reads keystrokes from the built-in motion sensor (accelerometer + gyroscope). A browser game, the full evaluation, and defenses. - ds-kimi/keytremor",
+     "image": "https://opengraph.githubassets.com/d0975d8304a4bc76821d2bcdbfe644f60e3c428ae72c18987aacd5c07edfeecc/ds-kimi/keytremor"
+    },
+    {
+     "title": "Technical Review at Oxide",
+     "link": "https://rfd.shared.oxide.computer/rfd/0801",
+     "comments": "https://news.ycombinator.com/item?id=50895419",
+     "date": "2026-12-14T19:25:33Z",
+     "description": "",
+     "image": ""
+    },
+    {
+     "title": "I got hacked and now treat local security with more care",
+     "link": "https://mrlokans.work/posts/towards-a-more-secure-local-environment/",
+     "comments": "https://news.ycombinator.com/item?id=50895210",
+     "date": "2026-12-14T19:14:50Z",
+     "description": "My OpenAI key was stolen from the local machine and I had to harden my local environment.",
+     "image": "https://mrlokans.work/og/towards-a-more-secure-local-environment.png"
+    },
+    {
+     "title": "Skydive",
+     "link": "https://openai.com/index/meet-skydive/",
+     "comments": "https://news.ycombinator.com/item?id=50895017",
+     "date": "2026-12-14T19:02:44Z",
+     "description": "Skydive lets ChatGPT see and operate your Mac in real time. Give it typed or voice instructions and guide it while it works.",
+     "image": "https://images.ctfassets.net/kftzwdyauwt9/6y5aYY5EyCijGgcWMLBTyH/741474c664d176a852c575a1244b08ef/meet-skydive-open-graph.png?w=1600&h=900&fit=fill"
+    },
+    {
+     "title": "Simulating iOS and Android",
+     "link": "https://peachsim.com/why",
+     "comments": "https://news.ycombinator.com/item?id=50894740",
+     "date": "2026-12-14T18:45:56Z",
+     "description": "Peach is a clean-room iOS and Android simulator that runs on WebAssembly and WebGPU. An overview of where Peach stands today, how we built it, and the challenges along the way.",
+     "image": "https://peachsim.com/og-peach.png"
+    },
+    {
+     "title": "Permission received from Arm to keep running this site",
+     "link": "https://arm.jonpalmisc.com/?date=20261214",
+     "comments": "https://news.ycombinator.com/item?id=50894458",
+     "date": "2026-12-14T18:28:49Z",
+     "description": "This site is a community resource providing documentation for the the Armv8-A and Armv9-A architectures.",
+     "image": ""
+    },
+    {
+     "title": "Wait till AI turns its attention to papers in the humanities and social sciences",
+     "link": "https://twitter.com/paulg/status/2132515722815316160",
+     "comments": "https://news.ycombinator.com/item?id=50894420",
+     "date": "2026-12-14T18:25:33Z",
+     "description": "Uncovering bogus science papers is just the beginning. Wait till AI turns its attention to papers in the humanities and social sciences. The only thing that has protected them so far is that no one reads them. That is…",
+     "image": "https://pbs.twimg.com/profile_images/1824002576/pg-railsconf_400x400.jpg"
+    }
+   ]
+  },
+  {
+   "source": "TechCrunch",
+   "stories": [
+    {
+     "title": "Oracle said it immediately sold Microsoft’s abandoned GPUs",
+     "link": "https://techcrunch.com/2026/12/14/oracle-said-it-immediately-sold-microsofts-abandoned-gpus/",
+     "comments": "",
+     "date": "2026-12-15T01:06:42Z",
+     "description": "Oracle confirmed on Monday that Microsoft wound down a large contract to use Oracle's cloud. But the database giant says it had the last, profitable laugh.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/04/dollar-signs-data-center.png?w=1024"
+    },
+    {
+     "title": "Oracle thumbs its nose at AI bears, says it’s ‘fully funded’ through 2030 for its AI build-out",
+     "link": "https://techcrunch.com/2026/12/14/oracle-thumbs-its-nose-at-ai-bears-says-its-fully-funded-through-2030-for-its-ai-build-out/",
+     "comments": "",
+     "date": "2026-12-15T00:46:47Z",
+     "description": "Still, Oracle's remaining performance obligations illustrate the gap between capital expenditures and revenue.",
+     "image": "https://techcrunch.com/wp-content/uploads/2025/09/GettyImages-2234339951.jpg?resize=1200,800"
+    },
+    {
+     "title": "Kodiak AI makes the leap to commercial driverless trucking on public highways",
+     "link": "https://techcrunch.com/2026/12/14/kodiak-ai-makes-the-leap-to-commercial-driverless-trucking-on-public-highways/",
+     "comments": "",
+     "date": "2026-12-14T23:13:28Z",
+     "description": "A driverless big rig is carrying goods daily for Ikea on a stretch of highway in Texas without a human safety operator behind the wheel.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Kodiak_Driverless_3_1.jpg?resize=1200,675"
+    },
+    {
+     "title": "Perplexity raises at $35B valuation with participation from Nvidia",
+     "link": "https://techcrunch.com/2026/12/14/perplexity-raises-at-35-billion-valuation-with-participation-from-nvidia/",
+     "comments": "",
+     "date": "2026-12-14T20:41:52Z",
+     "description": "Perplexity's pivot to enterprise AI is working.",
+     "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2181313521.jpg?w=1024"
+    },
+    {
+     "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+     "link": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+     "comments": "",
+     "date": "2026-12-14T19:38:11Z",
+     "description": "Skydive allows you to control your computer by speaking to OpenAI's models directly.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Hero-Video-Thumnail-e1797274362137.png?w=1024"
+    },
+    {
+     "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+     "link": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+     "comments": "",
+     "date": "2026-12-14T19:32:28Z",
+     "description": "Apple says it’s continuing to refine its Audio Intelligence features while rolling out new Siri AI tools across its apps and devices.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Apple-Siri-AI-hero_big.jpg.large_2x.jpg?resize=1200,800"
+    },
+    {
+     "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+     "link": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+     "comments": "",
+     "date": "2026-12-14T19:20:57Z",
+     "description": "With this latest raise, ClickHouse, a database-for-agents startup, has seen its valuation leap from $15 billion to $25 billion in about a year.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/05/Screenshot-2026-05-27-at-5.53.09-AM.png?resize=1200,788"
+    },
+    {
+     "title": "Antares Nuclear has raised $935M in less than 5 months as AI power demand continues to rise",
+     "link": "https://techcrunch.com/2026/12/14/antares-nuclear-has-raised-935m-in-less-than-5-months-as-ai-power-demand-continues-to-rise/",
+     "comments": "",
+     "date": "2026-12-14T19:13:47Z",
+     "description": "Fission startup Antares Nuclear just announced a $465 million Series D, fueling its plans to build small modular reactors for the U.S. military.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/07/Antares_Factory-Floor_1.jpg?resize=1200,502"
+    },
+    {
+     "title": "Disney+ will soon include TikTok videos from fans and creators",
+     "link": "https://techcrunch.com/2026/12/14/disney-will-soon-include-tiktok-videos-from-fans-and-creators/",
+     "comments": "",
+     "date": "2026-12-14T18:17:53Z",
+     "description": "The partnership kicks off with fan videos about \"Avengers: Doomsday.\" Select creators will also be invited to Disney’s Creator Ambassador Program.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/TikTok-on-Disney-Header.png?resize=1200,675"
+    },
+    {
+     "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+     "link": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+     "comments": "",
+     "date": "2026-12-14T17:49:03Z",
+     "description": "Microsoft says most reports are coming from Europe as it works to restore access to Teams, SharePoint, OneDrive, and other services.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/11/ms-outage-hero-2304360163.jpg?resize=1200,894"
+    },
+    {
+     "title": "Kara raises $8.2M to cool AI chips with lab-grown diamonds",
+     "link": "https://techcrunch.com/2026/12/14/kara-raises-8-2m-to-cool-ai-chips-with-lab-grown-diamonds/",
+     "comments": "",
+     "date": "2026-12-14T17:00:00Z",
+     "description": "Cooling AI chips has become one of the industry’s most stubborn and expensive bottlenecks.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/IMG_0810.jpeg?resize=1200,450"
+    },
+    {
+     "title": "Google’s new Gemini agent takes on Muse and Instinct",
+     "link": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+     "comments": "",
+     "date": "2026-12-14T17:00:00Z",
+     "description": "Google is making the new Gemini agent available to users in the U.S., Canada, Australia, and South Korea.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-14-at-6.47.59-PM.jpg?resize=1200,672"
+    },
+    {
+     "title": "Vay is bringing its remotely driven cars to robotaxi country",
+     "link": "https://techcrunch.com/2026/12/14/vay-is-bringing-its-remotely-driven-cars-to-robotaxi-country/",
+     "comments": "",
+     "date": "2026-12-14T16:42:43Z",
+     "description": "The startup is expanding its driverless car-sharing business beyond Las Vegas to Austin.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Vay-x-Austin_1.jpg?resize=1200,800"
+    },
+    {
+     "title": "A fresh wave of AI-led hacks hit dozens of US government websites",
+     "link": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+     "comments": "",
+     "date": "2026-12-14T16:38:52Z",
+     "description": "A newly discovered security flaw in Microsoft-made web servers allows hackers to break into vulnerable government domains and websites with ease. Researchers say there are hundreds of exposed systems.",
+     "image": "https://techcrunch.com/wp-content/uploads/2023/01/artemis-i-sls-launch.jpg?resize=1200,711"
+    },
+    {
+     "title": "This iPhone app re-creates the iPod — and turns the Duo into an iTunes library",
+     "link": "https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/",
+     "comments": "",
+     "date": "2026-12-14T16:21:38Z",
+     "description": "PodTunes re-creates four iPod designs on the iPhone and uses the Duo’s foldable screen to turn its music library into a desktop-style interface.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/PodTunes-Years-Four-Pods-3840x2160-1.png?resize=1200,675"
+    }
+   ]
+  },
+  {
+   "source": "The Verge",
+   "stories": [
+    {
+     "title": "State AGs sue to block federal rule governing sports betting on prediction markets",
+     "link": "https://www.theverge.com/policy/1056094/states-sue-cftc-block-federal-rule",
+     "comments": "",
+     "date": "2026-12-14T23:29:12Z",
+     "description": "A group of 24 state attorneys general is suing to block a federal rule that would allow prediction markets, like Kalshi and Polymarket, to offer sports gambling, as reported earlier by Reuters. In a lawsuit filed on…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA_D.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "Kodiak launches daily driverless freight runs in Texas",
+     "link": "https://www.theverge.com/transportation/1055949/kodiak-ai-driverless-trucks-ikea-freight-texas",
+     "comments": "",
+     "date": "2026-12-14T22:00:00Z",
+     "description": "Kodiak AI has officially pulled the human safety driver out of its long-haul semitrucks on public highways, launching daily driverless freight operations for Ikea between Dallas and Houston. The inaugural run took place…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Kodiak_Driverless_5_1.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "The EPA is about to pull the plug on 30 years of environmental records",
+     "link": "https://www.theverge.com/policy/1055987/epa-archive-deadline-protest-letters",
+     "comments": "",
+     "date": "2026-12-14T20:48:44Z",
+     "description": "The Environmental Protection Agency (EPA) is preparing to shutter its searchable web archive on December 31st - jeopardizing tens of thousands of historical records, according to researchers and public health advocates…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STK438_CLIMATE_CHANGE_C.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "One label is about to change how you shop online",
+     "link": "https://www.theverge.com/policy/1055178/fcc-id-required-online-marketplaces-amazon-ebay-aliexpress-temu-etsy-tiktok",
+     "comments": "",
+     "date": "2026-12-14T19:41:50Z",
+     "description": "People know that online marketplaces sell gadgets they probably shouldn't. Banned, hackable, misleading, unsafe, and copyright-infringing items keep popping up like sore thumbs, despite laws that should rein them in…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2261813920.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+     "comments": "",
+     "date": "2026-12-14T19:00:00Z",
+     "description": "OpenAI is rolling out a big upgrade to ChatGPT's macOS desktop app, saying it can now control your computer to get things done \"in a fraction of the time it would take a human.\" It's calling the speedier interface…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "Apple’s iOS 27.3 update expands Siri AI",
+     "link": "https://www.theverge.com/tech/1055610/apple-ios-27-3-update-availability",
+     "comments": "",
+     "date": "2026-12-14T18:32:19Z",
+     "description": "Apple has just released iOS 27.3, introducing expanded capabilities for Siri AI alongside additional updates to the Safari, Health, and Apple TV apps on iPhones. It's another big software update since Apple launched its…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "The sweat-resistant Beats 360 headphones are back to their best price",
+     "link": "https://www.theverge.com/gadgets/1055700/beats-360-apple-watch-se-amazon-deal-sale",
+     "comments": "",
+     "date": "2026-12-14T18:17:55Z",
+     "description": "If you’re looking to get a head start on your fitness resolutions but prefer working out with over-ear headphones instead of earbuds, the Beats 360 have returned to their all-time low of $249 ($101 off) at Amazon, Best…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Beats360deals.png?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "Apple is delaying Siri Recap and Live Rewind",
+     "link": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+     "comments": "",
+     "date": "2026-12-14T18:16:12Z",
+     "description": "Apple is delaying Siri Recap and Live Rewind, two features that would've let users turn the Apple Watch Series 12 and Ultra 4 into always-listening devices. \"We are delaying the public release of Siri Recap and Live…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268874_siri_recaps_AKrales_0070.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "Apple CEO John Ternus says he uses AI ‘many times a day,’ and not just Siri",
+     "link": "https://www.theverge.com/tech/1055800/john-ternus-omr-podcast-apple-ai-interview",
+     "comments": "",
+     "date": "2026-12-14T17:37:01Z",
+     "description": "If you ask John Ternus, Apple isn't \"passive\" on AI - it just doesn't want to \"ship technology for technology's sake.\" Apple's sluggish roll-out of its AI features was one of the biggest problems facing Apple's new CEO…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2301906289.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "Gemini AI is getting a Muse-like agentic makeover",
+     "link": "https://www.theverge.com/tech/1055733/google-gemini-ai-agent",
+     "comments": "",
+     "date": "2026-12-14T17:00:00Z",
+     "description": "Google is giving Gemini a big revamp that makes it look and work more similarly to buzzy AI agents like Meta's Muse. Google is playing a little catch-up here. While Google arguably beat Meta to AI agents with the…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-14-at-8.31.28-AM.png?quality=90&strip=all&crop=0,0,100,100"
+    }
+   ]
+  },
+  {
+   "source": "Ars Technica",
+   "stories": [
+    {
+     "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+     "link": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+     "comments": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/#comments",
+     "date": "2026-12-14T21:38:06Z",
+     "description": "The NemesIIS fallout is still very much in play.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/09/code-vulnerability-security-1000x648.jpg"
+    },
+    {
+     "title": "SpaceX's next Starship flight will shut main engines down 1 second earlier",
+     "link": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/",
+     "comments": "https://arstechnica.com/space/2026/12/spacex-sets-next-starship-flight-for-sunday-with-tweaks-to-catch-booster/#comments",
+     "date": "2026-12-14T21:28:02Z",
+     "description": "\"The booster is meant to land with tiny residuals.\"",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/GettyImages-2305018954-1024x648.jpg"
+    },
+    {
+     "title": "Apple’s messy compliance with Russia sanctions hits developers who left country",
+     "link": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/",
+     "comments": "https://arstechnica.com/tech-policy/2026/12/apples-messy-compliance-with-russia-sanctions-hits-developers-who-left-country/#comments",
+     "date": "2026-12-14T21:18:21Z",
+     "description": "Apple ignores citizenship, requires developers to remove apps to reinstate accounts.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2307094758-1024x648.jpg"
+    },
+    {
+     "title": "R.I.P. Lee Majors: Remembering our Six Million Dollar Man",
+     "link": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/",
+     "comments": "https://arstechnica.com/culture/2026/12/r-i-p-lee-majors-remembering-our-six-million-dollar-man/#comments",
+     "date": "2026-12-14T21:00:25Z",
+     "description": "The 1970s action series was a global sensation, rocketing the actor to mega-stardom.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/majors9-1152x648-1797279441.jpg"
+    },
+    {
+     "title": "The looming shortage of astronaut transportation is no longer theoretical",
+     "link": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/",
+     "comments": "https://arstechnica.com/space/2026/12/two-of-nasas-next-three-private-astronaut-missions-have-no-ride-to-space/#comments",
+     "date": "2026-12-14T20:12:41Z",
+     "description": "Only Vast Space has secured transportation for its mission to the ISS.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2024/10/53806265176_6bf540a994_k-1152x648.jpg"
+    },
+    {
+     "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
+     "link": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
+     "comments": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/#comments",
+     "date": "2026-12-14T19:47:27Z",
+     "description": "Tooling and permissions issues led to a delay in automated recovery.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Microsoft_Azure_Storage_Racks.png"
+    },
+    {
+     "title": "Are those mods California-compliant? Ars visits SEMA's emissions lab.",
+     "link": "https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab/",
+     "comments": "https://arstechnica.com/cars/2026/12/are-those-mods-california-compliant-ars-visits-semas-emissions-lab/#comments",
+     "date": "2026-12-14T19:42:07Z",
+     "description": "It even tests modded EVs to ensure their range isn't too diminished.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/SEMAGarageEmissionsLab2-1152x648.jpg"
+    },
+    {
+     "title": "Trolls exploit Xbox moderation to get players suspended over GTA VI achievement",
+     "link": "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/",
+     "comments": "https://arstechnica.com/gaming/2026/12/trolls-exploit-xbox-moderation-to-get-players-suspended-over-gta-vi-achievement/#comments",
+     "date": "2026-12-14T17:55:56Z",
+     "description": "Microsoft says it has fixed an issue that \"incorrectly suspended\" many players.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gta6-1152x648.jpg"
+    },
+    {
+     "title": "The Nissan Sentra review: Someone remembered how to make a good car",
+     "link": "https://arstechnica.com/cars/2026/12/thought-regular-cars-were-extinct-the-nissan-sentra-says-otherwise/",
+     "comments": "https://arstechnica.com/cars/2026/12/thought-regular-cars-were-extinct-the-nissan-sentra-says-otherwise/#comments",
+     "date": "2026-12-14T17:20:58Z",
+     "description": "The sub-$30,000 sedan still exists, and this one is actually rather decent.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nissan-Sentra-SL-1-of-8-1152x648.jpg"
+    },
+    {
+     "title": "Monkeys solve the \"knapsack problem\" using approaches like algorithms",
+     "link": "https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/",
+     "comments": "https://arstechnica.com/science/2026/12/monkeys-solve-the-knapsack-problem-using-approaches-like-algorithms/#comments",
+     "date": "2026-12-14T17:10:12Z",
+     "description": "Evidence suggests they identify an upper bounds on the best possible result.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2288667988-1152x648.jpg"
+    },
+    {
+     "title": "The free Gemini Agent begins rolling out in Gemini app today",
+     "link": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+     "comments": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/#comments",
+     "date": "2026-12-14T17:00:04Z",
+     "description": "The Gemini Agent lives in a single continuous chat across mobile, web, macOS, and Windows.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1-1152x648.jpg"
+    },
+    {
+     "title": "\"Zombie Planets\" appear to harbor life, but that may be an illusion",
+     "link": "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/",
+     "comments": "https://arstechnica.com/science/2026/12/zombie-planets-appear-to-harbor-life-but-that-may-be-an-illusion/#comments",
+     "date": "2026-12-14T15:38:29Z",
+     "description": "New study casts doubt on how we read atmospheric gases to find extraterrestrial life.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/trappist-1152x648.webp"
+    },
+    {
+     "title": "The Soviet space program was born there—now it's part of NASA's new Moon program",
+     "link": "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/",
+     "comments": "https://arstechnica.com/space/2026/12/the-soviet-space-program-was-born-there-now-its-part-of-nasas-new-moon-program/#comments",
+     "date": "2026-12-14T14:59:03Z",
+     "description": "\"We look forward to working with NASA.\"",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/01/GettyImages-967063580-1152x648.jpg"
+    },
+    {
+     "title": "AI vultures devour remains of bankrupt companies and feast on employee data",
+     "link": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/",
+     "comments": "https://arstechnica.com/tech-policy/2026/12/ai-vultures-devour-remains-of-bankrupt-companies-and-feast-on-employee-data/#comments",
+     "date": "2026-12-14T12:00:59Z",
+     "description": "FTC urged to stop sketchy bankruptcy sales as Google prepares to buy Spirit data.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/personal-data-vulture-1152x648.jpg"
+    }
+   ]
+  },
+  {
+   "source": "Wired",
+   "stories": [
+    {
+     "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
+     "link": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+     "comments": "",
+     "date": "2026-12-15T10:00:00Z",
+     "description": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
+     "image": "https://media.wired.com/photos/6b206e22eb95fc872b8d09c6/master/pass/Nano%20Banana%203%20Promo%20(Dark).png"
+    },
+    {
+     "title": "Google Workspace Promo Codes: 14% Off for December 2026",
+     "link": "https://www.wired.com/story/google-workspace-promo-code/",
+     "comments": "",
+     "date": "2026-12-15T06:00:00Z",
+     "description": "Boost your productivity and save with exclusive Google Workspace coupons from WIRED. Get up to 14% off plans for three months, including Starter, Standard, and Plus tiers.",
+     "image": "https://media.wired.com/photos/67b63b967f8fc45af4896200/master/pass/WIRED-Coupons-R2_7.png"
+    },
+    {
+     "title": "TurboTax Full Service Coupons This December 2026",
+     "link": "https://www.wired.com/story/turbotax-coupon/",
+     "comments": "",
+     "date": "2026-12-15T06:00:00Z",
+     "description": "Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.",
+     "image": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg"
+    },
+    {
+     "title": "Disney Plus Discount Codes: 52% Off December 2026",
+     "link": "https://www.wired.com/story/disney-plus-discounts/",
+     "comments": "",
+     "date": "2026-12-15T06:00:00Z",
+     "description": "Cut your subscription costs with the latest active Disney+ bundle deals, verified student offers, and partner promotions.",
+     "image": "https://media.wired.com/photos/66ea076e56fd4954a7f91e0c/master/pass/WIRED-Coupons-17.jpg"
+    },
+    {
+     "title": "B&H Photo Promo Codes and Deals This December 2026",
+     "link": "https://www.wired.com/story/bh-photo-coupon/",
+     "comments": "",
+     "date": "2026-12-15T06:00:00Z",
+     "description": "Enjoy top deals on cameras, computers, and tech essentials at B&H Photo.",
+     "image": "https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg"
+    },
+    {
+     "title": "20% Off Sephora Promo Code | December 2026",
+     "link": "https://www.wired.com/story/sephora-promo-code/",
+     "comments": "",
+     "date": "2026-12-15T06:00:00Z",
+     "description": "Earn more points on skincare purchases when you use our Sephora coupon.",
+     "image": "https://media.wired.com/photos/66ea07715f7a3326e9fe7ca3/master/pass/WIRED-Coupons-5.jpg"
+    },
+    {
+     "title": "30% Off Canon Promo Codes | December 2026",
+     "link": "https://www.wired.com/story/canon-promo-code/",
+     "comments": "",
+     "date": "2026-12-15T06:00:00Z",
+     "description": "Save an extra 10% or 30% with Canon coupon codes, plus up to $1,600 on cameras, printers, and more this December 2026.",
+     "image": "https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg"
+    },
+    {
+     "title": "Columbia Promo Codes: 15% Off | December 2026",
+     "link": "https://www.wired.com/story/columbia-promo-code/",
+     "comments": "",
+     "date": "2026-12-15T06:00:00Z",
+     "description": "Explore current Columbia deals on jackets, outdoor gear, and apparel. Find active Columbia promo codes, student discounts, and free shipping offers to save on your next adventure.",
+     "image": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png"
+    },
+    {
+     "title": "Valvoline Coupons and Promo Codes for December 2026",
+     "link": "https://www.wired.com/story/valvoline-coupons/",
+     "comments": "",
+     "date": "2026-12-15T06:00:00Z",
+     "description": "We've gathered all the top Valvoline coupons and promo codes for December 2026, including deals on full synthetic oil changes and other essential maintenance.",
+     "image": "https://media.wired.com/photos/67b63b93a01a8e23b64ce24a/master/pass/WIRED-Coupons-R2_4.png"
+    },
+    {
+     "title": "Design Within Reach Promo Codes: 30% Off | December 2026",
+     "link": "https://www.wired.com/story/design-within-reach-promo-code/",
+     "comments": "",
+     "date": "2026-12-15T06:00:00Z",
+     "description": "Get 30% off, 20% off, and free shipping with our Design Within Reach coupon codes, plus up to 50% off furniture with these special discounts.",
+     "image": "https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg"
+    },
+    {
+     "title": "20% Off Samsung Promo Code | December 2026",
+     "link": "https://www.wired.com/story/samsung-promo-codes/",
+     "comments": "",
+     "date": "2026-12-15T06:00:00Z",
+     "description": "Save 30% or 10% with Samsung coupon codes, up to $1,000 on appliances, plus limited-time deals on the Galaxy Z Fold7, Flip7, and S25.",
+     "image": "https://media.wired.com/photos/66ea077251891e6d3cb5d5cf/master/pass/WIRED-Coupons-3.jpg"
+    },
+    {
+     "title": "Altra Running Promo Codes: 10% Off December 2026",
+     "link": "https://www.wired.com/story/altra-promo-code/",
+     "comments": "",
+     "date": "2026-12-15T06:00:00Z",
+     "description": "Score big savings on Altra Running shoes with up to 50% off sale styles, 20% off select models, 10% off your first order when you sign up, plus free standard delivery on every purchase.",
+     "image": "https://media.wired.com/photos/67b63b9a4816461befb48207/master/pass/WIRED-Coupons-R2_12.png"
+    },
+    {
+     "title": "H&R Block Coupon: 25% Off DIY + Tax Pro Assist",
+     "link": "https://www.wired.com/story/hr-block-coupon/",
+     "comments": "",
+     "date": "2026-12-15T06:00:00Z",
+     "description": "Save over 25% when you opt for H&R Block’s free online offering, plus a tax pro review.",
+     "image": "https://media.wired.com/photos/66ea077015aa1d8092e99428/master/pass/WIRED-Coupons-6.jpg"
+    },
+    {
+     "title": "Litter-Robot Promo Codes: Up to $150 Off",
+     "link": "https://www.wired.com/story/litter-robot-promo-code/",
+     "comments": "",
+     "date": "2026-12-15T06:00:00Z",
+     "description": "Get the latest Litter-Robot Discounts on Litter-Robot self-cleaning litter boxes, accessories, and more.",
+     "image": "https://media.wired.com/photos/67b63b98fb14553f0ebd9ffd/master/pass/WIRED-Coupons-R2_15.png"
+    },
+    {
+     "title": "LegalZoom Promo Code: Exclusive 10% Off LLC Formations",
+     "link": "https://www.wired.com/story/legalzoom-promo-code/",
+     "comments": "",
+     "date": "2026-12-15T06:00:00Z",
+     "description": "Save on top services at LegalZoom, like LLC registration, incorporation, estate plans, and more with coupons and deals from WIRED.",
+     "image": "https://media.wired.com/photos/67b63b9b7d355db73b38e0c2/master/pass/WIRED-Coupons-R2_11.png"
+    }
+   ]
+  },
+  {
+   "source": "Engadget",
+   "stories": [
+    {
+     "title": "Star Trek chief Alex Kurtzman officially steps down",
+     "link": "https://www.engadget.com/2346269/star-trek-chief-alex-kurtzman-officially-steps-down/",
+     "comments": "",
+     "date": "2026-12-15T09:47:05Z",
+     "description": "Alex Kurtzman, who has overseen almost all of Star Trek's streaming era, is out.",
+     "image": "https://www.engadget.com/img/gallery/star-trek-chief-alex-kurtzman-officially-steps-down/l-intro-1797327859.jpg"
+    },
+    {
+     "title": "Apple's Siri AI is now on HomePod mini 2",
+     "link": "https://www.engadget.com/2346197/apple-siri-ai-homepod-mini-2/",
+     "comments": "",
+     "date": "2026-12-15T03:53:29Z",
+     "description": "Apple's HomePod Software 27.3 brings Siri AI to the HomePod mini 2.",
+     "image": "https://www.engadget.com/img/gallery/apples-siri-ai-is-now-live-on-homepod-mini-2/l-intro-1797306529.jpg"
+    },
+    {
+     "title": "UK orders Meta to open WhatsApp to third-party AI agents",
+     "link": "https://www.engadget.com/2346187/uk-orders-meta-open-whatsapp-third-party-ai-agents/",
+     "comments": "",
+     "date": "2026-12-15T02:44:35Z",
+     "description": "The UK's competition regulator is investigating whether Meta had broken any law by preventing rival AI agents from accessing WhatsApp.",
+     "image": "https://www.engadget.com/img/gallery/uk-orders-meta-to-open-whatsapp-to-third-party-ai-agents/l-intro-1797302228.jpg"
+    },
+    {
+     "title": "Here's how you can adjust the intensity of your Apple Watch's vibrations",
+     "link": "https://www.engadget.com/2339671/how-to-adjust-vibration-intensity-on-apple-watch/",
+     "comments": "",
+     "date": "2026-12-15T01:30:00Z",
+     "description": "The Apple Watch includes a Taptic Engine that vibrates when you receive a notification. Some feel these might be too gentle while others say it's the opposite.",
+     "image": "https://www.engadget.com/img/gallery/heres-how-you-can-adjust-the-intensity-of-your-apple-watchs-vibrations/l-intro-1796751630.jpg"
+    },
+    {
+     "title": "5 of the most common issues with Starlink internet",
+     "link": "https://www.engadget.com/2340121/starlink-internet-common-issues/",
+     "comments": "",
+     "date": "2026-12-15T00:30:00Z",
+     "description": "From snow buildup to dish placement, here are some tips to improve your Starlink connection.",
+     "image": "https://www.engadget.com/img/gallery/5-of-the-most-common-issues-with-starlink-internet/l-intro-1796761954.jpg"
+    },
+    {
+     "title": "What are considered good specs for a power bank?",
+     "link": "https://www.engadget.com/2339739/power-bank-good-specifications-what-to-look-for/",
+     "comments": "",
+     "date": "2026-12-15T00:00:00Z",
+     "description": "USB-C access and power delivery are two features when selecting a power bank, especially with newer phone models that feature rapid-charging capabilities.",
+     "image": "https://www.engadget.com/img/gallery/what-are-considered-good-specs-for-a-power-bank/l-intro-1796753637.jpg"
+    },
+    {
+     "title": "4 reasons why an HDMI cable might not always be your best option",
+     "link": "https://www.engadget.com/2340029/reason-using-hdmi-cables-not-always-best-option/",
+     "comments": "",
+     "date": "2026-12-14T23:30:00Z",
+     "description": "Virtually every TV, gaming console and computer has an HDMI port. But depending on your setup, an HDMI cable might not be the best fit.",
+     "image": "https://www.engadget.com/img/gallery/4-reasons-why-an-hdmi-cable-might-not-always-be-your-best-option/l-intro-1796759974.jpg"
+    },
+    {
+     "title": "How long do SSDs typically last?",
+     "link": "https://www.engadget.com/2339729/how-long-ssd-last-lifespan/",
+     "comments": "",
+     "date": "2026-12-14T23:00:00Z",
+     "description": "An SSD is more resilient than an HDD, but it won't last forever. Thankfully, they're built to last through years of everyday tasks.",
+     "image": "https://www.engadget.com/img/gallery/how-long-do-ssds-typically-last/l-intro-1796754375.jpg"
+    },
+    {
+     "title": "Claude can build widgets for iOS and Android devices",
+     "link": "https://www.engadget.com/2345940/claude-can-build-widgets-for-ios-and-android-devices/",
+     "comments": "",
+     "date": "2026-12-14T21:21:53Z",
+     "description": "The feature is in beta, but its utility may vary depending on your plan's usage limits.",
+     "image": "https://www.engadget.com/img/gallery/claude-can-build-widgets-for-ios-and-android-devices/l-intro-1797283252.jpg"
+    },
+    {
+     "title": "Where did the Roku Channel go? Here's what you need to know",
+     "link": "https://www.engadget.com/2343082/where-did-the-roku-channel-go/",
+     "comments": "",
+     "date": "2026-12-14T21:00:00Z",
+     "description": "Where did the Roku Channel go? It hasn't actually disappeared.",
+     "image": "https://www.engadget.com/img/gallery/where-did-the-roku-channel-go-heres-what-you-need-to-know/l-intro-1796979867.jpg"
+    },
+    {
+     "title": "Court docs detail Meta's plans to buy millions of dollars worth of books for AI training",
+     "link": "https://www.engadget.com/2345900/court-docs-detail-meta-plan-to-buy-millions-of-dollars-worth-of-books-for-ai-training/",
+     "comments": "",
+     "date": "2026-12-14T20:55:53Z",
+     "description": "Project Vellum shows Meta's wide-ranging efforts to buy and scan published works.",
+     "image": "https://www.engadget.com/img/gallery/court-docs-detail-metas-plans-to-buy-millions-of-dollars-worth-of-books-for-ai-training/l-intro-1797281697.jpg"
+    },
+    {
+     "title": "Apple is delaying the Siri Recap and Live Rewind features for newer Apple Watch models",
+     "link": "https://www.engadget.com/2345768/apple-is-delaing-siri-recap-and-live-rewind-audio-intelligence-apple-watch-features/",
+     "comments": "",
+     "date": "2026-12-14T19:51:45Z",
+     "description": "If you opt in, these features will eventually turn the Series 12 and Ultra 4 into always-listening devices.",
+     "image": "https://www.engadget.com/img/gallery/apple-is-delaying-the-siri-recap-and-live-rewind-features-for-newer-apple-watch-models/l-intro-1797277741.jpg"
+    },
+    {
+     "title": "Why you should avoid pressing your router's reset button instead of the power button",
+     "link": "https://www.engadget.com/2339646/why-avoid-pressing-router-reset-button/",
+     "comments": "",
+     "date": "2026-12-14T19:30:00Z",
+     "description": "Power cycling your router is a normal step, but make sure you use the right button for it.",
+     "image": "https://www.engadget.com/img/gallery/why-you-should-avoid-pressing-your-routers-reset-button-instead-of-the-power-button/l-intro-1796751738.jpg"
+    },
+    {
+     "title": "Apple's redesigned Health app is here as iOS 27.3 goes live",
+     "link": "https://www.engadget.com/2345672/apples-redesigned-health-app-is-here-as-ios-273-goes-live/",
+     "comments": "",
+     "date": "2026-12-14T19:00:11Z",
+     "description": "With AI-powered insights, Apple's aiming to help you make more sense of your health data.",
+     "image": "https://www.engadget.com/img/gallery/apples-redesigned-health-app-is-here-as-ios-27-3-goes-live/l-intro-1796670757.jpg"
+    },
+    {
+     "title": "How much did a 512GB SSD cost in 2016 vs. 2026?",
+     "link": "https://www.engadget.com/2339591/how-much-512-gb-ssd-cost-2016-vs-2026/",
+     "comments": "",
+     "date": "2026-12-14T19:00:00Z",
+     "description": "Solid-state drives are supposed to get way cheaper as years go by, but that's no longer the case. Hope the fun pictures of your dog driving a car were worth it.",
+     "image": "https://www.engadget.com/img/gallery/how-much-did-a-512gb-ssd-cost-in-2016-vs-2026/l-intro-1796684310.jpg"
+    }
+   ]
+  },
+  {
+   "source": "Substack",
+   "stories": [
+    {
+     "title": "Up to $425K to lead corporate communications at Databricks, plus open roles at Pangram, Town, and Gimlet Labs",
+     "link": "https://a16zjobs.substack.com/p/up-to-425k-to-lead-corporate-communications",
+     "comments": "",
+     "date": "2026-12-14T18:13:28Z",
+     "description": "a16z Jobs — Plus, a list of open roles at early-stage startups building their founding teams",
+     "image": "https://substackcdn.com/image/fetch/$s_!8kd9!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb6d0fff3-9a82-452c-99a1-d38cabf68670_1920x1280.jpeg"
+    },
+    {
+     "title": "The identity shift you need to make as a software engineer",
+     "link": "https://newsletter.eng-leadership.com/p/the-identity-shift-you-need-to-make",
+     "comments": "",
+     "date": "2026-12-14T18:13:27Z",
+     "description": "Engineering Leadership — Why you need to stop defining yourself by the code you write and start defining yourself by the problems you solve and the impact you create.",
+     "image": "https://substack-post-media.s3.amazonaws.com/public/images/a3d49fed-9777-45b8-b05f-79edd8f2a6d5_1600x814.jpeg"
+    },
+    {
+     "title": "How OpenAI Built ChatGPT’s Ad Stack: An Intro to Chat-Based Ad Systems",
+     "link": "https://blog.bytebytego.com/p/how-openai-built-chatgpts-ad-stack",
+     "comments": "",
+     "date": "2026-12-14T16:30:43Z",
+     "description": "ByteByteGo Newsletter — We spoke with Ritendra Datta and Karthik Gopalratnam, Members of Technical Staff at OpenAI, who worked on the system and wrote OpenAI’s engineering post about it.",
+     "image": "https://substackcdn.com/image/fetch/$s_!iNmD!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8991fc2e-784e-4aec-9f85-9e56926de86d_1769x2048.png"
+    },
+    {
+     "title": "🔴 Career Brew (🎓☕) - 14th Dec - 65 Hottest Early to Mid Career Jobs - Do Not Miss",
+     "link": "https://careerbrew.substack.com/p/career-brew-14th-dec-65-hottest-early",
+     "comments": "",
+     "date": "2026-12-14T16:17:57Z",
+     "description": "Career Brew — $204K at Capital One; $173K at Meta; $175K at Autodesk and many more",
+     "image": "https://substack-post-media.s3.amazonaws.com/public/images/92bd12fc-529c-4088-a311-5ffdd8ed787f_1344x876.png"
+    },
+    {
+     "title": "Scott Wu Took Cognition From Its First Dollar to a $1B Run Rate in Under 2 Years. Here Is How.",
+     "link": "https://www.the-ai-corner.com/p/cognition-devin-1b-run-rate",
+     "comments": "",
+     "date": "2026-12-14T15:45:31Z",
+     "description": "The AI Corner — Devin stopped being a tool and became a teammate, and its biggest buyers turned out to be the companies Silicon Valley tends to overlook.",
+     "image": "https://substack-post-media.s3.amazonaws.com/public/images/3f9ff863-4b5b-40ab-aa01-f79a888d4873_2912x1632.jpeg"
+    },
+    {
+     "title": "📈 Monday data: How is AI changing who gets a first interview?",
+     "link": "https://www.exponentialview.co/p/monday-data-how-is-ai-changing-who",
+     "comments": "",
+     "date": "2026-12-14T13:41:55Z",
+     "description": "Exponential View — The humble referral is back in business",
+     "image": "https://substackcdn.com/image/fetch/$s_!-T77!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F3244d1c8-6a99-44ff-a006-d91f6c1e41c5_1600x889.png"
+    },
+    {
+     "title": "Monday: Three Morning Takes",
+     "link": "https://piratewires.substack.com/p/friday-three-morning-takes-1c2",
+     "comments": "",
+     "date": "2026-12-14T10:45:27Z",
+     "description": "Pirate Wires — are we making cuba great again? / cia: “ai researchers are too freaky” / till death do us bart",
+     "image": "https://substackcdn.com/image/fetch/$s_!QQiX!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feed454fe-ae6d-484b-bd7a-026c6ccba7b8_250x250.png"
+    }
+   ]
+  }
+ ],
+ "failed_feeds": []
+}
