@@ -1,18 +1,98 @@
 {
  "date": "2026-12-16",
- "generated": "2026-12-16T05:13:24Z",
- "window_start": "2026-12-15T05:13:24Z",
+ "generated": "2026-12-16T11:49:30Z",
+ "window_start": "2026-12-15T11:49:30Z",
  "sections": [
   {
    "source": "Hacker News",
    "stories": [
     {
-     "title": "MacKenzie Scott donates $1B to Feeding America",
-     "link": "https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756",
-     "comments": "https://news.ycombinator.com/item?id=50914597",
-     "date": "2026-12-16T03:48:44Z",
-     "description": "The donation will support food banks across the country in their fight to end hunger.",
-     "image": "https://i.abcnewsfe.com/a/e1941731-08cf-4886-bdad-45fc7916d683/MacKenzie-Scott-gty-sn-261215_1797372962436_hpMain_16x9.jpg?w=1600"
+     "title": "10 years after \"stop training radiologists\", AI fails 81-93% of full CT reports",
+     "link": "https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/",
+     "comments": "https://news.ycombinator.com/item?id=50917761",
+     "date": "2026-12-16T11:02:32Z",
+     "description": "Frontier AI catches 90% of limb fractures on X-ray, yet on 70 full Chest and Abdominal CTs even the strongest model wrote only 13 reports without a major clinical error.",
+     "image": "https://radaibench.org/og-card.png"
+    },
+    {
+     "title": "Pwned Rewind: Your Data Breach History in Review",
+     "link": "https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/",
+     "comments": "https://news.ycombinator.com/item?id=50917420",
+     "date": "2026-12-16T10:19:51Z",
+     "description": "I found my Spotify \"Wrapped\" review of 2026 kinda interesting. The Duolingo equivalent was also pretty neat. But given the current unprecedented climate of data breaches, where's my Have I Been Pwned version? Pondering…",
+     "image": "https://storage.ghost.io/c/fb/33/fb3391dc-723d-4e74-b95a-d641b5feb38e/content/images/size/w1200/2026/12/2026-12-15_16-12-08.jpg"
+    },
+    {
+     "title": "Volumetric clouds in WebGL 2, rendered in real time in the browser",
+     "link": "https://cloud-lab-lovis.vercel.app",
+     "comments": "https://news.ycombinator.com/item?id=50917360",
+     "date": "2026-12-16T10:14:21Z",
+     "description": "Eight cloud families, seven lights and a flight through the heart of a cumulus.",
+     "image": "https://cloud-lab-lovis.vercel.app/preview.jpg"
+    },
+    {
+     "title": "Fiat EV for €9990",
+     "link": "https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore",
+     "comments": "https://news.ycombinator.com/item?id=50917218",
+     "date": "2026-12-16T09:57:20Z",
+     "description": "",
+     "image": ""
+    },
+    {
+     "title": "New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index",
+     "link": "https://twitter.com/ArtificialAnlys/status/2133008110524805444",
+     "comments": "https://news.ycombinator.com/item?id=50916885",
+     "date": "2026-12-16T09:15:56Z",
+     "description": "DeepSeek V4.1 Flash 1214 gains 12 points on the Artificial Analysis Coding Agent Index to 49, level with Kimi K3.1 Pro as the top open weights model Results are for max effort in DeepSeek Harness (DSH). DSH compacts…",
+     "image": "https://pbs.twimg.com/media/HZn2lC8aAAA00Cj?format=webp&name=large"
+    },
+    {
+     "title": "North Korea behind 83% of global crypto theft in 2026, report says",
+     "link": "https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/",
+     "comments": "https://news.ycombinator.com/item?id=50916849",
+     "date": "2026-12-16T09:09:48Z",
+     "description": "",
+     "image": ""
+    },
+    {
+     "title": "Show HN: WikiTV – Watch any Wikipedia article as a live-generated TV show",
+     "link": "https://television.wiki/",
+     "comments": "https://news.ycombinator.com/item?id=50916764",
+     "date": "2026-12-16T08:57:42Z",
+     "description": "Any Wikipedia article as a short TV episode, filmed live while you watch.",
+     "image": "https://television.wiki/og.jpg"
+    },
+    {
+     "title": "I figured out how to handle cell phones in my classroom",
+     "link": "https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved",
+     "comments": "https://news.ycombinator.com/item?id=50915069",
+     "date": "2026-12-16T04:54:00Z",
+     "description": "It took me twenty-one years, but I finally did it.",
+     "image": "https://substackcdn.com/image/fetch/$s_!TsQk!,w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,$fp_!0.5:0.4937!/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fde9006ee-aee8-4b13-87f7-2b70307edce2_2316x1853.jpeg"
+    },
+    {
+     "title": "Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound",
+     "link": "https://sparkyniner.github.io/undertone/",
+     "comments": "https://news.ycombinator.com/item?id=50914988",
+     "date": "2026-12-16T04:43:43Z",
+     "description": "Open this page on two devices and send a text through the air using just the speakers and microphones.",
+     "image": "https://sparkyniner.github.io/undertone/preview.png"
+    },
+    {
+     "title": "Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server",
+     "link": "https://github.com/yazinsai/localgpt",
+     "comments": "https://news.ycombinator.com/item?id=50914919",
+     "date": "2026-12-16T04:35:52Z",
+     "description": "Chat with your own LLM on iOS and Android. Run Ollama, llama.cpp, LM Studio or vLLM on your computer and connect by QR code or server URL. - yazinsai/localgpt",
+     "image": "https://repository-images.githubusercontent.com/1497306300/7b105776-a429-4a35-9849-5ad702d8b8e8"
+    },
+    {
+     "title": "Elliptic Curve Discrete Logarithms in L[1/2] Time",
+     "link": "https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026",
+     "comments": "https://news.ycombinator.com/item?id=50914594",
+     "date": "2026-12-16T03:48:24Z",
+     "description": "Mathematical preprints, Lean formalizations, and reproducible experiments. - kzoacn/math",
+     "image": "https://opengraph.githubassets.com/6bfa730b11701a3aa86a03d353a663b7273a4194c7f9f368c1edbec8945c12e8/kzoacn/math"
     },
     {
      "title": "AI attack tools are making margin calls on tech debt",
@@ -45,92 +125,20 @@
      "date": "2026-12-16T00:26:59Z",
      "description": "",
      "image": ""
-    },
-    {
-     "title": "Hospital closures cut patient mortality by shifting patients to better hospitals",
-     "link": "https://www.aeaweb.org/articles?id=10.1257/aer.20231366",
-     "comments": "https://news.ycombinator.com/item?id=50912733",
-     "date": "2026-12-16T00:03:43Z",
-     "description": "We evaluate the validity of commonly used hospital quality indicators using hospital closures that reallocate large numbers of patients to hospitals of different quality. Using over 20 years of Medicare claims for over…",
-     "image": "https://www.aeaweb.org/journals/images/aer_2"
-    },
-    {
-     "title": "Gemini Decision 2",
-     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/",
-     "comments": "https://news.ycombinator.com/item?id=50911482",
-     "date": "2026-12-15T22:07:20Z",
-     "description": "Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.",
-     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-decision-2__key-artlockup__light.width-1300.png"
-    },
-    {
-     "title": "AI was cheap until we couldn't work without it",
-     "link": "https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/",
-     "comments": "https://news.ycombinator.com/item?id=50911359",
-     "date": "2026-12-15T21:57:34Z",
-     "description": "Four years after ChatGPT arrived as a free research preview, OpenAI has introduced a computer assistant that could consume $18 to $20 in purchased credits",
-     "image": "https://www.thepricer.org/wp-content/uploads/2026/12/late-stage-artificial-intelligence-ai-was-cheap.webp"
-    },
-    {
-     "title": "Statement on Blacklight Findings",
-     "link": "https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/",
-     "comments": "https://news.ycombinator.com/item?id=50910904",
-     "date": "2026-12-15T21:21:36Z",
-     "description": "December 12, 2026: I am very concerned about the data abnormalities found in one of our papers in electron microscopy particle size distributions and confocal imaging fluorescence intensity data. We are currently…",
-     "image": ""
-    },
-    {
-     "title": "Ask HN: Is Hacker News getting slower?",
-     "link": "https://news.ycombinator.com/item?id=50910683",
-     "comments": "https://news.ycombinator.com/item?id=50910683",
-     "date": "2026-12-15T21:02:43Z",
-     "description": "",
-     "image": ""
-    },
-    {
-     "title": "Privacy and Security Notice: Health100 Personal Health Records Privacy Policy",
-     "link": "https://www.health100.com/phr_privacy_policy",
-     "comments": "https://news.ycombinator.com/item?id=50910525",
-     "date": "2026-12-15T20:48:44Z",
-     "description": "Health100 is a health app and web platform connecting health records, prescriptions, appointments and benefits with Haio, your personal AI health assistant.",
-     "image": "https://www.health100.com/content/dam/enterprise/headless/health100/health100-nav/en/assets/images/health100-logo-og.jpg"
-    },
-    {
-     "title": "OpenPilot 1.0",
-     "link": "https://blog.comma.ai/openpilot1.0/",
-     "comments": "https://news.ycombinator.com/item?id=50909348",
-     "date": "2026-12-15T19:14:36Z",
-     "description": "Ten years after the launch of the openpilot alpha, openpilot 1.0 is here: steering, gas, and brakes from one end-to-end driving model.",
-     "image": "https://blog.comma.ai/img/3e0ba8938c14de00/launch/cover.jpg"
-    },
-    {
-     "title": "Lyria 4: Evolving music generation into co-production",
-     "link": "https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/",
-     "comments": "https://news.ycombinator.com/item?id=50908817",
-     "date": "2026-12-15T18:36:08Z",
-     "description": "Lyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.",
-     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/lyria_blog_social-share_16-9.width-1300.png"
-    },
-    {
-     "title": "Ask HN: Are you using your co-workers vibecoded tools?",
-     "link": "https://news.ycombinator.com/item?id=50908326",
-     "comments": "https://news.ycombinator.com/item?id=50908326",
-     "date": "2026-12-15T18:02:09Z",
-     "description": "",
-     "image": ""
-    },
-    {
-     "title": "Fibmalloc, the new fastest general-purpose memory allocator",
-     "link": "https://github.com/rfgplk/fibmalloc",
-     "comments": "https://news.ycombinator.com/item?id=50907779",
-     "date": "2026-12-15T17:26:23Z",
-     "description": "an ultra low-latency, Fibonacci Forest memory allocator - rfgplk/fibmalloc",
-     "image": "https://opengraph.githubassets.com/eb86cc2cf5575dc1ba959ae09042e99ca89dbabdc2be5ba75ce9090f1074ad3a/rfgplk/fibmalloc"
     }
    ]
   },
   {
    "source": "TechCrunch",
    "stories": [
+    {
+     "title": "Vanta lays off 16% of staff, CEO says company got more sluggish as it grew",
+     "link": "https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/",
+     "comments": "",
+     "date": "2026-12-16T06:45:18Z",
+     "description": "Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.",
+     "image": "https://techcrunch.com/wp-content/uploads/2025/06/christina-cacioppo-disrupt-2181147432.jpg?resize=1200,844"
+    },
     {
      "title": "Meta brings Muse to India after forcing Instinct off WhatsApp",
      "link": "https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/",
@@ -242,14 +250,6 @@
      "date": "2026-12-15T16:07:47Z",
      "description": "Apple's new Group Purchases could help the company accelerate App Store revenue growth by expanding its reach beyond individual consumers.",
      "image": "https://techcrunch.com/wp-content/uploads/2025/12/app-of-the-year.jpg?resize=1200,722"
-    },
-    {
-     "title": "Nvidia reportedly pauses AI chip shipments to China",
-     "link": "https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/",
-     "comments": "",
-     "date": "2026-12-15T15:11:14Z",
-     "description": "Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.",
-     "image": "https://techcrunch.com/wp-content/uploads/2025/05/GettyImages-2216028442.jpg?w=1024"
     }
    ]
   },
@@ -344,7 +344,7 @@
     {
      "title": "FDA approves unproven blood test for multiple cancers; experts wary",
      "link": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/",
-     "comments": "",
+     "comments": "https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/#comments",
      "date": "2026-12-15T23:33:33Z",
      "description": "The $800 test raises concerns about scary false positives and dangerous false negatives.",
      "image": "https://cdn.arstechnica.net/wp-content/uploads/2019/08/GettyImages-129376388-1152x648.jpg"
@@ -427,124 +427,124 @@
    "source": "Wired",
    "stories": [
     {
-     "title": "Border Patrol Agent Charged With Murder in Alex Pretti’s Killing",
-     "link": "https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/",
+     "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+     "link": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
      "comments": "",
-     "date": "2026-12-15T20:01:22Z",
-     "description": "The Hennepin County Attorney’s Office in Minnesota announced charges on Tuesday against Jesus Ochoa, nearly a year after the shooting death of the 37-year-old nurse in Minneapolis.",
-     "image": "https://media.wired.com/photos/6b2164286a2ca0fdd70b4c2f/master/pass/GettyImages-2263567035.jpg"
+     "date": "2026-12-16T11:45:00Z",
+     "description": "Internal documents suggest Meta will fall short of one of its computing capacity targets for 2026, while an influx of former Amazon executives has left some employees on edge.",
+     "image": "https://media.wired.com/photos/6b226c8de1d46fefaa27039a/master/pass/GettyImages-2290400797.jpg"
     },
     {
-     "title": "Tesla Driver Assistance Gets the Green Light in Europe—With a More Honest Name",
-     "link": "https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/",
+     "title": "I Put the Best Digital Notebooks to the Test. Here Are My Favorites (2026)",
+     "link": "https://www.wired.com/gallery/best-smart-notebooks-and-smart-pens/",
      "comments": "",
-     "date": "2026-12-15T19:03:50Z",
-     "description": "The automaker’s “Full Self-Driving (Supervised)” feature can’t drive itself. So it’s now called “Assisted Driving” in Europe.",
-     "image": "https://media.wired.com/photos/6b217c170c302c1372c0878b/master/pass/GettyImages-2275272770.jpg"
+     "date": "2026-12-16T11:33:00Z",
+     "description": "These nifty tools combine the ease of jotting notes by hand with the power of saving them digitally.",
+     "image": "https://media.wired.com/photos/6af78dee04380d6fbf425df6/master/pass/The-Best-Digital-Notebooks-and-Smart-Pens.jpg"
     },
     {
-     "title": "Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying",
-     "link": "https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/",
+     "title": "Argentina and the US Sign a ‘Technology Prosperity Deal’ Focused on AI, Critical Minerals, and Space",
+     "link": "https://www.wired.com/story/argentina-and-the-us-sign-a-technology-prosperity-deal-focused-on-ai-critical-minerals-and-space/",
      "comments": "",
-     "date": "2026-12-15T17:24:20Z",
-     "description": "The FBI director sidelined auditors and targeted a reporter who covered him. To extend the bureau’s warrantless spying of Americans’ communications, Republicans will need Democrats in a vote today.",
-     "image": "https://media.wired.com/photos/6b2167794fcf86ab6fd47037/master/pass/GettyImages-2271883052.jpg"
+     "date": "2026-12-16T11:30:00Z",
+     "description": "The bilateral agreement establishes five areas of cooperation and paves the way for new investments in strategic sectors, such as the US funding of a major artificial intelligence project in Argentina.",
+     "image": "https://media.wired.com/photos/6b21a565e4dfde8c646d6fa9/master/pass/mileipacto.jpg"
     },
     {
-     "title": "‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s",
-     "link": "https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/",
+     "title": "Lectric XP Lite3 Review: Beginner-First",
+     "link": "https://www.wired.com/review/lectric-xp-lite-3/",
      "comments": "",
-     "date": "2026-12-15T16:42:22Z",
-     "description": "The actor caught backlash for her recent ads with the telehealth company after previously crediting her weight loss to diet and exercise. CEO Zach Reitano says she’s courageous.",
-     "image": "https://media.wired.com/photos/6b203a72163f23a2bd684248/master/pass/Big-Interview-UV-Solo-Zach-Reitano-Business.jpg"
+     "date": "2026-12-16T11:15:00Z",
+     "description": "I’d never ridden an ebike before this one, and now I never want to go back.",
+     "image": ""
     },
     {
-     "title": "Science Corp. Is Making a ‘Living’ Brain Implant",
-     "link": "https://www.wired.com/story/science-corp-living-brain-implant/",
+     "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+     "link": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
      "comments": "",
-     "date": "2026-12-15T16:00:00Z",
-     "description": "The company is working on treating Parkinson’s disease with a device that has living brain cells and electronic components.",
-     "image": "https://media.wired.com/photos/6b208fc2f60c7c4b261cadd3/master/pass/Science_Exclusive-ScienceCorp-ezgif.com-video-to-gif-converter.gif"
+     "date": "2026-12-16T11:00:00Z",
+     "description": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions and Artificial.",
+     "image": "https://media.wired.com/photos/6b21d7ad870c429530d98523/master/pass/WATT_MiraMurati_2537.jpg"
     },
     {
-     "title": "Gift Ideas for Friends (2026): Wellness Tech, Kitchen Essentials",
-     "link": "https://www.wired.com/story/gifts-for-friends/",
+     "title": "The Best Smart Bird Feeders for Backyard Birding (2026)",
+     "link": "https://www.wired.com/story/best-smart-bird-feeders/",
      "comments": "",
-     "date": "2026-12-15T12:30:00Z",
-     "description": "These are the WIRED-tested gadgets, kitchen tools, and cozy comforts I’d actually buy for my own inner circle.",
-     "image": "https://media.wired.com/photos/6b207279f60c7c4b261cadc9/master/pass/Be-the-Friend-Who-Gives-the-Good-Gifts.jpg"
+     "date": "2026-12-16T11:00:00Z",
+     "description": "These devices come with cameras and connected apps to let you see and learn about the birds in your neighborhood.",
+     "image": "https://media.wired.com/photos/69ebdf79c2561fc92a314957/master/pass/The-Best-Smart-Bird-Feeders-for-Backyard-Birding.jpg"
     },
     {
-     "title": "Best Wireless Earbuds I’d Buy Right Now (2026): Apple, Beats, Bose, and More",
-     "link": "https://www.wired.com/story/best-wireless-earbuds/",
+     "title": "Best Laptop Deals (2026): 5 Winners I’ve Tested Myself",
+     "link": "https://www.wired.com/story/best-laptop-deals-december-2026/",
      "comments": "",
-     "date": "2026-12-15T12:02:00Z",
-     "description": "I tested over a hundred options—my top picks from Apple, Bose, and Beats stood out from the rest.",
-     "image": "https://media.wired.com/photos/6b206ac7e5f15051fbcab418/master/pass/The-Best-Wireless-Earbuds-I%E2%80%99ve-Tested-After-Hundreds-of-Hours-of-Listening.jpg"
+     "date": "2026-12-16T10:45:00Z",
+     "description": "Whether it’s a MacBook or budget Windows device, these laptop deals take hundreds off the retail price.",
+     "image": "https://media.wired.com/photos/6b21e263fbfc5301003c99c2/master/pass/The-Best-Laptop-Deals-on-Some-of-My-Favorites-Right-Now.jpg"
     },
     {
-     "title": "11 Peculiar Gifts Sure to Please the Weirdest Person You Know",
-     "link": "https://www.wired.com/story/curious-gifts-for-the-weirdest-person-you-know/",
+     "title": "Meet the Dating App Founder That Right-Wing Extremists Want to Run for President",
+     "link": "https://www.wired.com/story/the-extreme-right-has-a-plan-to-take-over-the-gop-and-it-starts-with-this-guy/",
      "comments": "",
-     "date": "2026-12-15T11:30:00Z",
-     "description": "The oddball in your life will love you that much more.",
-     "image": "https://media.wired.com/photos/6b1abd87370c3679bc2f53d8/master/pass/Gift%20Guide%203.jpg"
+     "date": "2026-12-16T10:30:00Z",
+     "description": "Popular far-right figures like Nick Fuentes believe they control the youth vote the GOP needs to win the presidency in 2028—and they may have found their candidate in John McEntee.",
+     "image": "https://media.wired.com/photos/6b1c4e9c96c09ac72e38f117/master/pass/GettyImages-1230087022.jpg"
     },
     {
-     "title": "Best Gifts for Parents (and Their Babies): Bottle Washers, Prepared Meals, and More",
-     "link": "https://www.wired.com/story/gifts-for-parents-2026/",
+     "title": "Vimeo Promo Codes: 40% Off This December 2026",
+     "link": "https://www.wired.com/story/vimeo-promo-code/",
      "comments": "",
-     "date": "2026-12-15T11:15:00Z",
-     "description": "If your friend is in the depths of newborn survival, these gifts and gadgets can go a long way to help make parenting a little easier.",
-     "image": "https://media.wired.com/photos/6b0148e905903ab357a102a6/master/pass/The-Best-Gifts-for-New-Parents-(and-Their-Little-One).jpg"
+     "date": "2026-12-16T06:00:00Z",
+     "description": "Enjoy 25% off a membership, 40% off, plus an additional 10% off annual plans, and more deals to save at Vimeo.",
+     "image": "https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png"
     },
     {
-     "title": "How Much Energy It Would Take to Make Elon Musk’s Space Data Center Dream a Reality",
-     "link": "https://www.wired.com/story/elon-musk-space-data-center-energy-math/",
+     "title": "Ulta Promo Codes: Up to 20% Off in December 2026",
+     "link": "https://www.wired.com/story/ulta-coupon/",
      "comments": "",
-     "date": "2026-12-15T11:00:00Z",
-     "description": "While the promise of abundant solar energy means operating data centers in space would be free, the amount of energy to launch them has a high price.",
-     "image": "https://media.wired.com/photos/6b2061f6117e5bddd03ec5ab/master/pass/Science_How%20Much%20Energy%20It%20Would%20Take%20to%20Make%20Elon%E2%80%99s%20Space%20Data%20Center%20Dream%20a%20Reality_v1.jpg"
+     "date": "2026-12-16T06:00:00Z",
+     "description": "Shop the latest beauty trends and save big using an Ulta promo code for beauty tech, makeup, and more.",
+     "image": "https://media.wired.com/photos/67b63b9283a9f95e0ab9b215/master/pass/WIRED-Coupons-R2_3.png"
     },
     {
-     "title": "The Perfect Tech Travel Kit (2026): 3 Anker Chargers",
-     "link": "https://www.wired.com/story/minimalist-tech-travel-kit-deals-december-2026/",
+     "title": "HBO Max Promo Code: 50% Off | December 2026",
+     "link": "https://www.wired.com/story/max-promo-code/",
      "comments": "",
-     "date": "2026-12-15T10:45:00Z",
-     "description": "Three Anker chargers are all you need to power your gadgets.",
-     "image": "https://media.wired.com/photos/6b2061d0f166c60da9735af8/master/pass/You%E2%80%99ll-Want-to-Steal-My-4-Piece-Charging-Kit-for-Travel.jpg"
+     "date": "2026-12-16T06:00:00Z",
+     "description": "Stream your favorite shows and save up to 50% today with HBO Max discount codes and subscription deals.",
+     "image": "https://media.wired.com/photos/66ea076ee8502211cd1d9a42/master/pass/WIRED-Coupons-13.jpg"
     },
     {
-     "title": "26 Best Gifts for Men, Manly Men, and Manly Man Men (2026)",
-     "link": "https://www.wired.com/gallery/best-gifts-for-manly-men-2026/",
+     "title": "Total Wireless Promo Codes & Deals: 50% Off Select Plans",
+     "link": "https://www.wired.com/story/total-wireless-promo-code/",
      "comments": "",
-     "date": "2026-12-15T10:45:00Z",
-     "description": "When you need something that’s as mannishly masculinized as you can get for the Man™ in your life, we have you covered.",
-     "image": "https://media.wired.com/photos/6ad2adfc85712117ad7fac60/master/pass/The%20Best%20Gifts%20for%20Men,%20Manly%20Men,%20and%20Menly%20Man%20Men%20top%20art%20SOURCE%20Amazon-Home%20Depot.jpg"
+     "date": "2026-12-16T06:00:00Z",
+     "description": "Find great deals for Total Wireless, like 50% off select plans, and enjoy big savings.",
+     "image": "https://media.wired.com/photos/66ea0772ca863bb4c1028b66/master/pass/WIRED-Coupons-4.jpg"
     },
     {
-     "title": "The Best 3-in-1 Apple Charging Stations After Testing 30+ Models",
-     "link": "https://www.wired.com/gallery/best-apple-3-in-1-wireless-chargers/",
+     "title": "LG Promo Code: 20% Off for December 2026",
+     "link": "https://www.wired.com/story/lg-promo-code/",
      "comments": "",
-     "date": "2026-12-15T10:15:00Z",
-     "description": "I tried all the top models to find the best 3-in-1 Apple charging stations, pads, and more. Keep your iPhone, Apple Watch, and AirPods topped up with these WIRED-tested docking systems.",
-     "image": "https://media.wired.com/photos/685f456cde3ddb7f4c50fa01/master/pass/Update-%20The%20Best%203-in-1%20Apple%20Wireless%20Chargers.png"
+     "date": "2026-12-16T06:00:00Z",
+     "description": "Save 20% with an LG promo code today, plus up to $1,000 off appliances, 40% off bestselling TVs and monitors.",
+     "image": "https://media.wired.com/photos/67b63b985a505b018b67ed90/master/pass/WIRED-Coupons-R2_17.png"
     },
     {
-     "title": "Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down",
-     "link": "https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/",
+     "title": "Home Depot Promo Codes: 30% Off in December 2026",
+     "link": "https://www.wired.com/story/home-depot-promo-code/",
      "comments": "",
-     "date": "2026-12-15T10:00:00Z",
-     "description": "With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.",
-     "image": "https://media.wired.com/photos/6b206e22eb95fc872b8d09c6/master/pass/Nano%20Banana%203%20Promo%20(Dark).png"
+     "date": "2026-12-16T06:00:00Z",
+     "description": "Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.",
+     "image": "https://media.wired.com/photos/67b63b9c2c751893c256c1e8/master/pass/WIRED-Coupons-R2_13.png"
     },
     {
-     "title": "TurboTax Full Service Coupons This December 2026",
-     "link": "https://www.wired.com/story/turbotax-coupon/",
+     "title": "Dell Coupon Codes: 20% Off for December 2026",
+     "link": "https://www.wired.com/story/dell-coupon-code/",
      "comments": "",
-     "date": "2026-12-15T06:00:00Z",
-     "description": "Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.",
-     "image": "https://media.wired.com/photos/66ea076fca863bb4c1028b64/master/pass/WIRED-Coupons-11.jpg"
+     "date": "2026-12-16T06:00:00Z",
+     "description": "Get 20% off with verified Dell promo code, plus today’s coupons for up to $600 off laptops, Alienware monitors, and all things tech.",
+     "image": "https://media.wired.com/photos/66ea076e571d60947a48460b/master/pass/WIRED-Coupons-16.jpg"
     }
    ]
   },
@@ -677,6 +677,22 @@
    "source": "Substack",
    "stories": [
     {
+     "title": "Wednesday: Three Morning Takes",
+     "link": "https://piratewires.substack.com/p/wednesday-three-morning-takes-877",
+     "comments": "",
+     "date": "2026-12-16T10:45:32Z",
+     "description": "Pirate Wires — it’s just a party / 2027: revenge of the atom / the joys and perils of skydiving",
+     "image": "https://substackcdn.com/image/fetch/$s_!QQiX!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feed454fe-ae6d-484b-bd7a-026c6ccba7b8_250x250.png"
+    },
+    {
+     "title": "AI Is Coming for Your Laptop + New Roles",
+     "link": "https://haystackapp.substack.com/p/ai-is-coming-for-your-laptop-new",
+     "comments": "",
+     "date": "2026-12-16T10:30:51Z",
+     "description": "Haystack Digest — Hi, Spotted: the PM warned a dangerous AI incident could be “weeks away”, while Anthropic’s co-founder says the singularity already started this summer.",
+     "image": "https://substack-post-media.s3.amazonaws.com/public/images/fd3c2e4b-7bda-4d72-b19f-00ea140255da_3750x1969.png"
+    },
+    {
      "title": "Ending 2026 Well: Momentum OS Annual Review Pt.2",
      "link": "https://tmindset.substack.com/p/ending-2026-well-momentum-os-annual",
      "comments": "",
@@ -755,22 +771,6 @@
      "date": "2026-12-15T14:02:40Z",
      "description": "Nate’s Substack — You can be getting better at your job faster than you ever have in your life and be further behind than you were six months ago. I think we’re giving people the wrong advice about how to catch up.",
      "image": "https://substackcdn.com/image/fetch/$s_!TNLj!,w_1200,h_600,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-video.s3.amazonaws.com%2Fvideo_upload%2Fpost%2F229053070%2F30791286-e1cb-40f5-99e1-c9ddb4b45163%2Ftranscoded-1797294667.png"
-    },
-    {
-     "title": "Tuesday: Three Morning Takes",
-     "link": "https://piratewires.substack.com/p/tuesday-three-morning-takes-833",
-     "comments": "",
-     "date": "2026-12-15T10:45:29Z",
-     "description": "Pirate Wires — the price of cheap shit / 60 minutes of doom / computer science gets art degree",
-     "image": "https://substackcdn.com/image/fetch/$s_!QQiX!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feed454fe-ae6d-484b-bd7a-026c6ccba7b8_250x250.png"
-    },
-    {
-     "title": "Claude Duet, Skydive and the path to an AI Operating System",
-     "link": "https://www.ai-supremacy.com/p/claude-duet-skydive-and-the-ai-native-operating-system-her-2026",
-     "comments": "",
-     "date": "2026-12-15T10:30:38Z",
-     "description": "AI Supremacy — The scaffolding of how an AI OS might work is coming into shape. You ready to dive in? Brief impressions and guide.",
-     "image": "https://substackcdn.com/image/fetch/$s_!ySzl!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F4b7b1cf3-23d1-4a03-a986-a4741ea71c5b_964x919.png"
     }
    ]
   }

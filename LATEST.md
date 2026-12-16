@@ -1,37 +1,39 @@
 # Tech News — 2026-12-16
 
-Stories published between 2026-12-15 05:13 and 2026-12-16 05:13 UTC.
+Stories published between 2026-12-15 11:49 and 2026-12-16 11:49 UTC.
 
 ## Hacker News
 
-- [MacKenzie Scott donates $1B to Feeding America](https://abcnews.com/GMA/News/mackenzie-scott-donates-1b-feeding-america/story?id=138954756) — 03:48 UTC
-  The donation will support food banks across the country in their fight to end hunger.
+- [10 years after "stop training radiologists", AI fails 81-93% of full CT reports](https://radaibench.org/articles/why-impressive-radiology-ai-scores-fall-apart-on-real-ct-reports/) — 11:02 UTC
+  Frontier AI catches 90% of limb fractures on X-ray, yet on 70 full Chest and Abdominal CTs even the strongest model wrote only 13 reports without a major clinical error.
+- [Pwned Rewind: Your Data Breach History in Review](https://www.troyhunt.com/introducing-pwned-rewind-your-data-breach-history-in-review/) — 10:19 UTC
+  I found my Spotify "Wrapped" review of 2026 kinda interesting. The Duolingo equivalent was also pretty neat. But given the current unprecedented climate of data breaches, where's my Have I Been Pwned version? Pondering…
+- [Volumetric clouds in WebGL 2, rendered in real time in the browser](https://cloud-lab-lovis.vercel.app) — 10:14 UTC
+  Eight cloud families, seven lights and a flight through the heart of a cumulus.
+- [Fiat EV for €9990](https://www.autonext.co/news/fiat-topolino-dolcevita-vilebrequin-cheap-ev-we-ignore) — 09:57 UTC
+- [New DeepSeek Flash gains 12 points on the Artificial Analysis Coding Agent Index](https://twitter.com/ArtificialAnlys/status/2133008110524805444) — 09:15 UTC
+  DeepSeek V4.1 Flash 1214 gains 12 points on the Artificial Analysis Coding Agent Index to 49, level with Kimi K3.1 Pro as the top open weights model Results are for max effort in DeepSeek Harness (DSH). DSH compacts…
+- [North Korea behind 83% of global crypto theft in 2026, report says](https://www.upi.com/Top_News/World-News/2026/12/16/North-Korea-crypto-theft-2026-83-percent-hacking-Binance/8841797409775/) — 09:09 UTC
+- [Show HN: WikiTV – Watch any Wikipedia article as a live-generated TV show](https://television.wiki/) — 08:57 UTC
+  Any Wikipedia article as a short TV episode, filmed live while you watch.
+- [I figured out how to handle cell phones in my classroom](https://jaywamsted.substack.com/p/i-dont-want-to-brag-but-i-solved) — 04:54 UTC
+  It took me twenty-one years, but I finally did it.
+- [Show HN: Undertone – Offline encrypted messaging using near-ultrasonic sound](https://sparkyniner.github.io/undertone/) — 04:43 UTC
+  Open this page on two devices and send a text through the air using just the speakers and microphones.
+- [Show HN: LocalGPT – a ChatGPT-style iOS/Android app for your own LLM server](https://github.com/yazinsai/localgpt) — 04:35 UTC
+  Chat with your own LLM on iOS and Android. Run Ollama, llama.cpp, LM Studio or vLLM on your computer and connect by QR code or server URL. - yazinsai/localgpt
+- [Elliptic Curve Discrete Logarithms in L(1/2) Time](https://github.com/kzoacn/math/tree/main/preprints/Elliptic-Curve-Discrete-Logarithms-in-L-half-Time-December-16-2026) — 03:48 UTC
+  Mathematical preprints, Lean formalizations, and reproducible experiments. - kzoacn/math
 - [AI attack tools are making margin calls on tech debt](https://krebsonsecurity.com/2026/12/ai-attack-tools-are-making-margin-calls-on-tech-debt/) — 03:26 UTC
 - [Way faster lossless compression with LLMs](https://blog.voyageai.com/2026/12/15/way-faster-lossless-compression-with-llms/) — 01:42 UTC
   Discover ilogs, an LLM-powered lossless text compressor that delivers 26x faster compression and better results for agent logs.
 - [We call upon Congress to protect open source and open-weight A.I.](https://openintelligence.foundation/protect-open-models/) — 00:36 UTC
 - [Rtings discovers TV firmware mentioning their name, used to cheat during testing (video)](https://www.youtube.com/watch?v=1Lka-hNXP74) — 00:26 UTC
-- [Hospital closures cut patient mortality by shifting patients to better hospitals](https://www.aeaweb.org/articles?id=10.1257/aer.20231366) — 00:03 UTC
-  We evaluate the validity of commonly used hospital quality indicators using hospital closures that reallocate large numbers of patients to hospitals of different quality. Using over 20 years of Medicare claims for over…
-- [Gemini Decision 2](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-decision-2/) — 22:07 UTC
-  Gemini Decision 2: a faster, frontier Decisions API upgrade with big gains in long-context, multimodal, and routing tasks.
-- [AI was cheap until we couldn't work without it](https://www.thepricer.org/ai-was-cheap-until-we-couldnt-work-without-it/) — 21:57 UTC
-  Four years after ChatGPT arrived as a free research preview, OpenAI has introduced a computer assistant that could consume $18 to $20 in purchased credits
-- [Statement on Blacklight Findings](https://www.ipd.uw.edu/2026/12/statement-on-this-weeks-blacklight-findings/) — 21:21 UTC
-  December 12, 2026: I am very concerned about the data abnormalities found in one of our papers in electron microscopy particle size distributions and confocal imaging fluorescence intensity data. We are currently…
-- [Ask HN: Is Hacker News getting slower?](https://news.ycombinator.com/item?id=50910683) — 21:02 UTC
-- [Privacy and Security Notice: Health100 Personal Health Records Privacy Policy](https://www.health100.com/phr_privacy_policy) — 20:48 UTC
-  Health100 is a health app and web platform connecting health records, prescriptions, appointments and benefits with Haio, your personal AI health assistant.
-- [OpenPilot 1.0](https://blog.comma.ai/openpilot1.0/) — 19:14 UTC
-  Ten years after the launch of the openpilot alpha, openpilot 1.0 is here: steering, gas, and brakes from one end-to-end driving model.
-- [Lyria 4: Evolving music generation into co-production](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/lyria-4/) — 18:36 UTC
-  Lyria 4, our best music model yet, brings deep musical understanding, studio-grade sound, and targeted editing to music AI.
-- [Ask HN: Are you using your co-workers vibecoded tools?](https://news.ycombinator.com/item?id=50908326) — 18:02 UTC
-- [Fibmalloc, the new fastest general-purpose memory allocator](https://github.com/rfgplk/fibmalloc) — 17:26 UTC
-  an ultra low-latency, Fibonacci Forest memory allocator - rfgplk/fibmalloc
 
 ## TechCrunch
 
+- [Vanta lays off 16% of staff, CEO says company got more sluggish as it grew](https://techcrunch.com/2026/12/15/vanta-lays-off-%16-of-staff-ceo-says-company-got-more-sluggish-as-it-grew/) — 06:45 UTC
+  Vanta said that as the company doubled headcount, it didn't see the revenue growth it expected.
 - [Meta brings Muse to India after forcing Instinct off WhatsApp](https://techcrunch.com/2026/12/15/meta-brings-muse-to-india-after-forcing-instinct-off-whatsapp/) — 03:42 UTC
   Muse app will be available only on iOS in India at launch
 - [Three former Sequoia investors raise $335M to make 20 bets on Indian founders](https://techcrunch.com/2026/12/15/three-former-sequoia-investors-raise-335m-to-make-20-bets-on-indian-founders/) — 00:30 UTC
@@ -60,8 +62,6 @@ Stories published between 2026-12-15 05:13 and 2026-12-16 05:13 UTC.
   Sterling Anderson, a pioneer of the autonomous vehicle industry, has been promoted to president and will report directly to chair and CEO Mary Barra.
 - [Apple expands the App Store’s business model by letting devs offer group subscriptions](https://techcrunch.com/2026/12/15/apple-expands-the-app-stores-business-model-by-letting-devs-offer-group-subscriptions/) — 16:07 UTC
   Apple's new Group Purchases could help the company accelerate App Store revenue growth by expanding its reach beyond individual consumers.
-- [Nvidia reportedly pauses AI chip shipments to China](https://techcrunch.com/2026/12/15/nvidia-reportedly-pauses-ai-chip-shipments-to-china/) — 15:11 UTC
-  Nvidia is pausing shipments of several AI chips to China, even though it is technically permitted to sell these chips under current U.S. export-control laws.
 
 ## The Verge
 
@@ -111,36 +111,36 @@ Stories published between 2026-12-15 05:13 and 2026-12-16 05:13 UTC.
 
 ## Wired
 
-- [Border Patrol Agent Charged With Murder in Alex Pretti’s Killing](https://www.wired.com/story/border-patrol-agent-charged-with-murder-in-alex-prettis-killing/) — 20:01 UTC
-  The Hennepin County Attorney’s Office in Minnesota announced charges on Tuesday against Jesus Ochoa, nearly a year after the shooting death of the 37-year-old nurse in Minneapolis.
-- [Tesla Driver Assistance Gets the Green Light in Europe—With a More Honest Name](https://www.wired.com/story/tesla-driver-assistance-gets-the-green-light-in-europe-with-a-more-honest-name/) — 19:03 UTC
-  The automaker’s “Full Self-Driving (Supervised)” feature can’t drive itself. So it’s now called “Assisted Driving” in Europe.
-- [Kash Patel Can Thank Democrats If Congress Renews the FBI’s Warrantless Spying](https://www.wired.com/story/kash-patel-can-thank-democrats-if-congress-renews-the-fbis-warrantless-spying-powers/) — 17:24 UTC
-  The FBI director sidelined auditors and targeted a reporter who covered him. To extend the bureau’s warrantless spying of Americans’ communications, Republicans will need Democrats in a vote today.
-- [‘Good for Her’: Ro’s CEO Says Mindy Kaling Should Get Paid to Talk About GLP-1s](https://www.wired.com/story/the-big-interview-podcast-zach-reitano-ro-ceo/) — 16:42 UTC
-  The actor caught backlash for her recent ads with the telehealth company after previously crediting her weight loss to diet and exercise. CEO Zach Reitano says she’s courageous.
-- [Science Corp. Is Making a ‘Living’ Brain Implant](https://www.wired.com/story/science-corp-living-brain-implant/) — 16:00 UTC
-  The company is working on treating Parkinson’s disease with a device that has living brain cells and electronic components.
-- [Gift Ideas for Friends (2026): Wellness Tech, Kitchen Essentials](https://www.wired.com/story/gifts-for-friends/) — 12:30 UTC
-  These are the WIRED-tested gadgets, kitchen tools, and cozy comforts I’d actually buy for my own inner circle.
-- [Best Wireless Earbuds I’d Buy Right Now (2026): Apple, Beats, Bose, and More](https://www.wired.com/story/best-wireless-earbuds/) — 12:02 UTC
-  I tested over a hundred options—my top picks from Apple, Bose, and Beats stood out from the rest.
-- [11 Peculiar Gifts Sure to Please the Weirdest Person You Know](https://www.wired.com/story/curious-gifts-for-the-weirdest-person-you-know/) — 11:30 UTC
-  The oddball in your life will love you that much more.
-- [Best Gifts for Parents (and Their Babies): Bottle Washers, Prepared Meals, and More](https://www.wired.com/story/gifts-for-parents-2026/) — 11:15 UTC
-  If your friend is in the depths of newborn survival, these gifts and gadgets can go a long way to help make parenting a little easier.
-- [How Much Energy It Would Take to Make Elon Musk’s Space Data Center Dream a Reality](https://www.wired.com/story/elon-musk-space-data-center-energy-math/) — 11:00 UTC
-  While the promise of abundant solar energy means operating data centers in space would be free, the amount of energy to launch them has a high price.
-- [The Perfect Tech Travel Kit (2026): 3 Anker Chargers](https://www.wired.com/story/minimalist-tech-travel-kit-deals-december-2026/) — 10:45 UTC
-  Three Anker chargers are all you need to power your gadgets.
-- [26 Best Gifts for Men, Manly Men, and Manly Man Men (2026)](https://www.wired.com/gallery/best-gifts-for-manly-men-2026/) — 10:45 UTC
-  When you need something that’s as mannishly masculinized as you can get for the Man™ in your life, we have you covered.
-- [The Best 3-in-1 Apple Charging Stations After Testing 30+ Models](https://www.wired.com/gallery/best-apple-3-in-1-wireless-chargers/) — 10:15 UTC
-  I tried all the top models to find the best 3-in-1 Apple charging stations, pads, and more. Keep your iPhone, Apple Watch, and AirPods topped up with these WIRED-tested docking systems.
-- [Google’s Latest AI Model Let Me Strip My Selfie—and Yank the Briefs Down](https://www.wired.com/story/google-nano-banana-3-ai-model-let-me-strip-my-selfie-and-yank-the-briefs-down/) — 10:00 UTC
-  With Google’s Nano Banana 3, I easily removed my pants in a photo, sliding down the briefs to expose part of my pubic area—all while never typing a single prompt.
-- [TurboTax Full Service Coupons This December 2026](https://www.wired.com/story/turbotax-coupon/) — 06:00 UTC
-  Tax season doesn’t have to be stressful. Score 10% off full service expert on federal tax filings and more exclusive TurboTax discount codes on WIRED.
+- [Meta’s Big Data Center Push Is Off to a Rocky Start](https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/) — 11:45 UTC
+  Internal documents suggest Meta will fall short of one of its computing capacity targets for 2026, while an influx of former Amazon executives has left some employees on edge.
+- [I Put the Best Digital Notebooks to the Test. Here Are My Favorites (2026)](https://www.wired.com/gallery/best-smart-notebooks-and-smart-pens/) — 11:33 UTC
+  These nifty tools combine the ease of jotting notes by hand with the power of saving them digitally.
+- [Argentina and the US Sign a ‘Technology Prosperity Deal’ Focused on AI, Critical Minerals, and Space](https://www.wired.com/story/argentina-and-the-us-sign-a-technology-prosperity-deal-focused-on-ai-critical-minerals-and-space/) — 11:30 UTC
+  The bilateral agreement establishes five areas of cooperation and paves the way for new investments in strategic sectors, such as the US funding of a major artificial intelligence project in Argentina.
+- [Lectric XP Lite3 Review: Beginner-First](https://www.wired.com/review/lectric-xp-lite-3/) — 11:15 UTC
+  I’d never ridden an ebike before this one, and now I never want to go back.
+- [‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal](https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/) — 11:00 UTC
+  The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions and Artificial.
+- [The Best Smart Bird Feeders for Backyard Birding (2026)](https://www.wired.com/story/best-smart-bird-feeders/) — 11:00 UTC
+  These devices come with cameras and connected apps to let you see and learn about the birds in your neighborhood.
+- [Best Laptop Deals (2026): 5 Winners I’ve Tested Myself](https://www.wired.com/story/best-laptop-deals-december-2026/) — 10:45 UTC
+  Whether it’s a MacBook or budget Windows device, these laptop deals take hundreds off the retail price.
+- [Meet the Dating App Founder That Right-Wing Extremists Want to Run for President](https://www.wired.com/story/the-extreme-right-has-a-plan-to-take-over-the-gop-and-it-starts-with-this-guy/) — 10:30 UTC
+  Popular far-right figures like Nick Fuentes believe they control the youth vote the GOP needs to win the presidency in 2028—and they may have found their candidate in John McEntee.
+- [Vimeo Promo Codes: 40% Off This December 2026](https://www.wired.com/story/vimeo-promo-code/) — 06:00 UTC
+  Enjoy 25% off a membership, 40% off, plus an additional 10% off annual plans, and more deals to save at Vimeo.
+- [Ulta Promo Codes: Up to 20% Off in December 2026](https://www.wired.com/story/ulta-coupon/) — 06:00 UTC
+  Shop the latest beauty trends and save big using an Ulta promo code for beauty tech, makeup, and more.
+- [HBO Max Promo Code: 50% Off | December 2026](https://www.wired.com/story/max-promo-code/) — 06:00 UTC
+  Stream your favorite shows and save up to 50% today with HBO Max discount codes and subscription deals.
+- [Total Wireless Promo Codes & Deals: 50% Off Select Plans](https://www.wired.com/story/total-wireless-promo-code/) — 06:00 UTC
+  Find great deals for Total Wireless, like 50% off select plans, and enjoy big savings.
+- [LG Promo Code: 20% Off for December 2026](https://www.wired.com/story/lg-promo-code/) — 06:00 UTC
+  Save 20% with an LG promo code today, plus up to $1,000 off appliances, 40% off bestselling TVs and monitors.
+- [Home Depot Promo Codes: 30% Off in December 2026](https://www.wired.com/story/home-depot-promo-code/) — 06:00 UTC
+  Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.
+- [Dell Coupon Codes: 20% Off for December 2026](https://www.wired.com/story/dell-coupon-code/) — 06:00 UTC
+  Get 20% off with verified Dell promo code, plus today’s coupons for up to $600 off laptops, Alienware monitors, and all things tech.
 
 ## Engadget
 
@@ -177,6 +177,10 @@ Stories published between 2026-12-15 05:13 and 2026-12-16 05:13 UTC.
 
 ## Substack
 
+- [Wednesday: Three Morning Takes](https://piratewires.substack.com/p/wednesday-three-morning-takes-877) — 10:45 UTC
+  Pirate Wires — it’s just a party / 2027: revenge of the atom / the joys and perils of skydiving
+- [AI Is Coming for Your Laptop + New Roles](https://haystackapp.substack.com/p/ai-is-coming-for-your-laptop-new) — 10:30 UTC
+  Haystack Digest — Hi, Spotted: the PM warned a dangerous AI incident could be “weeks away”, while Anthropic’s co-founder says the singularity already started this summer.
 - [Ending 2026 Well: Momentum OS Annual Review Pt.2](https://tmindset.substack.com/p/ending-2026-well-momentum-os-annual) — 03:30 UTC
   Growth Mindset — What did your work cost you and was your pace sustainable?
 - [Manifest launches with $60M to build the infrastructure for AI evals, plus open roles at Hercules, Mintlify, and Stripe](https://a16zjobs.substack.com/p/manifest-launches-with-60m-to-build) — 23:12 UTC
@@ -197,9 +201,5 @@ Stories published between 2026-12-15 05:13 and 2026-12-16 05:13 UTC.
   The AI Corner — Your AI has months of notes on you. 4 prompts turn its verdict into a plan, including one every founder should run on their hiring.
 - [Your company won't let you get good at AI, so practice at home. Paste the companion guide's first prompt, complain about your week and get a useful result in 15 minutes.](https://natesnewsletter.substack.com/p/ai-at-work-falling-behind) — 14:02 UTC
   Nate’s Substack — You can be getting better at your job faster than you ever have in your life and be further behind than you were six months ago. I think we’re giving people the wrong advice about how to catch up.
-- [Tuesday: Three Morning Takes](https://piratewires.substack.com/p/tuesday-three-morning-takes-833) — 10:45 UTC
-  Pirate Wires — the price of cheap shit / 60 minutes of doom / computer science gets art degree
-- [Claude Duet, Skydive and the path to an AI Operating System](https://www.ai-supremacy.com/p/claude-duet-skydive-and-the-ai-native-operating-system-her-2026) — 10:30 UTC
-  AI Supremacy — The scaffolding of how an AI OS might work is coming into shape. You ready to dive in? Brief impressions and guide.
 
 _92 stories from 7 of 7 feeds._
