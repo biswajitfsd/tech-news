@@ -1,6 +1,6 @@
 # Tech News — 2026-12-17
 
-Stories published between 2026-12-16 05:42 and 2026-12-17 05:42 UTC.
+Stories published between 2026-12-16 06:14 and 2026-12-17 06:14 UTC.
 
 ## Hacker News
 
@@ -103,6 +103,14 @@ Stories published between 2026-12-16 05:42 and 2026-12-17 05:42 UTC.
 
 ## Wired
 
+- [Home Depot Promo Codes: 30% Off in December 2026](https://www.wired.com/story/home-depot-promo-code/) — 06:00 UTC
+  Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.
+- [Pura Promo Codes: $20 Off December 2026](https://www.wired.com/story/pura-promo-code/) — 06:00 UTC
+  Enhance your home's ambiance for less with active Pura promo codes. Find savings on smart diffusers, exclusive scents, and subscribe & save offers.
+- [Dermstore Coupons: 25% Off for December 2026](https://www.wired.com/story/dermstore-promo-code/) — 06:00 UTC
+  Score major savings on premium skincare, hair care, and cosmetics with these verified Dermstore discount codes and rewards offers.
+- [ABT Promo Codes & Discounts for December 2026](https://www.wired.com/story/abt-promo-code/) — 06:00 UTC
+  Learn how to maximize your savings on major appliances, electronics, and mattresses using verified ABT discount codes, rebates, and special coupons, and save up to $1,200 in December 2026.
 - [My AI Agents Are Starting to Anticipate My Needs, and I’m Scared](https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/) — 20:45 UTC
   AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.
 - [Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA](https://www.wired.com/story/parents-fighting-for-coverage-of-mysterious-conditions-have-found-an-ally-in-maha/) — 13:57 UTC
@@ -125,14 +133,6 @@ Stories published between 2026-12-16 05:42 and 2026-12-17 05:42 UTC.
   Whether it’s a MacBook or budget Windows device, these laptop deals take hundreds off the retail price.
 - [The Extreme Right Has a Plan to Take Over the GOP—and It Starts With This Guy](https://www.wired.com/story/the-extreme-right-has-a-plan-to-take-over-the-gop-and-it-starts-with-this-guy/) — 10:30 UTC
   John McEntee, a former Trump aide who founded a conservative Christian dating app funded by Peter Thiel, ticks all the boxes to be the white nationalists’ preferred presidential candidate.
-- [Vimeo Promo Codes: 40% Off This December 2026](https://www.wired.com/story/vimeo-promo-code/) — 06:00 UTC
-  Enjoy 25% off a membership, 40% off, plus an additional 10% off annual plans, and more deals to save at Vimeo.
-- [HBO Max Promo Code: 50% Off | December 2026](https://www.wired.com/story/max-promo-code/) — 06:00 UTC
-  Stream your favorite shows and save up to 50% today with HBO Max discount codes and subscription deals.
-- [Mountain Hardwear Coupon Code 15% Off December 2026](https://www.wired.com/story/mountain-hardwear-promo-codes/) — 06:00 UTC
-  High-performance mountaineering and hiking apparel doesn't have to break the bank.
-- [Therabody Promo Codes: 15% Off December 2026](https://www.wired.com/story/therabody-promo-code/) — 06:00 UTC
-  Save on the science-backed devices you’ve been eyeing with 15% off Theragun discount code and 30% off other great deals.
 
 ## Engadget
 
