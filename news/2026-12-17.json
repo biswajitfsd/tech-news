@@ -1,0 +1,707 @@
+{
+ "date": "2026-12-17",
+ "generated": "2026-12-17T05:42:27Z",
+ "window_start": "2026-12-16T05:42:27Z",
+ "sections": [
+  {
+   "source": "Hacker News",
+   "stories": [
+    {
+     "title": "Condemn Alpöge and Anthropic's anti-scientific behavior",
+     "link": "https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/",
+     "comments": "https://news.ycombinator.com/item?id=50930674",
+     "date": "2026-12-17T04:20:49Z",
+     "description": "An open call to the mathematical community to Condemn Alpöge and Anthropic’s anti-scientific behavior.",
+     "image": "https://proofsandprompts.com/wp-content/uploads/2026/12/image-0b223265.png"
+    },
+    {
+     "title": "A woman buried in France 23k years ago carried Siberian DNA",
+     "link": "https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635",
+     "comments": "https://news.ycombinator.com/item?id=50929378",
+     "date": "2026-12-17T01:49:38Z",
+     "description": "The result showed that disparate populations of humans mixed at the height of the ice age.",
+     "image": "https://images.theconversation.com/files/777837/original/file-20261210-62-dcp9xy.jpg?ixlib=rb-4.1.1&rect=0%2C1170%2C8192%2C4096&q=45&auto=format&w=1356&h=668&fit=crop"
+    },
+    {
+     "title": "PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'",
+     "link": "https://www.pgbouncer.org/changelog.html#pgbouncer-126x",
+     "comments": "https://news.ycombinator.com/item?id=50928992",
+     "date": "2026-12-17T01:12:08Z",
+     "description": "",
+     "image": ""
+    },
+    {
+     "title": "Linux privilege escalation on every kernel from v4.20",
+     "link": "https://seclists.org/oss-sec/2026/q4/1214",
+     "comments": "https://news.ycombinator.com/item?id=50928210",
+     "date": "2026-12-17T00:04:32Z",
+     "description": "",
+     "image": "https://seclists.org/images/oss-sec-img.png"
+    },
+    {
+     "title": "CU scientists discover first new land mammal from the US in 8 decades",
+     "link": "https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades",
+     "comments": "https://news.ycombinator.com/item?id=50927987",
+     "date": "2026-12-16T23:45:36Z",
+     "description": "The identification of a new shrew species in southwestern Colorado suggests that other previously unknown mammal species may still await discovery.",
+     "image": "https://www.colorado.edu/today/sites/default/files/2026-11/45646963094_2fd73c8ae2_o.jpg"
+    },
+    {
+     "title": "Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving",
+     "link": "https://news.ycombinator.com/item?id=50927980",
+     "comments": "https://news.ycombinator.com/item?id=50927980",
+     "date": "2026-12-16T23:44:46Z",
+     "description": "",
+     "image": ""
+    },
+    {
+     "title": "I don't want your goddamn Claude output",
+     "link": "https://news.ycombinator.com/item?id=50927814",
+     "comments": "https://news.ycombinator.com/item?id=50927814",
+     "date": "2026-12-16T23:28:40Z",
+     "description": "",
+     "image": ""
+    },
+    {
+     "title": "Show HN: I'm 80 and built a wisdom playground with AI",
+     "link": "https://wisdomtable.ai/",
+     "comments": "https://news.ycombinator.com/item?id=50927560",
+     "date": "2026-12-16T23:02:25Z",
+     "description": "A playground for life's big questions, with history's wisest minds. Ask anything, free.",
+     "image": "https://wisdomtable.ai/og-image-v2.png"
+    },
+    {
+     "title": "Windscribe Is Leaving Canada",
+     "link": "https://windscribe.com/blog/windscribe-is-leaving-canada/",
+     "comments": "https://news.ycombinator.com/item?id=50926931",
+     "date": "2026-12-16T22:05:48Z",
+     "description": "After nearly 11 years in Canada, Windscribe is leaving. Bill C-22 is now law, and staying would mean weakening the privacy protections our users rely on.",
+     "image": "https://windscribe.com/blog/content/images/size/w1200/2026/12/Thumbs-Up-Robot-with-Toronto-Skyline.png"
+    },
+    {
+     "title": "Muse Ember 1.1",
+     "link": "https://dev.meta.ai/models/muse-ember",
+     "comments": "https://news.ycombinator.com/item?id=50925648",
+     "date": "2026-12-16T20:31:53Z",
+     "description": "Built for high-volume agentic workflow execution, from coding subtasks and tool calls to document summarization and extraction.",
+     "image": "https://dev.meta.ai/social/og-build-with-muse.png"
+    },
+    {
+     "title": "Gemini Live 1 and Gemini Live Duplex 1",
+     "link": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+     "comments": "https://news.ycombinator.com/item?id=50925298",
+     "date": "2026-12-16T20:07:25Z",
+     "description": "Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.",
+     "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/gemini-live-duplex-1-and-gemini-live-1-bundle.width-1300_xoCI79j.png"
+    },
+    {
+     "title": "Own Your Phone",
+     "link": "https://www.ownyourphone.org/",
+     "comments": "https://news.ycombinator.com/item?id=50925154",
+     "date": "2026-12-16T19:58:25Z",
+     "description": "Bank, public services and identity applications are excluding non-factory systems, restricting how we can use OUR phone",
+     "image": "https://www.ownyourphone.org/hero-phone.png"
+    },
+    {
+     "title": "Upcoming Critical PHP Security Release",
+     "link": "https://www.php.net/archive/2026.php",
+     "comments": "https://news.ycombinator.com/item?id=50925121",
+     "date": "2026-12-16T19:56:01Z",
+     "description": "PHP is a popular general-purpose scripting language that powers everything from your blog to the most popular websites in the world.",
+     "image": "https://www.php.net/images/meta-image.png"
+    },
+    {
+     "title": "Xorg-Server 26.1.0",
+     "link": "https://lists.x.org/archives/xorg-announce/2026-December/003775.html",
+     "comments": "https://news.ycombinator.com/item?id=50925118",
+     "date": "2026-12-16T19:55:58Z",
+     "description": "",
+     "image": ""
+    },
+    {
+     "title": "Tapping Don't Allow did not stop an app from accessing camera in iOS",
+     "link": "https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/",
+     "comments": "https://news.ycombinator.com/item?id=50924548",
+     "date": "2026-12-16T19:19:40Z",
+     "description": "An app the user had refused the camera got live camera frames anyway. It sent the sourceToken of a camera source made for Apple's Measure app, and the camera daemon used Measure's permission.",
+     "image": "https://dbg.re/og/base_hu_1dbc2fedc377cce6.png"
+    }
+   ]
+  },
+  {
+   "source": "TechCrunch",
+   "stories": [
+    {
+     "title": "How Higgsfield built a fast-growing business around AI video",
+     "link": "https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/",
+     "comments": "",
+     "date": "2026-12-17T04:53:24Z",
+     "description": "Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/01/Higgsfield-AI-generated-image-of-woman-with-lightening-eyes.png?resize=1200,760"
+    },
+    {
+     "title": "Apple’s Vision Pro “feels like a dead product” to its own retail staff",
+     "link": "https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/",
+     "comments": "",
+     "date": "2026-12-17T01:25:21Z",
+     "description": "Only 3 of Apple's 269 stores still bother stocking the Vision Pro.",
+     "image": "https://techcrunch.com/wp-content/uploads/2025/10/Apple-Vision-Pro-M5-and-R1-chips-251015_big.jpg.large_2x.jpg?w=1200"
+    },
+    {
+     "title": "Meta’s Muse can now make images and videos, so brace for holiday AI slop",
+     "link": "https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/",
+     "comments": "",
+     "date": "2026-12-17T01:09:22Z",
+     "description": "Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/09/muse-ai-meta.jpg?w=1200"
+    },
+    {
+     "title": "Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive",
+     "link": "https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/",
+     "comments": "",
+     "date": "2026-12-17T00:21:58Z",
+     "description": "Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their…",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/08/sam-altman-dario-amodei-split-screen.jpeg?w=1021"
+    },
+    {
+     "title": "Fintech VC Ribbit Capital eyes $1.5B across 3 new funds",
+     "link": "https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/",
+     "comments": "",
+     "date": "2026-12-16T22:40:04Z",
+     "description": "Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.",
+     "image": "https://techcrunch.com/wp-content/uploads/2018/09/fullsizeoutput_5.jpeg?resize=1200,1108"
+    },
+    {
+     "title": "Tesla kicks off regulatory push to bring robotaxi service to California",
+     "link": "https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/",
+     "comments": "",
+     "date": "2026-12-16T22:30:49Z",
+     "description": "Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/04/tesla-getty.jpg?resize=1200,801"
+    },
+    {
+     "title": "Google launches Titanium, its first dedicated frontier cyber model",
+     "link": "https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/",
+     "comments": "",
+     "date": "2026-12-16T22:01:11Z",
+     "description": "Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/06/gemini-app-GettyImages-2276204472.jpg?w=1024"
+    },
+    {
+     "title": "Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X",
+     "link": "https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/",
+     "comments": "",
+     "date": "2026-12-16T21:51:20Z",
+     "description": "Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/The-Factory-RLS.jpg?resize=1200,800"
+    },
+    {
+     "title": "State AGs say they don’t need new laws to rein in frontier AI",
+     "link": "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/",
+     "comments": "",
+     "date": "2026-12-16T20:48:54Z",
+     "description": "Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/prateek-katyal-_YzGQvASeMk-unsplash.jpg?resize=1200,692"
+    },
+    {
+     "title": "UC Berkeley professor launches platform to help academics protect and publish their work in the AI age",
+     "link": "https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/",
+     "comments": "",
+     "date": "2026-12-16T20:40:08Z",
+     "description": "Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Valency-founder-Joshua-Bloom.jpg?resize=1200,916"
+    },
+    {
+     "title": "The unfolding Jensen Huang scandal: a timeline",
+     "link": "https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/",
+     "comments": "",
+     "date": "2026-12-16T20:40:00Z",
+     "description": "Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.",
+     "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-2205754389.jpg?w=1024"
+    },
+    {
+     "title": "Muse arrives on Meta AI glasses in the US",
+     "link": "https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/",
+     "comments": "",
+     "date": "2026-12-16T20:38:07Z",
+     "description": "The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/09/mark-zuckerberg-ray-bans.png?resize=1200,653"
+    },
+    {
+     "title": "Making embarrassing home videos is fun again, thanks to this mini camcorder",
+     "link": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/",
+     "comments": "",
+     "date": "2026-12-16T20:22:00Z",
+     "description": "The CS-8 Mini, Camp Snap’s latest camcorder, makes retro home videos feel cool again.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/CSMini_Studio-4-1.jpg?w=1200"
+    },
+    {
+     "title": "Cyera, a cybersecurity startup focused on agent safety, raises $1B",
+     "link": "https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/",
+     "comments": "",
+     "date": "2026-12-16T19:13:34Z",
+     "description": "Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/10/php-web-bug-padlock-2300746159.jpg?resize=1200,800"
+    },
+    {
+     "title": "Cognition acquires Zellic, its second cyber acquisition in as many months",
+     "link": "https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/",
+     "comments": "",
+     "date": "2026-12-16T18:00:00Z",
+     "description": "The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.",
+     "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-16-at-12.38.12-PM.jpg?resize=1200,809"
+    }
+   ]
+  },
+  {
+   "source": "The Verge",
+   "stories": [
+    {
+     "title": "This compact 45W power bank with two built-in cables is down to $30",
+     "link": "https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale",
+     "comments": "",
+     "date": "2026-12-16T20:30:00Z",
+     "description": "Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Baseus-PicoGo-AR11-45W-10000mAh-Portable-Charger-Press-Image.jpg.webp?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "Apple Vision Pro availability has reportedly dried up at most of Apple’s stores",
+     "link": "https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply",
+     "comments": "",
+     "date": "2026-12-16T20:21:56Z",
+     "description": "The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be \"scaling back\" and turning its attention to smart glasses instead. Apple was rumored to have…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25255195/246965_vision_pro_VPavic_0034.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "Alexa is coming to the Amazon Photos app",
+     "link": "https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search",
+     "comments": "",
+     "date": "2026-12-16T20:06:29Z",
+     "description": "One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/alexaphotos.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "Avengers: Doomsday is the quintessential Marvel disappointment",
+     "link": "https://www.theverge.com/entertainment/1057402/avengers-doomsday-review",
+     "comments": "",
+     "date": "2026-12-16T19:45:40Z",
+     "description": "One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/XFT2760_comp_ILM_v0008.1027.jpg?quality=90&strip=all&crop=8.0325012207031,7.0143745936492,91.967498779297,92.985625406351"
+    },
+    {
+     "title": "I tested several cases for the Switch 2 and these are the best",
+     "link": "https://www.theverge.com/reviews/691319/best-switch-2-cases",
+     "comments": "",
+     "date": "2026-12-16T18:31:40Z",
+     "description": "You might find it kind of sad to put your hard-earned Switch 2 into a protective case. To me, it’s freeing. Sure, it can take away from the slick design. But using a case relieves me of worrying that the console will…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/257824_buying_guide_switch_2_case_CVirginia3.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "You can talk to Muse on Meta’s AI smart glasses now",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse",
+     "comments": "",
+     "date": "2026-12-16T18:30:00Z",
+     "description": "Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "Google scraps plan to force schools to allow AI summaries to use search",
+     "link": "https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc",
+     "comments": "",
+     "date": "2026-12-16T18:20:59Z",
+     "description": "Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/STK483_EDUCATION_D.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "Even Apple can’t make ‘health age’ a good idea",
+     "link": "https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app",
+     "comments": "",
+     "date": "2026-12-16T18:00:00Z",
+     "description": "This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. This is the last Optimizer for…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/healthage.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "Here are our favorite on-sale gifts that will arrive in time for Christmas",
+     "link": "https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026",
+     "comments": "",
+     "date": "2026-12-16T17:26:06Z",
+     "description": "With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/09/257943_Airpods_Pro3_AKrales_0103.jpg?quality=90&strip=all&crop=0,0,100,100"
+    },
+    {
+     "title": "OpenAI thinks AI agents need to get simpler",
+     "link": "https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview",
+     "comments": "",
+     "date": "2026-12-16T16:33:19Z",
+     "description": "Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most…",
+     "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STK155_OPEN_AI_CVirginia_2_A.jpg?quality=90&strip=all&crop=0,0,100,100"
+    }
+   ]
+  },
+  {
+   "source": "Ars Technica",
+   "stories": [
+    {
+     "title": "LG TV firmware suggests performance tuned for reviews site, not real-life content",
+     "link": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/",
+     "comments": "https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/#comments",
+     "date": "2026-12-16T19:46:55Z",
+     "description": "LG explains why its TV firmware mentions reviews-site \"RTINGS.\"",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/01/OLED-EVO_01-1152x648.jpg"
+    },
+    {
+     "title": "Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools",
+     "link": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/",
+     "comments": "https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/#comments",
+     "date": "2026-12-16T18:47:34Z",
+     "description": "US tech firms found Russian recruiters using their AI and social media tools.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Russian-military-recruitment-ad-1152x648.jpg"
+    },
+    {
+     "title": "Google’s hard stance on AI search in schools just cost it $1 billion",
+     "link": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/",
+     "comments": "https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/#comments",
+     "date": "2026-12-16T17:49:10Z",
+     "description": "FTC gets Google to cave to parents’ demands on AI search in schools.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/11/Win-win-1152x648.jpeg"
+    },
+    {
+     "title": "China says Donald Trump and Xi Jinping agreed to \"cooperate\" on chips",
+     "link": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/",
+     "comments": "https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/#comments",
+     "date": "2026-12-16T15:14:56Z",
+     "description": "US president offered to export more semiconductors despite scrutiny over Nvidia scandal.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2309936432-1152x648.jpg"
+    },
+    {
+     "title": "Everyone's pivoting to military space—except this deep space startup",
+     "link": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/",
+     "comments": "https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/#comments",
+     "date": "2026-12-16T14:43:16Z",
+     "description": "Can one build a profitable space company whose primary purpose is space exploration?",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Lore_Mars-1_flyby_highres2-1152x648.jpeg"
+    },
+    {
+     "title": "ChatGPT helped a man fight Airbnb. But his use of AI could cost him.",
+     "link": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/",
+     "comments": "https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/#comments",
+     "date": "2026-12-16T12:15:53Z",
+     "description": "Kansas man fighting Airbnb faces sanctions over his AI use.",
+     "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/gavel-circuit-1152x648.jpg"
+    }
+   ]
+  },
+  {
+   "source": "Wired",
+   "stories": [
+    {
+     "title": "My AI Agents Are Starting to Anticipate My Needs, and I’m Scared",
+     "link": "https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/",
+     "comments": "",
+     "date": "2026-12-16T20:45:00Z",
+     "description": "AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.",
+     "image": "https://media.wired.com/photos/6b20656f1ac77be7227050c9/master/pass/AI-Lab-My-AI-Agents-Starting-to-Anticipate-My-Needs-Business.jpg"
+    },
+    {
+     "title": "Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA",
+     "link": "https://www.wired.com/story/parents-fighting-for-coverage-of-mysterious-conditions-have-found-an-ally-in-maha/",
+     "comments": "",
+     "date": "2026-12-16T13:57:42Z",
+     "description": "Families pushing for insurance coverage for hard-to-diagnose or obscure illnesses are gaining traction in statehouses and in the Trump administration. But the help only goes so far.",
+     "image": "https://media.wired.com/photos/6b21b0ba7d30d59ca31ad932/master/pass/Steil-01.jpg"
+    },
+    {
+     "title": "Geneva Will Provide Cocaine Vapes to People Addicted to Crack",
+     "link": "https://www.wired.com/story/geneva-will-give-vaporized-cocaine-to-people-addicted-to-crack/",
+     "comments": "",
+     "date": "2026-12-16T12:00:00Z",
+     "description": "The Swiss city will allow people to use e-cigarettes containing pharmaceutical-grade cocaine under supervision as part of a yearlong study.",
+     "image": "https://media.wired.com/photos/6b197002e2b53b487994ffdf/master/pass/120726_Cocaine-to-crack-users%204.jpg"
+    },
+    {
+     "title": "Meta’s Big Data Center Push Is Off to a Rocky Start",
+     "link": "https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/",
+     "comments": "",
+     "date": "2026-12-16T11:45:00Z",
+     "description": "Internal documents suggested Meta will fall short of one computing capacity target for 2026, while an influx of former Amazon executives has left some employees on edge. The company says it’s still on track.",
+     "image": "https://media.wired.com/photos/6b226c8de1d46fefaa27039a/master/pass/GettyImages-2290400797.jpg"
+    },
+    {
+     "title": "I Put the Best Digital Notebooks to the Test. Here Are My Favorites (2026)",
+     "link": "https://www.wired.com/gallery/best-smart-notebooks-and-smart-pens/",
+     "comments": "",
+     "date": "2026-12-16T11:33:00Z",
+     "description": "These nifty tools combine the ease of jotting notes by hand with the power of saving them digitally.",
+     "image": "https://media.wired.com/photos/6af78dee04380d6fbf425df6/master/pass/The-Best-Digital-Notebooks-and-Smart-Pens.jpg"
+    },
+    {
+     "title": "Argentina and the US Sign a ‘Technology Prosperity Deal’ Focused on AI, Critical Minerals, and Space",
+     "link": "https://www.wired.com/story/argentina-and-the-us-sign-a-technology-prosperity-deal-focused-on-ai-critical-minerals-and-space/",
+     "comments": "",
+     "date": "2026-12-16T11:30:00Z",
+     "description": "The bilateral agreement establishes five areas of cooperation and paves the way for new investments in strategic sectors, such as the US funding of a major artificial intelligence project in Argentina.",
+     "image": "https://media.wired.com/photos/6b21a565e4dfde8c646d6fa9/master/pass/mileipacto.jpg"
+    },
+    {
+     "title": "Lectric XP Lite3 Review: Beginner-First",
+     "link": "https://www.wired.com/review/lectric-xp-lite-3/",
+     "comments": "",
+     "date": "2026-12-16T11:15:00Z",
+     "description": "I’d never ridden an ebike before this one, and now I never want to go back.",
+     "image": "https://media.wired.com/photos/6b222c0bb95f6c5e9e037366/master/pass/Review--Lectric-XP-Lite3.jpg"
+    },
+    {
+     "title": "‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal",
+     "link": "https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/",
+     "comments": "",
+     "date": "2026-12-16T11:00:00Z",
+     "description": "The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.",
+     "image": "https://media.wired.com/photos/6b21d7ad870c429530d98523/master/pass/WATT_MiraMurati_2537.jpg"
+    },
+    {
+     "title": "The Best Smart Bird Feeders for Backyard Birding (2026)",
+     "link": "https://www.wired.com/story/best-smart-bird-feeders/",
+     "comments": "",
+     "date": "2026-12-16T11:00:00Z",
+     "description": "These devices come with cameras and connected apps to let you see and learn about the birds in your neighborhood.",
+     "image": "https://media.wired.com/photos/69ebdf79c2561fc92a314957/master/pass/The-Best-Smart-Bird-Feeders-for-Backyard-Birding.jpg"
+    },
+    {
+     "title": "Best Laptop Deals (2026): 5 Winners I’ve Tested Myself",
+     "link": "https://www.wired.com/story/best-laptop-deals-december-2026/",
+     "comments": "",
+     "date": "2026-12-16T10:45:00Z",
+     "description": "Whether it’s a MacBook or budget Windows device, these laptop deals take hundreds off the retail price.",
+     "image": "https://media.wired.com/photos/6b21e263fbfc5301003c99c2/master/pass/The-Best-Laptop-Deals-on-Some-of-My-Favorites-Right-Now.jpg"
+    },
+    {
+     "title": "The Extreme Right Has a Plan to Take Over the GOP—and It Starts With This Guy",
+     "link": "https://www.wired.com/story/the-extreme-right-has-a-plan-to-take-over-the-gop-and-it-starts-with-this-guy/",
+     "comments": "",
+     "date": "2026-12-16T10:30:00Z",
+     "description": "John McEntee, a former Trump aide who founded a conservative Christian dating app funded by Peter Thiel, ticks all the boxes to be the white nationalists’ preferred presidential candidate.",
+     "image": "https://media.wired.com/photos/6b1c4e9c96c09ac72e38f117/master/pass/GettyImages-1230087022.jpg"
+    },
+    {
+     "title": "Vimeo Promo Codes: 40% Off This December 2026",
+     "link": "https://www.wired.com/story/vimeo-promo-code/",
+     "comments": "",
+     "date": "2026-12-16T06:00:00Z",
+     "description": "Enjoy 25% off a membership, 40% off, plus an additional 10% off annual plans, and more deals to save at Vimeo.",
+     "image": "https://media.wired.com/photos/67b63b985c0507c1bb18ab66/master/pass/WIRED-Coupons-R2_14.png"
+    },
+    {
+     "title": "HBO Max Promo Code: 50% Off | December 2026",
+     "link": "https://www.wired.com/story/max-promo-code/",
+     "comments": "",
+     "date": "2026-12-16T06:00:00Z",
+     "description": "Stream your favorite shows and save up to 50% today with HBO Max discount codes and subscription deals.",
+     "image": "https://media.wired.com/photos/66ea076ee8502211cd1d9a42/master/pass/WIRED-Coupons-13.jpg"
+    },
+    {
+     "title": "Mountain Hardwear Coupon Code 15% Off December 2026",
+     "link": "https://www.wired.com/story/mountain-hardwear-promo-codes/",
+     "comments": "",
+     "date": "2026-12-16T06:00:00Z",
+     "description": "High-performance mountaineering and hiking apparel doesn't have to break the bank.",
+     "image": "https://media.wired.com/photos/66ea07715f7a3326e9fe7ca3/master/pass/WIRED-Coupons-5.jpg"
+    },
+    {
+     "title": "Therabody Promo Codes: 15% Off December 2026",
+     "link": "https://www.wired.com/story/therabody-promo-code/",
+     "comments": "",
+     "date": "2026-12-16T06:00:00Z",
+     "description": "Save on the science-backed devices you’ve been eyeing with 15% off Theragun discount code and 30% off other great deals.",
+     "image": "https://media.wired.com/photos/66ea076ea8e714f02ce0d63e/master/pass/WIRED-Coupons-15.jpg"
+    }
+   ]
+  },
+  {
+   "source": "Engadget",
+   "stories": [
+    {
+     "title": "US Senate approves ban on cars made by Chinese automakers",
+     "link": "https://www.engadget.com/2348861/senate-approves-ban-on-cars-made-by-chinese-automakers/",
+     "comments": "",
+     "date": "2026-12-17T03:41:54Z",
+     "description": "The Senate has approved the Connected Vehicle Security Act of 2026, less than a week after the House had voted to pass its version.",
+     "image": "https://www.engadget.com/img/gallery/senate-approves-ban-on-cars-made-by-chinese-automakers/l-intro-1797478794.jpg"
+    },
+    {
+     "title": "The Justice Department was targeted in an AI-powered cyberattack",
+     "link": "https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/",
+     "comments": "",
+     "date": "2026-12-17T01:39:32Z",
+     "description": "The Department of Justice has confirmed that it suffered a breach affecting a 'legacy system that was being decommissioned.'",
+     "image": "https://www.engadget.com/img/gallery/the-justice-department-was-targeted-in-an-ai-powered-cyberattack/l-intro-1797471313.jpg"
+    },
+    {
+     "title": "Muse can now create and edit longer videos",
+     "link": "https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/",
+     "comments": "",
+     "date": "2026-12-17T00:09:42Z",
+     "description": "The AI agent's image generation tools have also gotten an upgrade.",
+     "image": "https://www.engadget.com/img/gallery/muse-can-now-create-and-edit-longer-videos/l-intro-1797464736.jpg"
+    },
+    {
+     "title": "The latest lawsuit against AI companies claims frontier models can cause 'ultrahazardous activity'",
+     "link": "https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/",
+     "comments": "",
+     "date": "2026-12-16T21:43:25Z",
+     "description": "OpenAI, Anthropic, Meta and Google are among the defendants in this latest call for AI regulation.",
+     "image": "https://www.engadget.com/img/gallery/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/l-intro-1797457136.jpg"
+    },
+    {
+     "title": "The risks of giving ChatGPT access to your computer",
+     "link": "https://www.engadget.com/2348384/risks-giving-chatgpt-computer-access/",
+     "comments": "",
+     "date": "2026-12-16T21:00:00Z",
+     "description": "Thinking about letting ChatGPT run your computer? OpenAI's Skydive is fast and impressive but it comes with security and privacy concerns worth knowing first.",
+     "image": "https://www.engadget.com/img/gallery/the-risks-of-giving-chatgpt-access-to-your-computer/l-intro-1797446770.jpg"
+    },
+    {
+     "title": "Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can",
+     "link": "https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/",
+     "comments": "",
+     "date": "2026-12-16T20:46:19Z",
+     "description": "You'll have to choose between Meta's two AI assistants on the company's smartglasses.",
+     "image": "https://www.engadget.com/img/gallery/muse-is-starting-to-roll-out-to-metas-smart-glasses-but-it-cant-do-everything-meta-ai-can-do/l-intro-1797453870.jpg"
+    },
+    {
+     "title": "Spotify offers 15 more hours of Audiobooks+ per month with new add-on",
+     "link": "https://www.engadget.com/2348453/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/",
+     "comments": "",
+     "date": "2026-12-16T19:33:04Z",
+     "description": "That's 30 hours of listening for subscribers, in addition to access to the platform's Unlimited Listening Catalog.",
+     "image": "https://www.engadget.com/img/gallery/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/l-intro-1797449520.jpg"
+    },
+    {
+     "title": "Google has agreed to pay $1 billion to settle FTC case involving AI and child privacy",
+     "link": "https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/",
+     "comments": "",
+     "date": "2026-12-16T18:06:54Z",
+     "description": "It will also let parents and schools use its search engine without Gemini and overviews.",
+     "image": "https://www.engadget.com/img/gallery/google-has-agreed-to-pay-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/l-intro-1797444291.jpg"
+    },
+    {
+     "title": "NVIDIA CEO Jensen Huang reportedly admitted to more affairs involving foreign women",
+     "link": "https://www.engadget.com/2348257/nvidia-ceo-jensen-huang-reportedly-admitted-to-more-affairs-involving-foreign-women/",
+     "comments": "",
+     "date": "2026-12-16T18:02:12Z",
+     "description": "It appears he may have had at least two other affairs that he didn't disclose to Congress.",
+     "image": "https://www.engadget.com/img/gallery/nvidia-ceo-jensen-huang-reportedly-admitted-to-more-affairs-involving-foreign-women/l-intro-1797443993.jpg"
+    },
+    {
+     "title": "5 Costco electronics with deep discounts for December 2026",
+     "link": "https://www.engadget.com/2347523/costco-electronics-deep-discounts-december-2026/",
+     "comments": "",
+     "date": "2026-12-16T17:45:00Z",
+     "description": "Looking for electronics for yourself or a loved one? Costco has some solid deals on tablets, drones, and Bluetooth speakers you'll want to check out.",
+     "image": "https://www.engadget.com/img/gallery/5-costco-electronics-with-deep-discounts-for-december-2026/l-intro-1797394504.jpg"
+    },
+    {
+     "title": "Adobe Photoshop now has an AI killswitch for those who just don't want it",
+     "link": "https://www.engadget.com/2348144/adobe-photoshop-has-an-ai-killswitch/",
+     "comments": "",
+     "date": "2026-12-16T17:10:53Z",
+     "description": "This toggle is also coming to Illustrator, InDesign, Premiere and After Effects.",
+     "image": "https://www.engadget.com/img/gallery/adobe-photoshop-now-has-an-ai-killswitch-for-those-who-just-arent-feeling-it/l-intro-1797440919.jpg"
+    },
+    {
+     "title": "The best change tvOS 27.3 brought to your Apple TV 4K",
+     "link": "https://www.engadget.com/2348035/apple-tv-4k-tvos-27-3-best-change-video-podcasts/",
+     "comments": "",
+     "date": "2026-12-16T16:11:23Z",
+     "description": "Apple's bigger push into video podcasts is landing on your Apple TV.",
+     "image": "https://www.engadget.com/img/gallery/the-best-change-tvos-27-3-brought-to-your-apple-tv-4k/l-intro-1797418639.jpg"
+    },
+    {
+     "title": "How to turn off Windows 11 Smart App Control",
+     "link": "https://www.engadget.com/2342190/how-to-disable-windows-11-smart-app-controls/",
+     "comments": "",
+     "date": "2026-12-16T15:45:00Z",
+     "description": "Smart App Control on Windows 11 can block safe apps. Here are the steps to turn it off in Windows Security and when you should think twice about doing so.",
+     "image": "https://www.engadget.com/img/gallery/how-to-turn-off-windows-11-smart-app-control/l-intro-1796919822.jpg"
+    },
+    {
+     "title": "Meta rolls out 'first phase' of new safety features following its multibillion-dollar legal settlement",
+     "link": "https://www.engadget.com/2347433/meta-rolls-out-first-phase-of-new-safety-features-following-its-multibillion-dollar-legal-settlement/",
+     "comments": "",
+     "date": "2026-12-16T13:30:00Z",
+     "description": "The measures include algorithm controls for teens and reminders to \"consider taking a break.\"",
+     "image": "https://www.engadget.com/img/gallery/meta-rolls-out-first-phase-of-new-safety-features-following-its-multibillion-dollar-legal-settlement/l-intro-1797377819.jpg"
+    },
+    {
+     "title": "Samsung Galaxy phones can transcribe your calls, but where does that data go?",
+     "link": "https://www.engadget.com/2342169/samsung-galaxy-transcribe-phone-calls-where-data-goes/",
+     "comments": "",
+     "date": "2026-12-16T13:15:00Z",
+     "description": "Samsung's call transcription can send your call data to Samsung's cloud, depending on your settings. Here's what happens to it and what you can do about it.",
+     "image": "https://www.engadget.com/img/gallery/samsung-galaxy-phones-can-transcribe-your-calls-but-where-does-that-data-go/l-intro-1796917087.jpg"
+    }
+   ]
+  },
+  {
+   "source": "Substack",
+   "stories": [
+    {
+     "title": "The Rise of the Full-Stack Builder",
+     "link": "https://www.news.aakashg.com/p/product-builder-keynote",
+     "comments": "",
+     "date": "2026-12-16T18:37:28Z",
+     "description": "Product Growth — My closing keynote at Opsera's AI-SDLC Summit: how PM, design and engineering merge into the product builder, and the team OS I use to start Monday.",
+     "image": "https://substackcdn.com/image/fetch/$s_!1mPZ!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F18aec482-9ff7-40f6-b7eb-e5f5bd10650e_1200x628.jpeg"
+    },
+    {
+     "title": "Ask Claude Code for the Whole App: Anthropic's Addy Osmani Shares His 10 Rules",
+     "link": "https://www.the-ai-corner.com/p/claude-code-build-apps-addy-osmani-10-rules",
+     "comments": "",
+     "date": "2026-12-16T17:37:29Z",
+     "description": "The AI Corner — He built a 3D game from one paragraph and let Claude playtest it 36 times in 10 seconds. The workflow for startup teams, with a prompt for every rule.",
+     "image": "https://substack-post-media.s3.amazonaws.com/public/images/06b62e2a-7632-47cc-a55b-48febcdc3329_1456x764.jpeg"
+    },
+    {
+     "title": "Building AI agents with Angie Jones",
+     "link": "https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones",
+     "comments": "",
+     "date": "2026-12-16T17:06:32Z",
+     "description": "The Pragmatic Engineer — Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.",
+     "image": "https://substackcdn.com/image/fetch/$s_!PDDS!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fa3e14da4-b493-4b54-b18d-0b618a4a59f4_1600x140.png"
+    },
+    {
+     "title": "Big Ideas 2027: Part 2",
+     "link": "https://www.a16z.news/p/big-ideas-2027-part-2",
+     "comments": "",
+     "date": "2026-12-16T17:02:04Z",
+     "description": "a16z — The biggest problems builders will tackle in 2027, according to our partners",
+     "image": "https://substack-post-media.s3.amazonaws.com/public/images/dff180d5-f2d4-4658-ab8e-7e2739bc6f24_2844x1600.png"
+    },
+    {
+     "title": "How Uber Evaluates A Million Agentic Skill Calls Every Month",
+     "link": "https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic",
+     "comments": "",
+     "date": "2026-12-16T16:30:39Z",
+     "description": "ByteByteGo Newsletter — In this article, we’ll look at how Uber improved AI agent skills.",
+     "image": "https://substackcdn.com/image/fetch/$s_!K64W!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F699bd26f-37e3-498c-982e-b66fe5d0deeb_2804x1626.png"
+    },
+    {
+     "title": "Big Ideas 2027: Part 1",
+     "link": "https://www.a16z.news/p/big-ideas-2027-part-1",
+     "comments": "",
+     "date": "2026-12-16T15:01:27Z",
+     "description": "a16z — The biggest problems builders will tackle in 2027, according to our partners",
+     "image": "https://substack-post-media.s3.amazonaws.com/public/images/92481772-124f-4d9b-ba15-95e740f514d4_2844x1600.png"
+    },
+    {
+     "title": "🚨 The cyber siren",
+     "link": "https://www.exponentialview.co/p/the-cyber-siren",
+     "comments": "",
+     "date": "2026-12-16T13:20:01Z",
+     "description": "Exponential View — Day 2 after a major intrusion worries me",
+     "image": "https://substack-post-media.s3.amazonaws.com/public/images/2eb61a78-4b8c-4995-bdca-a6928f5b4e21_3462x1880.jpeg"
+    }
+   ]
+  }
+ ],
+ "failed_feeds": []
+}
