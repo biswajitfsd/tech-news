@@ -1,7 +1,7 @@
 {
  "date": "2026-12-18",
- "generated": "2026-12-18T05:30:15Z",
- "window_start": "2026-12-17T05:30:15Z",
+ "generated": "2026-12-18T05:40:40Z",
+ "window_start": "2026-12-17T05:40:40Z",
  "sections": [
   {
    "source": "Hacker News",
@@ -701,43 +701,11 @@
      "image": "https://substackcdn.com/image/fetch/$s_!LdJM!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fea9485d9-05a9-42ae-a412-d5a21e36b82a_1844x930.png"
     },
     {
-     "title": "Anthropic Leaders Walk Back Their Whole “Human Extinction” Thing",
-     "link": "https://piratewires.substack.com/p/anthropic-leaders-walk-back-their",
-     "comments": "",
-     "date": "2026-12-17T18:17:20Z",
-     "description": "Pirate Wires — the grey pill #5 // anthropic co-founders moderate their visions of doom, foreign open-weight models come under fire, and trump rejects ai-safety panopticon",
-     "image": "https://substackcdn.com/image/fetch/$s_!YNOi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F0c849eae-a9bd-4232-95cd-c8416c9baeb5_3000x2000.jpeg"
-    },
-    {
-     "title": "Build a Simple Web Answer Engine With a Local LLM",
-     "link": "https://techscoop.substack.com/p/build-a-simple-web-answer-engine",
-     "comments": "",
-     "date": "2026-12-17T18:08:54Z",
-     "description": "Tech Scoop — The difficult part is making the answer reflect what the system actually found.",
-     "image": "https://substackcdn.com/image/fetch/$s_!rIoi!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F17f922fa-6f4e-4f59-8792-b7287583b2ef_1076x1084.png"
-    },
-    {
-     "title": "Your Next Career Starts at 65 Years Old",
-     "link": "https://metatrends.substack.com/p/future-of-retirement-ai-longevity",
-     "comments": "",
-     "date": "2026-12-17T17:59:40Z",
-     "description": "Metatrends — The Golden Years Reimagined",
-     "image": "https://substackcdn.com/image/fetch/$s_!qyZ-!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F71ef3bcf-7bed-4566-8cf7-67a83d99e6a4_1731x909.png"
-    },
-    {
-     "title": "How Stuut's AI agents get 150+ companies paid faster (and the team is hiring)",
-     "link": "https://a16zjobs.substack.com/p/how-stuuts-ai-agents-get-150-companies",
-     "comments": "",
-     "date": "2026-12-17T17:49:04Z",
-     "description": "a16z Jobs — Inside the team building AI coworkers that get businesses paid - plus a list of open roles",
-     "image": "https://substack-post-media.s3.amazonaws.com/public/images/db4464ec-b3fd-492d-92bc-fb7d2da45da1_2992x1682.png"
-    },
-    {
      "title": "The SIMPLEST Way to Make Money With AI in 2027",
      "link": "https://www.sabrina.dev/p/simplest-way-to-make-money-online-with-ai-2027",
      "comments": "",
      "date": "2026-12-17T17:29:28Z",
-     "description": "Sabrina Ramonov 🍄 — Learn the basics in 10 days, share what you learn, and run your first paid 1:1 to get your first 5 paying customers. Here's the exact plan.",
+     "description": "Sabrina Ramonov — Learn the basics in 10 days, share what you learn, and run your first paid 1:1 to get your first 5 paying customers. Here's the exact plan.",
      "image": "https://substack-post-media.s3.amazonaws.com/public/images/bba2d490-471c-41ff-b3eb-d88d0d931722_1280x720.jpeg"
     },
     {
@@ -747,14 +715,6 @@
      "date": "2026-12-17T16:30:41Z",
      "description": "ByteByteGo Newsletter — In this article, we’re going to look at these patterns in more detail.",
      "image": "https://substackcdn.com/image/fetch/$s_!ad_a!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F747f9a22-feec-467c-b2da-7ba4be7b6a4f_2650x3068.png"
-    },
-    {
-     "title": "Ask Us Anything 2026: Your Questions About Coping With AI Risk",
-     "link": "https://centerforhumanetechnology.substack.com/p/ask-us-anything-2026-your-questions",
-     "comments": "",
-     "date": "2026-12-17T16:01:59Z",
-     "description": "[ Center for Humane Technology ] — WATCH & LISTEN Hi everyone. Tristan and Aza here. Our annual Ask Us Anything episode is always a treat, because it connects us with what’s on your mind. And in the questions you submitted recently, we noticed a new…",
-     "image": "https://substackcdn.com/image/youtube/w_728,c_limit/GZVwc8Tfa5k"
     },
     {
      "title": "AI-Native Services Look Like Software Until You Count All 6 Costs of a Job",
@@ -787,22 +747,6 @@
      "date": "2026-12-17T12:23:02Z",
      "description": "The System Design Newsletter — #211: Part 7 - DevOps Mastermind",
      "image": "https://substack-post-media.s3.amazonaws.com/public/images/c79c508a-bcc2-4ec4-a0ad-a3d0078df813_1280x720.png"
-    },
-    {
-     "title": "Thursday: Three Morning Takes",
-     "link": "https://piratewires.substack.com/p/thursday-three-morning-takes-47f",
-     "comments": "",
-     "date": "2026-12-17T10:45:35Z",
-     "description": "Pirate Wires — marvel’s doomsday / comms warfare / irish goodbye",
-     "image": "https://substackcdn.com/image/fetch/$s_!QQiX!,w_256,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Feed454fe-ae6d-484b-bd7a-026c6ccba7b8_250x250.png"
-    },
-    {
-     "title": "Ask Us Anything 2026",
-     "link": "https://centerforhumanetechnology.substack.com/p/ask-us-anything-2026",
-     "comments": "",
-     "date": "2026-12-17T10:01:33Z",
-     "description": "[ Center for Humane Technology ] — Tristan and Aza answer your questions after a turbulent year.",
-     "image": "https://substackcdn.com/image/fetch/$s_!ByNj!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8ec954bf-d198-4623-9c85-749e0d753fe1_2000x1125.png"
     }
    ]
   }

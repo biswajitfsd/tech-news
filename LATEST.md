@@ -1,6 +1,6 @@
 # Tech News — 2026-12-18
 
-Stories published between 2026-12-17 05:30 and 2026-12-18 05:30 UTC.
+Stories published between 2026-12-17 05:40 and 2026-12-18 05:40 UTC.
 
 ## Hacker News
 
@@ -185,20 +185,10 @@ Stories published between 2026-12-17 05:30 and 2026-12-18 05:30 UTC.
 
 - [The Pulse: Why did Outlook Email go down for 24 hours?](https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go) — 18:23 UTC
   The Pragmatic Engineer — Inside Microsoft’s largest-ever outage, the lobbying-fueled war against open models, IBM HashiCorp’s biggest-ever outage & security incident, and more
-- [Anthropic Leaders Walk Back Their Whole “Human Extinction” Thing](https://piratewires.substack.com/p/anthropic-leaders-walk-back-their) — 18:17 UTC
-  Pirate Wires — the grey pill #5 // anthropic co-founders moderate their visions of doom, foreign open-weight models come under fire, and trump rejects ai-safety panopticon
-- [Build a Simple Web Answer Engine With a Local LLM](https://techscoop.substack.com/p/build-a-simple-web-answer-engine) — 18:08 UTC
-  Tech Scoop — The difficult part is making the answer reflect what the system actually found.
-- [Your Next Career Starts at 65 Years Old](https://metatrends.substack.com/p/future-of-retirement-ai-longevity) — 17:59 UTC
-  Metatrends — The Golden Years Reimagined
-- [How Stuut's AI agents get 150+ companies paid faster (and the team is hiring)](https://a16zjobs.substack.com/p/how-stuuts-ai-agents-get-150-companies) — 17:49 UTC
-  a16z Jobs — Inside the team building AI coworkers that get businesses paid - plus a list of open roles
 - [The SIMPLEST Way to Make Money With AI in 2027](https://www.sabrina.dev/p/simplest-way-to-make-money-online-with-ai-2027) — 17:29 UTC
-  Sabrina Ramonov 🍄 — Learn the basics in 10 days, share what you learn, and run your first paid 1:1 to get your first 5 paying customers. Here's the exact plan.
+  Sabrina Ramonov — Learn the basics in 10 days, share what you learn, and run your first paid 1:1 to get your first 5 paying customers. Here's the exact plan.
 - [FanOut and FanIn: Two Shapes of Distribution](https://blog.bytebytego.com/p/fanout-and-fanin-two-shapes-of-distribution) — 16:30 UTC
   ByteByteGo Newsletter — In this article, we’re going to look at these patterns in more detail.
-- [Ask Us Anything 2026: Your Questions About Coping With AI Risk](https://centerforhumanetechnology.substack.com/p/ask-us-anything-2026-your-questions) — 16:01 UTC
-  [ Center for Humane Technology ] — WATCH & LISTEN Hi everyone. Tristan and Aza here. Our annual Ask Us Anything episode is always a treat, because it connects us with what’s on your mind. And in the questions you submitted recently, we noticed a new…
 - [AI-Native Services Look Like Software Until You Count All 6 Costs of a Job](https://www.the-ai-corner.com/p/ai-native-services-margins) — 15:13 UTC
   The AI Corner — A worked $1,000 job shows where an AI services firm's margin goes, why rivals take back the savings from automation and which 5 numbers to track every month.
 - [Ingot We Trust: Musk’s Moves Towards U.S. Solar Supremacy](https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards) — 15:05 UTC
@@ -207,9 +197,5 @@ Stories published between 2026-12-17 05:30 and 2026-12-18 05:30 UTC.
   a16z — What people still misunderstand about Stripe
 - [How Modern Apps Manage Passwords, API Keys, and Secrets](https://newsletter.systemdesign.one/p/hashicorp-vault-explained) — 12:23 UTC
   The System Design Newsletter — #211: Part 7 - DevOps Mastermind
-- [Thursday: Three Morning Takes](https://piratewires.substack.com/p/thursday-three-morning-takes-47f) — 10:45 UTC
-  Pirate Wires — marvel’s doomsday / comms warfare / irish goodbye
-- [Ask Us Anything 2026](https://centerforhumanetechnology.substack.com/p/ask-us-anything-2026) — 10:01 UTC
-  [ Center for Humane Technology ] — Tristan and Aza answer your questions after a turbulent year.
 
-_96 stories from 7 of 7 feeds._
+_89 stories from 7 of 7 feeds._
