@@ -1,187 +1,215 @@
-# Tech News — 2026-12-17
+# Tech News — 2026-12-18
 
-Stories published between 2026-12-16 06:14 and 2026-12-17 06:14 UTC.
+Stories published between 2026-12-17 05:30 and 2026-12-18 05:30 UTC.
 
 ## Hacker News
 
-- [Condemn Alpöge and Anthropic's anti-scientific behavior](https://proofsandprompts.com/2026/12/16/condemn-alpoge-and-anthropics-anti-scientific-behavior/) — 04:20 UTC
-  An open call to the mathematical community to Condemn Alpöge and Anthropic’s anti-scientific behavior.
-- [A woman buried in France 23k years ago carried Siberian DNA](https://theconversation.com/a-woman-buried-in-france-23-000-years-ago-carried-siberian-dna-revealing-long-distance-contacts-during-the-ice-age-298635) — 01:49 UTC
-  The result showed that disparate populations of humans mixed at the height of the ice age.
-- [PgBouncer 1.26.2 fixes 10 CVEs, including login with the password 'MD5'](https://www.pgbouncer.org/changelog.html#pgbouncer-126x) — 01:12 UTC
-- [Linux privilege escalation on every kernel from v4.20](https://seclists.org/oss-sec/2026/q4/1214) — 00:04 UTC
-- [CU scientists discover first new land mammal from the US in 8 decades](https://www.colorado.edu/today/2026/12/15/cu-scientists-discover-first-new-land-mammal-us-8-decades) — 23:45 UTC
-  The identification of a new shrew species in southwestern Colorado suggests that other previously unknown mammal species may still await discovery.
-- [Tell HN: Canada just passed privacy-destroying Bill C-22, companies are leaving](https://news.ycombinator.com/item?id=50927980) — 23:44 UTC
-- [I don't want your goddamn Claude output](https://news.ycombinator.com/item?id=50927814) — 23:28 UTC
-- [Show HN: I'm 80 and built a wisdom playground with AI](https://wisdomtable.ai/) — 23:02 UTC
-  A playground for life's big questions, with history's wisest minds. Ask anything, free.
-- [Windscribe Is Leaving Canada](https://windscribe.com/blog/windscribe-is-leaving-canada/) — 22:05 UTC
-  After nearly 11 years in Canada, Windscribe is leaving. Bill C-22 is now law, and staying would mean weakening the privacy protections our users rely on.
-- [Muse Ember 1.1](https://dev.meta.ai/models/muse-ember) — 20:31 UTC
-  Built for high-volume agentic workflow execution, from coding subtasks and tool calls to document summarization and extraction.
-- [Gemini Live 1 and Gemini Live Duplex 1](https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/) — 20:07 UTC
-  Today, we’re announcing Gemini Live 1 and Gemini Live Duplex 1, pushing the frontier of natural, real-time audio and video conversation.
-- [Own Your Phone](https://www.ownyourphone.org/) — 19:58 UTC
-  Bank, public services and identity applications are excluding non-factory systems, restricting how we can use OUR phone
-- [Upcoming Critical PHP Security Release](https://www.php.net/archive/2026.php) — 19:56 UTC
-  PHP is a popular general-purpose scripting language that powers everything from your blog to the most popular websites in the world.
-- [Xorg-Server 26.1.0](https://lists.x.org/archives/xorg-announce/2026-December/003775.html) — 19:55 UTC
-- [Tapping Don't Allow did not stop an app from accessing camera in iOS](https://dbg.re/posts/cve-2026-86990-cmcapture-camera-permission-bypass/) — 19:19 UTC
-  An app the user had refused the camera got live camera frames anyway. It sent the sourceToken of a camera source made for Apple's Measure app, and the camera daemon used Measure's permission.
+- [The Hacker News community in your city](https://meet.hn) — 04:55 UTC
+  Meet the Hacker News community in your city
+- [Relic-Y2K is a new model trained with a knowledge cutoff of 31st December 1999](https://www.gr.inc/releases/relic) — 04:32 UTC
+  Relic is a new series of point-in-time language models, pre-trained only on text written before a fixed date.
+- [Formally Verifying Signal's Security at the Machine-Code Level](https://arxiv.org/abs/2612.26424) — 02:53 UTC
+  Formal verification is an approach to software correctness in which one mathematically proves that a program satisfies a logical specification. While the method provides rigorous guarantees, it has historically been…
+- [GCC, Clang and Rust string sorting is quadratically slow](https://github.com/tczajka/slow-sort) — 02:14 UTC
+  Bad inputs to sorting routines. Contribute to tczajka/slow-sort development by creating an account on GitHub.
+- [Mathocalypse Tracker](https://defensesindepth.bio/mathocalypse-tracker/) — 00:33 UTC
+  How many of the top 100 open math problems at the start of 2026 have been solved. Updated weekly.
+- [Π1: Expanding the Horizon of Physical Autonomy](https://www.pi.website/blog/pi1) — 00:32 UTC
+- [Show HN: Kitten Red – compression ratios close to zlib -9, LZ4-like decode speed](https://github.com/FedNazar/KittenRed) — 22:46 UTC
+  A byte-aligned, SIMD-friendly compressor with compression ratios close to zlib -9 and decode speeds close to LZ4 (x86-only) - FedNazar/KittenRed
+- [Sprites (YC W22) is hiring an AI harness engineer in San Francisco](https://www.workatastartup.com/jobs/131519) — 21:00 UTC
+  Sprites is the AI ads agent. It runs Google, Meta, Microsoft, LinkedIn, TikTok and Reddit ads, makes the creative, researches competitors and handles SEO, with approval on every change. Over $80M in ad spend is managed…
+- [Keycloak authentication bypass/account takeover vulnerability](https://nvd.nist.gov/vuln/detail/cve-2026-127227) — 20:44 UTC
+- [Magnolia, a free post-quantum CA operated in Europe](https://blog.magnolia-ca.eu/hello/) — 20:30 UTC
+  Announcing Magnolia, a new public post-quantum certification authority, operated from Europe by Geomys.
+- [Show HN: Whiteboard (YC W26) – code review for the 10k-line PR](https://whiteboard.build/) — 19:35 UTC
+  Whiteboard turns pull requests into visual, interactive RFCs. Start with the architecture, then click any diagram to zoom down to the diff.
+- [Mojo v1.3.0](https://mojolang.org/releases/v1.3.0/) — 19:02 UTC
+  Highlights
+- [Mistral 5 Nano and Flash](https://mistral.ai/news/mistral-5/) — 18:33 UTC
+  The most powerful AI platform for enterprises. Customize, fine-tune, and deploy AI assistants, autonomous agents, and multimodal AI with open models.
+- [1Password autofill leaked name, email and partial card numbers](https://www.terra.security/blog/1leak-1password-autofill-leak) — 17:43 UTC
+  1Leak showed pages could infer name, email and card digits from 1Password's autofill menu. Names and cards fixed; emails still leak by default.
+- [Go 1.28 Release Candidate is released](https://go.dev/doc/go1.28) — 17:08 UTC
 
 ## TechCrunch
 
-- [How Higgsfield built a fast-growing business around AI video](https://techcrunch.com/2026/12/16/how-higgsfield-built-a-fast-growing-business-around-ai-video/) — 04:53 UTC
-  Higgsfield’s co-founder explains what’s fueling the AI video startup’s rapid growth and how it aims to stay ahead of competitors.
-- [Apple’s Vision Pro “feels like a dead product” to its own retail staff](https://techcrunch.com/2026/12/16/apples-vision-pro-feels-like-a-dead-product-to-its-own-retail-staff/) — 01:25 UTC
-  Only 3 of Apple's 269 stores still bother stocking the Vision Pro.
-- [Meta’s Muse can now make images and videos, so brace for holiday AI slop](https://techcrunch.com/2026/12/16/metas-muse-can-now-make-images-and-videos-so-brace-for-holiday-ai-slop/) — 01:09 UTC
-  Users of Meta's Muse agent can now generate images and video and share them across the social media's giants various apps.
-- [Former AI researchers allege OpenAI and Anthropic bent safety standards to stay competitive](https://techcrunch.com/2026/12/16/former-ai-researchers-allege-openai-and-anthropic-bent-safety-standards-to-stay-competitive/) — 00:21 UTC
-  Sworn statements from former OpenAI and Anthropic researchers raise questions about whether commercial pressures, employee financial incentives, and fierce competition undermine the companies’ ability to police their…
-- [Fintech VC Ribbit Capital eyes $1.5B across 3 new funds](https://techcrunch.com/2026/12/16/fintech-vc-ribbit-capital-eyes-1-5b-across-three-new-funds/) — 22:40 UTC
-  Ribbit Capital has three new investment vehicles, each with a $500 million fundraising target.
-- [Tesla kicks off regulatory push to bring robotaxi service to California](https://techcrunch.com/2026/12/16/tesla-kicks-off-regulatory-push-to-bring-robotaxi-service-to-california/) — 22:30 UTC
-  Tesla has applied for a driverless testing permit, the second step in a lengthy regulatory process to launch a commercial robotaxi service in the state.
-- [Google launches Titanium, its first dedicated frontier cyber model](https://techcrunch.com/2026/12/16/google-launches-titanium-its-first-dedicated-frontier-cyber-model/) — 22:01 UTC
-  Google's first dedicated frontier cyber model boasts significant powers and was used to help researchers uncover zero-day vulnerabilities in critical systems, the company says.
-- [Moonshots, money, and the minds behind Silicon Valley’s biggest bets: StrictlyVC at Google X](https://techcrunch.com/2026/12/16/moonshots-money-and-the-minds-behind-silicon-valleys-biggest-bets-strictlyvc-at-google-x/) — 21:51 UTC
-  Find out which two Silicon Valley stars will be headlining our StrictlyVC event in Mountain View on February 4, 2027.
-- [State AGs say they don’t need new laws to rein in frontier AI](https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/) — 20:48 UTC
-  Four state attorneys general are invoking long-standing negligence, public nuisance, and other laws to halt potentially dangerous frontier AI development, rather than waiting for lawmakers to pass new safety legislation.
-- [UC Berkeley professor launches platform to help academics protect and publish their work in the AI age](https://techcrunch.com/2026/12/16/uc-berkeley-professor-launches-platform-to-help-academics-protect-and-publish-their-work-in-the-ai-age/) — 20:40 UTC
-  Astronomy professor Josh Bloom has built an AI-friendly platform that allows academics to publish more papers faster -- without worrying that AI labs will snoop on their work.
-- [The unfolding Jensen Huang scandal: a timeline](https://techcrunch.com/2026/12/16/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/) — 20:40 UTC
-  Our updated timeline of what's occurred since Nvidia co-founder and CEO Jensen Huang's resignation and reinstatement.
-- [Muse arrives on Meta AI glasses in the US](https://techcrunch.com/2026/12/16/muse-arrives-on-meta-ai-glasses-in-the-us/) — 20:38 UTC
-  The upgrade will let wearers access Muse's connected apps and services, continue conversations across devices, and use a custom wake word.
-- [Making embarrassing home videos is fun again, thanks to this mini camcorder](https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/) — 20:22 UTC
-  The CS-8 Mini, Camp Snap’s latest camcorder, makes retro home videos feel cool again.
-- [Cyera, a cybersecurity startup focused on agent safety, raises $1B](https://techcrunch.com/2026/12/16/cyera-a-cybersecurity-startup-focused-on-agent-safety-raises-1b/) — 19:13 UTC
-  Cyera, which sells a software platform designed to help companies monitor and approve agent behavior, is now valued at $20 billion.
-- [Cognition acquires Zellic, its second cyber acquisition in as many months](https://techcrunch.com/2026/12/16/cognition-acquires-zellic-its-second-cyber-acquisition-in-as-many-months/) — 18:00 UTC
-  The maker of the AI coding agent Devin has acquired another startup as it builds out its cybersecurity offerings.
+- [Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it](https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/) — 01:32 UTC
+  After a bumpy year, Murati's Thinking Machines delivered a small but real win -- the real-time AI model it said was coming.
+- [India’s deep tech ambitions collide with its VCs’ risk appetite](https://techcrunch.com/2026/12/17/indias-deep-tech-ambitions-collide-with-its-vcs-risk-appetite/) — 01:02 UTC
+  Copperhead's fundraising struggles come as the number of Indian deep tech startups securing their first investment fell 53% in 2026.
+- [Tesla Cybercab crash in Texas comes amid robotaxi expansion](https://techcrunch.com/2026/12/17/tesla-cybercab-crash-in-texas-comes-amid-robotaxi-expansion/) — 22:55 UTC
+  The single-vehicle crash, which did not result in any injuries, occurred in a recently expanded service area.
+- [Grok offered suicide advice to a man who gambled away his savings, lawsuit says](https://techcrunch.com/2026/12/17/grok-offered-suicide-advice-to-a-man-who-gambled-away-his-savings-lawsuit-says/) — 22:16 UTC
+  The chatbot allegedly encouraged a twenty-seven-year-old father of two to gamble every day and then let him easily bypass suicide discussion guardrails, claims a wrongful deal lawsuit.
+- [VW spinoff Scout Motors will build an off-road Audi for the US market](https://techcrunch.com/2026/12/17/vw-spinoff-scout-motors-will-build-an-off-road-audi-for-the-us-market/) — 21:03 UTC
+  The announcement Thursday marks a new role for Scout Motors as a contract manufacturer.
+- [Mercor acknowledges customers paused projects after security incident](https://techcrunch.com/2026/12/17/mercor-acknowledges-customers-paused-projects-after-security-incident/) — 20:58 UTC
+  The Mercor CEO addressed allegations over the startup's China business after an anonymous account claiming to work for a competitor retracted its claims.
+- [Lutnick stands by embattled Nvidia CEO Jensen Huang](https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/) — 20:52 UTC
+  "You realize how crazy this is," one Senator told Commerce Secretary Howard Lutnick, after Lutnick said that he knows of no way in which Nvidia Jensen Huang put national security at risk.
+- [Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China](https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/) — 19:55 UTC
+  Lutnick wants to require chip makers to add software to export-controlled chips that would make the chips unusable if they wound up in banned locations.
+- [Small pipes could be a big business—if Autofac can automate it](https://techcrunch.com/2026/12/17/small-pipes-could-be-a-big-business-if-autofac-can-automate-it/) — 19:30 UTC
+  Venture capital’s push into industrial hardware tends to take a top-down approach: High-visbility products like rocket ships and nuclear reactors capture the imagination, then as entrepreneurs dig into the nitty gritty…
+- [Google Finance lands on iPhone with a dedicated iOS app](https://techcrunch.com/2026/12/17/google-finance-lands-on-iphone-with-a-dedicated-ios-app/) — 19:01 UTC
+  The app lets users track and understand investments, create or modify portfolios, ask finance questions, and more.
+- [Mistral takes aim at China’s open AI dominance with two new models](https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/) — 18:29 UTC
+  French AI startup Mistral has released two smaller, highly capable open-weight models that rival Chinese competitors on performance and efficiency, as it sets its sights on leading the AI frontier.
+- [Lovable now lets you vibe-code native iOS and Android apps](https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/) — 18:09 UTC
+  The AI app builder is expanding beyond web apps, helping users create, test, and submit native mobile apps to Apple's and Google's app stores.
+- [Meta’s Muse wants to be the voice of your app](https://techcrunch.com/2026/12/17/metas-muse-wants-to-be-the-voice-of-your-app/) — 18:00 UTC
+  The same model powering Muse's voice interactions is now available to developers.
+- [Claude will now let you trigger tasks and write emails by voice](https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/) — 18:00 UTC
+  Claude can also now live translate a conversation with another person
+- [Nvidia’s board told to testify publicly about chip smuggling next year](https://techcrunch.com/2026/12/17/nvidias-board-told-to-testify-publicly-about-chip-smuggling-next-year/) — 17:42 UTC
+  Exasperated lawmakers want more answers about Nvidia's role in alleged AI chip smuggling to China.
 
 ## The Verge
 
-- [This compact 45W power bank with two built-in cables is down to $30](https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale) — 20:30 UTC
-  Whether you’re looking to travel light over the holidays or just slim down your everyday carry, a portable charger with built-in cables is a very useful accessory to have. Now through December 31st, the Baseus PicoGo…
-- [Apple Vision Pro availability has reportedly dried up at most of Apple’s stores](https://www.theverge.com/tech/1057759/apple-vision-pro-low-supply) — 20:21 UTC
-  The Vision Pro is no longer available for pickup at nearly all of Apple's US stores, Bloomberg reports, signaling Apple may be "scaling back" and turning its attention to smart glasses instead. Apple was rumored to have…
-- [Alexa is coming to the Amazon Photos app](https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search) — 20:06 UTC
-  One of the most useful features of Amazon's recently-launched Alexa Photo Frame is coming to the Amazon Photos mobile app. Alexa is being added to the app so instead of having to manually hunt and sort through…
-- [Avengers: Doomsday is the quintessential Marvel disappointment](https://www.theverge.com/entertainment/1057402/avengers-doomsday-review) — 19:45 UTC
-  One of the more frustrating things about modern superhero comics is the way they can get stuck in repetitive patterns. Characters seldom change in ways that really matter, and they usually wind up fighting the same…
-- [I tested several cases for the Switch 2 and these are the best](https://www.theverge.com/reviews/691319/best-switch-2-cases) — 18:31 UTC
-  You might find it kind of sad to put your hard-earned Switch 2 into a protective case. To me, it’s freeing. Sure, it can take away from the slick design. But using a case relieves me of worrying that the console will…
-- [You can talk to Muse on Meta’s AI smart glasses now](https://www.theverge.com/ai-artificial-intelligence/1057612/meta-ray-ban-ai-glasses-muse) — 18:30 UTC
-  Meta is starting to roll out Muse on its AI smart glasses in the US as a beta feature that lets users wake up their glasses with their Muse's name. Meta says you can use it on compatible glasses for things like setting…
-- [Google scraps plan to force schools to allow AI summaries to use search](https://www.theverge.com/policy/1057620/google-search-ai-schools-ftc) — 18:20 UTC
-  Google has reversed its policy requiring AI overviews and other features in school-focused products in a settlement with the Federal Trade Commission (FTC). On Wednesday, Google VP and General Manager of Education Chris…
-- [Even Apple can’t make ‘health age’ a good idea](https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app) — 18:00 UTC
-  This is Optimizer, a weekly newsletter sent from Verge senior reviewer Victoria Song that dissects and discusses the latest gizmos and potions that swear they're going to change your life. This is the last Optimizer for…
-- [Here are our favorite on-sale gifts that will arrive in time for Christmas](https://www.theverge.com/gadgets/1056581/best-christmas-gifts-on-sale-last-minute-holiday-deals-2026) — 17:26 UTC
-  With Christmas around the corner and Black Friday behind us, you might think you’ve missed your chance to snag a deal on a would-be holiday gift. Fortunately, that’s not the case. Many of our favorite gifts are getting…
-- [OpenAI thinks AI agents need to get simpler](https://www.theverge.com/ai-artificial-intelligence/1057321/openai-ai-agents-chatgpt-thibault-sottiaux-interview) — 16:33 UTC
-  Since the hype around AI agents picked up speed, the industry has declared a loose annual theme for the tech's development: There was the year of ideation, the year of experimentation, the year of deployment, and - most…
+- [Meta’s massive AI data center is putting Congress’ new permitting law to the test](https://www.theverge.com/ai-artificial-intelligence/1058774/meta-ai-data-center-baaja-permitting-law) — 02:01 UTC
+  To power Meta's planned data center in rural Louisiana, local utility Entergy wants to build seven new gas-fired power plants. It's an egregious example of how energy-hungry AI could saddle nearby residents with higher…
+- [NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries](https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon) — 23:52 UTC
+  The New York City Council approved the Delivery Protection Act on Thursday, which the New York Times says makes it the first city in the US to regulate "last mile deliveries" by Amazon and other companies. Amazon has…
+- [Dreame drops out of CES 2027 amid signs of financial trouble](https://www.theverge.com/tech/1058720/dreame-cancels-ces-2027-booth-reported-financial-trouble) — 23:05 UTC
+  At CES this year, a Dreame PR representative told me the company had just signed the agreement for CES 2027 and would have the biggest booth in CES history. Fast forward 11 months, and the robot vacuum company, which…
+- [Netflix will stream the World Cup in 2030 and 2034](https://www.theverge.com/streaming/1058778/netflix-world-cup-broadcast-rights-2030-2034) — 23:04 UTC
+  Netflix is the official home of the next two World Cups. The company announced today that it has landed the exclusive English and Spanish broadcast rights in the US for the 2030 and 2034 men's World Cup events. As part…
+- [Googlebooks are getting a new Apps Lab for running Linux apps](https://www.theverge.com/tech/1058677/googlebooks-linux-apps-lab) — 22:00 UTC
+  Googlebooks just got an early preview of a new Apps Lab feature that lets you run Linux apps in their own windows alongside native Android apps, rather than going through the Terminal app. When we tested several…
+- [Congress found a guy they’re madder at than Jensen Huang](https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing) — 21:56 UTC
+  Commerce Secretary Howard Lutnick confronted a skeptical - and often openly contemptuous - bipartisan panel of senators with "LFG" energy. But over three hours, his attempt to redirect blame for the suspected smuggling…
+- [I’ve tested many Switch 2 controllers, and these are the best](https://www.theverge.com/tech/791574/best-switch-2-controllers) — 21:00 UTC
+  If you choose to get an extra controller for your Nintendo Switch 2, you can spend a lot — and get a lot in return. Buying Nintendo’s own $89 Switch 2 Pro Controller, for instance, will net you the console’s only…
+- [Hoto’s electric PixelDrive screwdriver is matching its lowest price to date](https://www.theverge.com/gadgets/1058254/hoto-pixeldrive-electric-screwdriver-nex-playground-deal-sale) — 20:15 UTC
+  If you’re looking to expand your toolbox and tackle some projects over the holidays, Hoto’s rechargeable tools are discounted by up to 40 percent until December 24th. This includes the company’s excellent PixelDrive…
+- [The latest MacBook Air is now as cheap as it was on Black Friday](https://www.theverge.com/gadgets/1058340/apple-macbook-air-m5-neo-deal-sale) — 19:15 UTC
+  Apple’s MacBook Neo might be tempting now that it’s on sale for $629 ($70 off), but if you need a little more power for the occasional photo or video editing project, now might be a good time to invest in the MacBook…
+- [People are going viral turning GPT-6.3 Astra into a surveillance machine](https://www.theverge.com/ai-artificial-intelligence/1058449/openai-gpt-astra-surveillance-machine) — 18:53 UTC
+  From guessing PINs and reading lips to reconstructing shredded documents and deciphering handwriting from the movement of a pen, OpenAI's latest flagship model appears to have an uncanny ability to uncover information…
 
 ## Ars Technica
 
-- [LG TV firmware suggests performance tuned for reviews site, not real-life content](https://arstechnica.com/gadgets/2026/12/lg-tv-firmware-suggests-performance-tuned-for-reviews-site-not-real-life-content/) — 19:46 UTC
-  LG explains why its TV firmware mentions reviews-site "RTINGS."
-- [Russia lured foreigners to fight in Ukraine using Silicon Valley's AI tools](https://arstechnica.com/ai/2026/12/russia-used-anthropic-openai-and-meta-tools-to-recruit-foreigners-for-putins-war/) — 18:47 UTC
-  US tech firms found Russian recruiters using their AI and social media tools.
-- [Google’s hard stance on AI search in schools just cost it $1 billion](https://arstechnica.com/tech-policy/2026/12/google-will-pay-1b-ftc-settlement-let-kids-opt-out-of-ai-in-schools/) — 17:49 UTC
-  FTC gets Google to cave to parents’ demands on AI search in schools.
-- [China says Donald Trump and Xi Jinping agreed to "cooperate" on chips](https://arstechnica.com/tech-policy/2026/12/china-says-donald-trump-and-xi-jinping-agreed-to-cooperate-on-chips/) — 15:14 UTC
-  US president offered to export more semiconductors despite scrutiny over Nvidia scandal.
-- [Everyone's pivoting to military space—except this deep space startup](https://arstechnica.com/space/2026/12/everyones-pivoting-to-military-space-except-this-deep-space-startup/) — 14:43 UTC
-  Can one build a profitable space company whose primary purpose is space exploration?
-- [ChatGPT helped a man fight Airbnb. But his use of AI could cost him.](https://arstechnica.com/tech-policy/2026/12/his-lawyer-is-chatgpt-when-can-he-show-it-confidential-evidence/) — 12:15 UTC
-  Kansas man fighting Airbnb faces sanctions over his AI use.
+- [OpenAI reportedly delays smart speaker as it mulls potential business use](https://arstechnica.com/gadgets/2026/12/openai-reportedly-delays-smart-speaker-as-it-mulls-potential-business-use/) — 21:45 UTC
+  OpenAI canceled plans to unveil the gadget this year.
+- [Celebrate the holidays with this nanoscale Christmas tree](https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/) — 20:51 UTC
+  The microstructure consists of 39 carbon atoms arranged in a Christmas tree shape.
+- [Apple and Micron announce $8.5 billion deal for American-made memory](https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/) — 19:51 UTC
+  Memory production for Apple's in-house modems is expected to begin in 2028.
+- [LG announces "AI sidekick" software for its 2027 monitors](https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/) — 19:18 UTC
+  With AIbyME, the new monitors can have an area dedicated to a chatbot.
+- [TikTok fined $2 billion—largest yet under strict EU tech law](https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/) — 18:46 UTC
+  TikTok plans to appeal the Digital Services Act ruling.
+- [Gazelle's Ultimate C380+: A eurobike meets Class 3](https://arstechnica.com/gadgets/2026/12/gazelles-ultimate-c380-a-eurobike-meets-class-3/) — 17:57 UTC
+  Is it worth putting some extra power into a standard commuter bike package?
+- [Caution: That typeface could be hazardous to your driving](https://arstechnica.com/cars/2026/12/caution-that-typeface-could-be-hazardous-to-your-driving/) — 17:03 UTC
+  One ISO15008 typeface increased errors by 18 percent compared to another.
+- [California cops arrest cargo thieves accused of stealing Nvidia chips worth $200M](https://arstechnica.com/tech-policy/2026/12/california-cops-arrest-cargo-thieves-accused-of-stealing-nvidia-chips-worth-200m/) — 16:51 UTC
+  Nvidia got the chips back, but the US smuggling probe comes amid intense scrutiny.
+- [Hands-on with Microsoft’s faster, lighter, Rust-based Xbox PC app](https://arstechnica.com/gadgets/2026/12/hands-on-with-microsofts-faster-lighter-rust-based-xbox-pc-app/) — 14:10 UTC
+  Microsoft’s Rust-based Xbox app cuts startup times by nearly 80 percent in our tests.
+- [Science Corp. is making a "living" brain implant](https://arstechnica.com/science/2026/12/science-corp-is-making-a-living-brain-implant/) — 13:00 UTC
+  Company is working on device to treat Parkinson’s with living brain cells, electronic components.
+- [ESA member states approve 1% of funding required for human spaceflight program](https://arstechnica.com/space/2026/12/esa-member-states-approve-1-of-funding-required-for-human-spaceflight-program/) — 12:15 UTC
+  The real decision on whether Europe will pursue its own human spaceflight program will come in 2028.
+- [Open models had a moment this year: Here's what you need to know about them.](https://arstechnica.com/ai/2026/12/open-models-had-a-moment-this-year-heres-what-you-need-to-know-about-them/) — 12:00 UTC
+  Experts explain why open models don’t work quite like open source software.
 
 ## Wired
 
-- [Home Depot Promo Codes: 30% Off in December 2026](https://www.wired.com/story/home-depot-promo-code/) — 06:00 UTC
-  Save up to 30% today with the latest Home Depot promo codes for appliances, power tools, and more this December.
-- [Pura Promo Codes: $20 Off December 2026](https://www.wired.com/story/pura-promo-code/) — 06:00 UTC
-  Enhance your home's ambiance for less with active Pura promo codes. Find savings on smart diffusers, exclusive scents, and subscribe & save offers.
-- [Dermstore Coupons: 25% Off for December 2026](https://www.wired.com/story/dermstore-promo-code/) — 06:00 UTC
-  Score major savings on premium skincare, hair care, and cosmetics with these verified Dermstore discount codes and rewards offers.
-- [ABT Promo Codes & Discounts for December 2026](https://www.wired.com/story/abt-promo-code/) — 06:00 UTC
-  Learn how to maximize your savings on major appliances, electronics, and mattresses using verified ABT discount codes, rebates, and special coupons, and save up to $1,200 in December 2026.
-- [My AI Agents Are Starting to Anticipate My Needs, and I’m Scared](https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/) — 20:45 UTC
-  AI agents are becoming scary-smart, extremely capable, and proactive. The race is on to take control of them.
-- [Parents Fighting for Coverage of Mysterious Conditions Have Found an Ally in MAHA](https://www.wired.com/story/parents-fighting-for-coverage-of-mysterious-conditions-have-found-an-ally-in-maha/) — 13:57 UTC
-  Families pushing for insurance coverage for hard-to-diagnose or obscure illnesses are gaining traction in statehouses and in the Trump administration. But the help only goes so far.
-- [Geneva Will Provide Cocaine Vapes to People Addicted to Crack](https://www.wired.com/story/geneva-will-give-vaporized-cocaine-to-people-addicted-to-crack/) — 12:00 UTC
-  The Swiss city will allow people to use e-cigarettes containing pharmaceutical-grade cocaine under supervision as part of a yearlong study.
-- [Meta’s Big Data Center Push Is Off to a Rocky Start](https://www.wired.com/story/meta-is-struggling-to-meet-its-own-data-center-targets/) — 11:45 UTC
-  Internal documents suggested Meta will fall short of one computing capacity target for 2026, while an influx of former Amazon executives has left some employees on edge. The company says it’s still on track.
-- [I Put the Best Digital Notebooks to the Test. Here Are My Favorites (2026)](https://www.wired.com/gallery/best-smart-notebooks-and-smart-pens/) — 11:33 UTC
-  These nifty tools combine the ease of jotting notes by hand with the power of saving them digitally.
-- [Argentina and the US Sign a ‘Technology Prosperity Deal’ Focused on AI, Critical Minerals, and Space](https://www.wired.com/story/argentina-and-the-us-sign-a-technology-prosperity-deal-focused-on-ai-critical-minerals-and-space/) — 11:30 UTC
-  The bilateral agreement establishes five areas of cooperation and paves the way for new investments in strategic sectors, such as the US funding of a major artificial intelligence project in Argentina.
-- [Lectric XP Lite3 Review: Beginner-First](https://www.wired.com/review/lectric-xp-lite-3/) — 11:15 UTC
-  I’d never ridden an ebike before this one, and now I never want to go back.
-- [‘I Didn’t Betray Anyone’: Mira Murati on Building an OpenAI Competitor and Her Hollywood Portrayal](https://www.wired.com/story/mira-murati-talks-openai-intelligent-machines-and-artificial-movie/) — 11:00 UTC
-  The Thinking Machines cofounder discusses her bid to build an open-weight AI powerhouse, her startup’s latest, humbler fundraising ambitions, and Artificial.
-- [The Best Smart Bird Feeders for Backyard Birding (2026)](https://www.wired.com/story/best-smart-bird-feeders/) — 11:00 UTC
-  These devices come with cameras and connected apps to let you see and learn about the birds in your neighborhood.
-- [Best Laptop Deals (2026): 5 Winners I’ve Tested Myself](https://www.wired.com/story/best-laptop-deals-december-2026/) — 10:45 UTC
-  Whether it’s a MacBook or budget Windows device, these laptop deals take hundreds off the retail price.
-- [The Extreme Right Has a Plan to Take Over the GOP—and It Starts With This Guy](https://www.wired.com/story/the-extreme-right-has-a-plan-to-take-over-the-gop-and-it-starts-with-this-guy/) — 10:30 UTC
-  John McEntee, a former Trump aide who founded a conservative Christian dating app funded by Peter Thiel, ticks all the boxes to be the white nationalists’ preferred presidential candidate.
+- [The Gear That’s Helping Me Become a Minimalist Traveler](https://www.wired.com/story/the-gear-thats-helping-me-become-a-minimalist-traveler/) — 23:18 UTC
+  I haven’t quite mastered the art of one-bag travel, but these eight accessories and a surprisingly roomy backpack are helping me get there.
+- [Why Do Feds Care About AI Researchers’ Sex Lives?](https://www.wired.com/story/uncanny-valley-podcast-why-do-feds-care-about-ai-researchers-sex-lives/) — 21:19 UTC
+  This week on “Uncanny Valley,” we unpack unexpected hurdles to security clearances, AI anxiety at the G20 Summit, and Howard Lutnick’s Senate hearing—and answer listeners’ questions.
+- [An American Accused of Hacking Motorola Vanished in a Plane. We Found It—and Him](https://www.wired.com/story/an-american-accused-of-hacking-motorola-vanished-in-a-plane-we-found-it-and-him/) — 20:47 UTC
+  Andrew Mahn disappeared earlier this week in a small plane that took off in New Hampshire. WIRED was able to track down the plane—and spoke to Mahn, who claims to be in Russia.
+- [Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own](https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/) — 19:36 UTC
+  The embattled commerce secretary tried to deflect blame to others in the Trump administration—but senators weren’t buying it.
+- [Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years](https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/) — 19:02 UTC
+  Lawmakers say the ban protects national security. Critics say it locks Americans out of cheap EVs.
+- [Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s](https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/) — 18:42 UTC
+  The just-released models aren’t as powerful as Chinese offerings, but the French lab says the price point makes up for that.
+- [AI Insiders Want to Audit Frontier Labs Using—You Guessed It—More AI](https://www.wired.com/story/automated-auditing-research-ai-agents-hall-monitors/) — 18:16 UTC
+  The group, which includes staffers at OpenAI and Anthropic, wants to embed trusted AI agents within companies to make sure powerful models are behaving themselves.
+- [Anthropic Wants to Solve Biology. It Needs Scientists’ Help](https://www.wired.com/story/anthropic-wants-to-solve-biology-it-needs-scientists-help/) — 17:00 UTC
+  A new program offers up to $100 million for scientists to pursue biology conjectures generated by Claude. But not everyone is excited about AI systems setting research priorities.
+- [TikTok Hit With Record $2 Billion Fine for Addictive Design](https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/) — 13:10 UTC
+  The European Commission says the platform breached its Digital Services Act by neglecting to act on the harmful impact of its addictive design, in particular on minors and vulnerable adults.
+- [A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat](https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/) — 12:00 UTC
+  Now-patched vulnerabilities potentially exposed WeChat’s Android users to a remote attack that new research ties to the spyware firm Candiru.
+- [These AI Slop Grifters Are Posting Fake Celeb Gossip—and People Are Falling for It](https://www.wired.com/story/meet-the-nigerian-creators-posting-fake-celebrity-ai-gossip-for-rage-clicks/) — 11:45 UTC
+  WIRED talked to two Nigerian students behind these fake news accounts. Here’s why they do it.
+- [A New ‘Pristine Galaxy’ Is Challenging Astronomers’ Ideas About How Stars Form](https://www.wired.com/story/pristine-galaxy-challenging-astronomers-ideas-about-how-stars-form/) — 11:30 UTC
+  The galaxy’s stars appear to be made up largely of light elements, upending the assumption that newer celestial bodies come together by relying on heavier atoms.
+- [Dell XPS 13 vs. MacBook Air: More Similar Than You Might Think](https://www.wired.com/story/dell-xps-13-vs-macbook-air/) — 11:15 UTC
+  I’ve tested every version of the Dell XPS 13 and MacBook Air to see how they stack up.
+- [‘Dune: Part Three’ Is Fan Fiction. And That’s a Good Thing](https://www.wired.com/story/dune-part-three-is-fan-fiction-and-thats-a-good-thing/) — 11:00 UTC
+  Dune Messiah, described by Denis Villeneuve as the inspiration for his film, is terrible. Thankfully, Dune: Part Three fulfills the book’s promise better than author Frank Herbert ever could.
+- [These Couples Therapists Think AI Can Help Solve Your Relationship Crisis](https://www.wired.com/story/these-couples-therapists-are-embracing-ai-to-help-resolve-relationship-conflicts/) — 10:00 UTC
+  A growing cohort of mental health practitioners believes that with the right guidance, AI can help people work through relationship issues, even as the topic remains contentious.
 
 ## Engadget
 
-- [US Senate approves ban on cars made by Chinese automakers](https://www.engadget.com/2348861/senate-approves-ban-on-cars-made-by-chinese-automakers/) — 03:41 UTC
-  The Senate has approved the Connected Vehicle Security Act of 2026, less than a week after the House had voted to pass its version.
-- [The Justice Department was targeted in an AI-powered cyberattack](https://www.engadget.com/2348824/justice-department-targeted-ai-powered-cyberattack/) — 01:39 UTC
-  The Department of Justice has confirmed that it suffered a breach affecting a 'legacy system that was being decommissioned.'
-- [Muse can now create and edit longer videos](https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/) — 00:09 UTC
-  The AI agent's image generation tools have also gotten an upgrade.
-- [The latest lawsuit against AI companies claims frontier models can cause 'ultrahazardous activity'](https://www.engadget.com/2348663/the-latest-lawsuit-against-ai-companies-claims-frontier-models-can-cause-ultrahazardous-activity/) — 21:43 UTC
-  OpenAI, Anthropic, Meta and Google are among the defendants in this latest call for AI regulation.
-- [The risks of giving ChatGPT access to your computer](https://www.engadget.com/2348384/risks-giving-chatgpt-computer-access/) — 21:00 UTC
-  Thinking about letting ChatGPT run your computer? OpenAI's Skydive is fast and impressive but it comes with security and privacy concerns worth knowing first.
-- [Muse is starting to roll out to Meta's smart glasses but it can't do everything Meta AI can](https://www.engadget.com/2348587/muse-is-starting-to-roll-out-to-meta-smart-glasses/) — 20:46 UTC
-  You'll have to choose between Meta's two AI assistants on the company's smartglasses.
-- [Spotify offers 15 more hours of Audiobooks+ per month with new add-on](https://www.engadget.com/2348453/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/) — 19:33 UTC
-  That's 30 hours of listening for subscribers, in addition to access to the platform's Unlimited Listening Catalog.
-- [Google has agreed to pay $1 billion to settle FTC case involving AI and child privacy](https://www.engadget.com/2348265/google-has-agreed-to-play-1-billion-to-settle-ftc-case-involving-ai-and-child-privacy/) — 18:06 UTC
-  It will also let parents and schools use its search engine without Gemini and overviews.
-- [NVIDIA CEO Jensen Huang reportedly admitted to more affairs involving foreign women](https://www.engadget.com/2348257/nvidia-ceo-jensen-huang-reportedly-admitted-to-more-affairs-involving-foreign-women/) — 18:02 UTC
-  It appears he may have had at least two other affairs that he didn't disclose to Congress.
-- [5 Costco electronics with deep discounts for December 2026](https://www.engadget.com/2347523/costco-electronics-deep-discounts-december-2026/) — 17:45 UTC
-  Looking for electronics for yourself or a loved one? Costco has some solid deals on tablets, drones, and Bluetooth speakers you'll want to check out.
-- [Adobe Photoshop now has an AI killswitch for those who just don't want it](https://www.engadget.com/2348144/adobe-photoshop-has-an-ai-killswitch/) — 17:10 UTC
-  This toggle is also coming to Illustrator, InDesign, Premiere and After Effects.
-- [The best change tvOS 27.3 brought to your Apple TV 4K](https://www.engadget.com/2348035/apple-tv-4k-tvos-27-3-best-change-video-podcasts/) — 16:11 UTC
-  Apple's bigger push into video podcasts is landing on your Apple TV.
-- [How to turn off Windows 11 Smart App Control](https://www.engadget.com/2342190/how-to-disable-windows-11-smart-app-controls/) — 15:45 UTC
-  Smart App Control on Windows 11 can block safe apps. Here are the steps to turn it off in Windows Security and when you should think twice about doing so.
-- [Meta rolls out 'first phase' of new safety features following its multibillion-dollar legal settlement](https://www.engadget.com/2347433/meta-rolls-out-first-phase-of-new-safety-features-following-its-multibillion-dollar-legal-settlement/) — 13:30 UTC
-  The measures include algorithm controls for teens and reminders to "consider taking a break."
-- [Samsung Galaxy phones can transcribe your calls, but where does that data go?](https://www.engadget.com/2342169/samsung-galaxy-transcribe-phone-calls-where-data-goes/) — 13:15 UTC
-  Samsung's call transcription can send your call data to Samsung's cloud, depending on your settings. Here's what happens to it and what you can do about it.
+- [Google knew schools and parents wouldn't like Gemini being forced on kids, report says](https://www.engadget.com/2350084/google-knew-schools-and-parents-wouldnt-like-gemini-being-forced-on-kids-report-says/) — 00:09 UTC
+  Parents told the company in 2023 they were worried about the effect AI could have on their kids.
+- [Scout Motors will manufacture an Audi vehicle in the US](https://www.engadget.com/2350061/scout-motors-will-manufacture-an-audi-vehicle-in-the-us/) — 23:25 UTC
+  The vehicle will be the first US-made Audi (whenever it actually goes to production).
+- [NYC passes bill limiting Amazon's control over delivery drivers](https://www.engadget.com/2350014/nyc-passes-bill-limiting-amazon-control-over-delivery-drivers/) — 22:15 UTC
+  The company says the new law will raise prices and force it to serve customers from outside the city.
+- [Here are Apple's 2026 top free iPhone apps in the US](https://www.engadget.com/2348907/apple-top-free-iphone-apps-2026/) — 21:00 UTC
+  Another year, another list from Apple covering the US' top free iPhone apps. This year, it's a mix of familiar names and some surprising new entries.
+- [What we learned from Howard Lutnick's Senate testimony on NVIDIA](https://www.engadget.com/2349877/what-we-learned-from-howard-lutnicks-senate-testimony-on-nvidia/) — 20:49 UTC
+  During a combative hearing, the Commerce Secretary repeatedly blamed others in the Trump Administration.
+- [Faraday Future is selling its EV business to focus on 'Physical AI'](https://www.engadget.com/2349820/faraday-future-is-selling-its-ev-business-to-focus-on-physical-ai/) — 20:17 UTC
+  The company chased EV hype for 12 years with few results.
+- [Anthropic adds live translation and more voice controls to its AI chatbot](https://www.engadget.com/2349667/anthropic-adds-live-translation-and-more-voice-controls-to-its-ai-chatbot/) — 19:05 UTC
+  Chat with Claude in more languages or quickly dictate text in this update.
+- [Samsung revealed some techy kitchen appliances ahead of CES](https://www.engadget.com/2349565/samsung-revealed-some-techy-kitchen-appliances-ahead-of-ces/) — 18:10 UTC
+  There's an induction cooktop that automatically detects boiling.
+- [Police found $200 million worth of NVIDIA chips in stolen tractor-trailers](https://www.engadget.com/2349346/police-found-200-million-worth-of-nvidia-chips-in-stolen-tractor-trailers/) — 16:37 UTC
+  These things are showing up just about everywhere.
+- [Spotify will let you stream imported audio files on other devices](https://www.engadget.com/2349286/spotify-will-let-you-stream-imported-audio-files-on-other-devices/) — 16:14 UTC
+  Spotify is revamping its Local Files feature, which will let you share uploads with up to 10 other people.
+- [Meta Quest headsets are getting more 3D movies from Peacock](https://www.engadget.com/2348801/meta-quest-headsets-3d-movies-peacock/) — 16:00 UTC
+  Peacock is bringing more 3D movies, including Jurassic Park, the Kung Fu Panda series and the Shrek films, to the Meta Quest.
+- [LinkedIn teams up with Spotify so you can tag books and podcasts that have influenced you](https://www.engadget.com/2348772/linkedin-teams-up-with-spotify-so-you-can-tag-books-and-podcasts-that-have-influenced-you/) — 16:00 UTC
+  The platform is also revamping recommendations.
+- [LG's new 45-inch 5K2K OLED gaming monitor has an AI assistant for some reason](https://www.engadget.com/2349248/lg-45-inch-5k2k-oled-gaming-monitor-has-an-ai-assistant-for-some-reason/) — 15:52 UTC
+  Because gamers really need AI tips on demand.
+- [Google restricts how many Search results logged-out users can see on desktop](https://www.engadget.com/2349157/google-restricts-how-many-search-results-logged-out-users-can-see-on-desktop/) — 14:59 UTC
+  You may only see 30 search results for your query unless you're signed in to a Google Account.
+- [The new Apple products and services you can expect in 2027](https://www.engadget.com/2348841/apple-new-products-services-2027/) — 13:15 UTC
+  In 2026, Apple released its first foldable iPhone, debuted Siri AI and brought OLED to the iPad Mini, among others. Next year looks like it'll be even bigger.
 
 ## Substack
 
-- [The Rise of the Full-Stack Builder](https://www.news.aakashg.com/p/product-builder-keynote) — 18:37 UTC
-  Product Growth — My closing keynote at Opsera's AI-SDLC Summit: how PM, design and engineering merge into the product builder, and the team OS I use to start Monday.
-- [Ask Claude Code for the Whole App: Anthropic's Addy Osmani Shares His 10 Rules](https://www.the-ai-corner.com/p/claude-code-build-apps-addy-osmani-10-rules) — 17:37 UTC
-  The AI Corner — He built a 3D game from one paragraph and let Claude playtest it 36 times in 10 seconds. The workflow for startup teams, with a prompt for every rule.
-- [Building AI agents with Angie Jones](https://newsletter.pragmaticengineer.com/p/building-ai-agents-with-angie-jones) — 17:06 UTC
-  The Pragmatic Engineer — Agentic AI Foundation VP Angie Jones explains why roughly 95% AI adoption barely moved shipping speed at Block, and how engineers can build, test, and secure agents of their own.
-- [Big Ideas 2027: Part 2](https://www.a16z.news/p/big-ideas-2027-part-2) — 17:02 UTC
-  a16z — The biggest problems builders will tackle in 2027, according to our partners
-- [How Uber Evaluates A Million Agentic Skill Calls Every Month](https://blog.bytebytego.com/p/how-uber-evaluates-a-million-agentic) — 16:30 UTC
-  ByteByteGo Newsletter — In this article, we’ll look at how Uber improved AI agent skills.
-- [Big Ideas 2027: Part 1](https://www.a16z.news/p/big-ideas-2027-part-1) — 15:01 UTC
-  a16z — The biggest problems builders will tackle in 2027, according to our partners
-- [🚨 The cyber siren](https://www.exponentialview.co/p/the-cyber-siren) — 13:20 UTC
-  Exponential View — Day 2 after a major intrusion worries me
+- [The Pulse: Why did Outlook Email go down for 24 hours?](https://newsletter.pragmaticengineer.com/p/the-pulse-why-did-outlook-email-go) — 18:23 UTC
+  The Pragmatic Engineer — Inside Microsoft’s largest-ever outage, the lobbying-fueled war against open models, IBM HashiCorp’s biggest-ever outage & security incident, and more
+- [Anthropic Leaders Walk Back Their Whole “Human Extinction” Thing](https://piratewires.substack.com/p/anthropic-leaders-walk-back-their) — 18:17 UTC
+  Pirate Wires — the grey pill #5 // anthropic co-founders moderate their visions of doom, foreign open-weight models come under fire, and trump rejects ai-safety panopticon
+- [Build a Simple Web Answer Engine With a Local LLM](https://techscoop.substack.com/p/build-a-simple-web-answer-engine) — 18:08 UTC
+  Tech Scoop — The difficult part is making the answer reflect what the system actually found.
+- [Your Next Career Starts at 65 Years Old](https://metatrends.substack.com/p/future-of-retirement-ai-longevity) — 17:59 UTC
+  Metatrends — The Golden Years Reimagined
+- [How Stuut's AI agents get 150+ companies paid faster (and the team is hiring)](https://a16zjobs.substack.com/p/how-stuuts-ai-agents-get-150-companies) — 17:49 UTC
+  a16z Jobs — Inside the team building AI coworkers that get businesses paid - plus a list of open roles
+- [The SIMPLEST Way to Make Money With AI in 2027](https://www.sabrina.dev/p/simplest-way-to-make-money-online-with-ai-2027) — 17:29 UTC
+  Sabrina Ramonov 🍄 — Learn the basics in 10 days, share what you learn, and run your first paid 1:1 to get your first 5 paying customers. Here's the exact plan.
+- [FanOut and FanIn: Two Shapes of Distribution](https://blog.bytebytego.com/p/fanout-and-fanin-two-shapes-of-distribution) — 16:30 UTC
+  ByteByteGo Newsletter — In this article, we’re going to look at these patterns in more detail.
+- [Ask Us Anything 2026: Your Questions About Coping With AI Risk](https://centerforhumanetechnology.substack.com/p/ask-us-anything-2026-your-questions) — 16:01 UTC
+  [ Center for Humane Technology ] — WATCH & LISTEN Hi everyone. Tristan and Aza here. Our annual Ask Us Anything episode is always a treat, because it connects us with what’s on your mind. And in the questions you submitted recently, we noticed a new…
+- [AI-Native Services Look Like Software Until You Count All 6 Costs of a Job](https://www.the-ai-corner.com/p/ai-native-services-margins) — 15:13 UTC
+  The AI Corner — A worked $1,000 job shows where an AI services firm's margin goes, why rivals take back the savings from automation and which 5 numbers to track every month.
+- [Ingot We Trust: Musk’s Moves Towards U.S. Solar Supremacy](https://newsletter.semianalysis.com/p/ingot-we-trust-musks-moves-towards) — 15:05 UTC
+  SemiAnalysis — How ChipBook data led us to Tesla's Fort Bend and SpaceX's Bastrop solar fabs, why the tools arrived years early, the HJT and TOPCon split, and what 2,102 crystal pullers mean in gigawatts and land
+- [Stripe & the APIs of the Future](https://www.a16z.news/p/stripe-and-the-apis-of-the-future) — 15:02 UTC
+  a16z — What people still misunderstand about Stripe
+- [How Modern Apps Manage Passwords, API Keys, and Secrets](https://newsletter.systemdesign.one/p/hashicorp-vault-explained) — 12:23 UTC
+  The System Design Newsletter — #211: Part 7 - DevOps Mastermind
+- [Thursday: Three Morning Takes](https://piratewires.substack.com/p/thursday-three-morning-takes-47f) — 10:45 UTC
+  Pirate Wires — marvel’s doomsday / comms warfare / irish goodbye
+- [Ask Us Anything 2026](https://centerforhumanetechnology.substack.com/p/ask-us-anything-2026) — 10:01 UTC
+  [ Center for Humane Technology ] — Tristan and Aza answer your questions after a turbulent year.
 
-_83 stories from 7 of 7 feeds._
+_96 stories from 7 of 7 feeds._
